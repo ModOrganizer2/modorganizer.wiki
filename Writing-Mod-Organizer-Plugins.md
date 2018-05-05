@@ -2,7 +2,10 @@
 ****
 
 Plugins are a way to extend Mod Organizers functionality.
-You can write plugins in either C++ or Python, although some functionality will not be available from Python.
+You can write plugins in either C++ or Python, theoretically with either being as powerful as the other.
+However, there's a possibility that a bug may stop a Python plugin working, and in such cases, the bug should be reported so a fix can be implemented.
+Creating a new plugin from scratch, especially as a user instead of a regular Mod Organizer developer, should be easier and faster in Python as there's no build system to set up.
+Python plugins should also keep working across all future Mod Organizer versions using the same API without modification, but C++ plugins may need recompiling.
 
 ### General
 
@@ -12,18 +15,20 @@ Plugins should integrate with Mod Organizers concepts. While you could write an 
 ### Technical Documentation
 
 You will find more high-level information about the plugin interface (including what you can do with it) as well as a few samples in this document.
-As you write actual plugins you will need api documentation. This documentation exists in the form of fairly well documented (if I may say so myself) C\+\+ header files in the **uibase** project. The python API is exactly identical (except where explicitly noted) with the same classes and functions.
+As you write actual plugins you will need api documentation.
+This documentation exists in the form of fairly well documented (if I may say so myself) C\+\+ header files in the **uibase** project.
+The python API is exactly identical (except protected methods and attributes have an underscore (`_`) prepended to their name and anywhere else explicitly noted) with the same classes and functions.
 Also (with one unfortunate exception) the interface name and the file name are always identical.
 
 #### Python specific
 
 Don't be intimidated if you don't know C\+\+ and want to write a python plugin, almost everything is the same except for data types:
 - All Qt data types are translated to their PyQt5 equivalent (except QString and QList)
-- QString becomes a regular python str, QList is a regular list on the python side
+- QString becomes a regular python unicode (except in a few cases, where it's an str), QList (and its derivatives, such as QStringList and QVariantList) is a regular list on the python side. 
 - Custom types (including enums) are exposed as python classes
 - standard C++ types are exposed as standard python types (all integer types become int, bool remains bool, ...)
 
-If in doubt about function arguments you receive, use python introspection to figure out what you get. With return you have to be a bit more careful because the error message the core application reports regarding bad python plugins aren't great.
+If in doubt about function arguments you receive, use python introspection to figure out what you get. With return you may have to be a bit more careful because the error message the core application reports regarding bad python plugins aren't always great.
 
 MO uses cpython 2.7 as an interpreter.
 
@@ -56,13 +61,13 @@ These plugins add support for previewing files in the data pane. Right now all i
 **Examples:** page_tesalliance
 
 Mod Page plugins implement interfaces to modding communities where mods can be downloaded, checked for updates and so on.
-This interface is not finished. The goal is that the whole Nexus integration can be implemented through this interface and can then be removed from the core application.
+This interface is not finished and some of the bits that are don't actually get used. The goal is that the whole Nexus integration can be implemented through this interface and can then be removed from the core application. This is a task for the distant future, unless someone wants to volunteer.
 
 #### Game
 *WIP*
 
 **Interface:** iplugingame.h  
-**Examples:** game_oblivion, game_fallout3, game_falloutnv, game_skyrim, game_fallout4
+**Examples:** game_oblivion, game_fallout3, game_falloutnv, game_skyrim, game_fallout4 etc.
 
 These plugins (shall eventually) implement all the game specific features and further game plugins are able to add support for further games.
 The plugin is also responsible to help MO determine if (and where) the game is installed in the first place.
@@ -70,7 +75,7 @@ Since supporting a game properly requires extensions in many places of the UI. T
 The list of possible features can be found in the "game_features" project and each feature can itself be considered a plugin interface. (documentation may follow. or not)
 
 As an example for a game feature take BSA invalidation: If the game requires BSA invalidation it will implement this feature. Wherever the core can support bsa invalidation it will query whether the current game has this feature and if so query the implementation on specifics (like "How should the invalidation BSA be called" and "what's the right bsa version").
-Of course the goal is for feature interfaces to be as generic as possible without limiting usefuleness.
+Of course, the goal is for feature interfaces to be as generic as possible without limiting usefulness.
 
 
 #### Tool
@@ -102,6 +107,7 @@ This makes sense if you only want to implement one of the extension interfaces (
 ### Extension Interfaces
 
 Any Plugin can implement any number of the following extension interfaces.
+Python-based plugins can treat these the same way as any other plugin interface as multiple inheritance works differently.
 
 #### Diagnose
 
@@ -317,7 +323,7 @@ As you can see we use *tr()* around strings that need to be localized. Qt tools 
 ```json
 {}
 ```
-As you see you don't actually need to specify any meta data for the plugin but the file needs to be there.
+As you see you don't actually need to specify any meta data for the plugin and the file does not actually need to be there.
 
 #### Minimal (Python)
 
@@ -377,8 +383,11 @@ def createPlugin():
 You will notice that the code is largely the same as in C\+\+: you create a class that inherits from IPluginTool, then implement its functions. The comments from the C\+\+ code apply all the same.
 The main things to notice:
 - the python needs none of the Qt plugin boiler plate code
-- Otoh we declare our own __tr function. This is because the C++ class inheritance (IPluginTool inherits from QObject and thus has a tr function) is not carried over into python. This may be fixed in the future.
+- Otoh we declare our own __tr function. This is because the C++ class inheritance (IPluginTool inherits from QObject and thus has a tr function) is not carried over into python. This may be fixed in the future. Note that the string used as the first argument to `QCoreApplication.translate` must match the class name.
 - enums are named slightly differently in python
 - Unlike the C++ variant you need to implement setParentWidget. The code will always be the same: Just store the pointer for later use.
-- Do implement ALL functions from the plugin interface. Failing to do so will likely crash MO.
+- Almost all MO functions which normally return a QString will return a python unicode object, but some return a python str for some unknown reason. MO functions which receive a QString can accept either a unicode or a str.
+- As python has no equivalent to C\+\+'s `protected` keyword, applicable functions have an underscore (`_`) prepended to their names.
+- Plugin extension interfaces should be treated exactly like regular plugin interfaces. A python plugin can implement as many plugin interfaces as it wants (including combinations impossible in C\+\+, but that doesn't mean it's necessarily something you should do). Due to a bug/oversight in Boost, though, when doing this, make sure to manually call the `__init__` methods of all base classes, as `super(ClassName, self).__init__` isn't necessarily enough.
+- Do implement ALL functions from the plugin interface. Failing to do so will potentially crash MO. Thankfully, you'll get a descriptive error message specifying which function was missing before the crash, though.
 - You need to provide a factory function called "createPlugin", with the shown signature.
