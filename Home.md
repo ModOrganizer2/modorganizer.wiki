@@ -1,4 +1,3 @@
-**This post is constantly updated with the latest issues and workarounds, please read this before creating an issue!**
 
 ## Known Issues:
 * MO2 does not work with Windows insider preview builds. (Finally fixed! Thanks Silarn) (**)
