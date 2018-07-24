@@ -1,5 +1,11 @@
 ## v2.1.4 (in-Dev version)
 
+### Patch 2 for Dev Build 7
+* Improve robustness of endorsement checks (should get rid of "I've already endorsed this!" issues)
+* Allow more characters in instance names (A-Z, a-z, 0-9, [], (), {}, and !@#$%^;,.)
+* Generate a warning dialog for invalid instance names
+* Truncate long strings in the plugins tab tooltip
+
 ### Patch 1 for Dev Build 7
 * Fix for wrong size label positioning for downloads.
 * Added check for unmanaged plugins to avoid opening broken mod information dialog.
