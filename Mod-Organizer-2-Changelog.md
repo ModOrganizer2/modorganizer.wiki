@@ -2,7 +2,7 @@
 
 ### Patch 2 for Dev Build 7
 * Improve robustness of endorsement checks (should get rid of "I've already endorsed this!" issues)
-* Allow more characters in instance names (A-Z, a-z, 0-9, [], (), {}, and !@#$%^;,.)
+* Allow more characters in instance names (A-Z, a-z, 0-9, [], (), {}, and +=_-!@#$%^;,.)
 * Generate a warning dialog for invalid instance names
 * Truncate long strings in the plugins tab tooltip
 
