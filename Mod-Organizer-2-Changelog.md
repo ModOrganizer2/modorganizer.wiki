@@ -1,18 +1,18 @@
 ## v2.1.4 (in-Dev version)
 
-### Patch 2 for Dev Build 7
-* Improve robustness of endorsement checks (should get rid of "I've already endorsed this!" issues)
-* Allow more characters in instance names (A-Z, a-z, 0-9, [], (), {}, and +=_-!@#$%^;,.)
-* Generate a warning dialog for invalid instance names
-* Truncate long strings in the plugins tab tooltip
-
-### Patch 1 for Dev Build 7
+### Dev Build 8
 * Fix for wrong size label positioning for downloads.
 * Added check for unmanaged plugins to avoid opening broken mod information dialog.
 * You can now delete the contents of Overwrite by selecting the Overwrite mod and pressing the DEL key (confirmation message will appear).
 * Improved performance when closing mod information dialog.
 * Added "Open Mods folder" menu option to the "Open folder" menu.
 * Fixed downloads tab reverting to sorting by FileTime each time the program is opened.
+* Improve robustness of endorsement checks (should get rid of "I've already endorsed this!" issues).
+* Allow more characters in instance names (A-Z, a-z, 0-9, [], (), {}, and +=_-!@#$%^;,.).
+* Generate a warning dialog for invalid instance names.
+* Truncate long strings in the plugins tab tooltip.
+* Force NXMhandler.exe registration when the associate with Nexus button is clicked.
+* Changed Fomod installer to not default to back and cancel buttons.
 
 ### Dev Build 7
 * Changed mod installer to automatically recognize and handle mods packaged as: Data folder + txt file. The txt file will be added to the mod so that users can see the content.
