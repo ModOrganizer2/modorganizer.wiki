@@ -1,6 +1,6 @@
 ## v2.1.4
 
-### New features and Improvements
+### New Features and Improvements
 * Added a new "Loads Archives" flag to the plugins in the pluginList that are loading an archive. (Warning: this flag will only detect archives from the same mod as the plugin in question).
 * Added "Visit on Nexus" menu entry in the downloads tab.
 * Added confirmation message when deleting downloads.
@@ -59,6 +59,7 @@
 * Force NXMhandler.exe registration when the associate with Nexus button is clicked.
 * Changed Fomod installer to not default to back and cancel buttons.
 * Tweaked highlighting of mods and plugins to better support dark themes.
+
 
 ## v2.1.3
 
