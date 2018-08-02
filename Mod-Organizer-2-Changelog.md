@@ -1,39 +1,20 @@
 ## v2.1.4
 
-
-### Fixes
-- Usvfs fix for paths starting with "\".
-- Fix for plugin loadorder locking.
-- Fix for crash when closing the ModInfoDialog while a filter was selected.
-- Fixed crash when resuming downloads.
-- Added feature for detecting hung downloads and restarting.
-- Applied changes to make EU#1 Nexus server work properly.
-- Fix edge-case crash with the stuck download checker.
-- Avoided Major gui lockup when "Hide all installed" option is selected in the downloads tab.
-- Major Downloads tab performance improvements (several seconds worth of speed up on a single operation).
-- Avoided some unnecessary refreshes while removing mods.
+### New features and Improvements
+* Added a new "Loads Archives" flag to the plugins in the pluginList that are loading an archive. (Warning: this flag will only detect archives from the same mod as the plugin in question).
 - Added "Visit on Nexus" menu entry in the downloads tab.
 - Added confirmation message when deleting downloads.
-- Changed text of messages to more easily distinguish deleting from hiding.
-- Added unhide all downloads option.
+- Added un-hide all downloads option.
 - Made downloads file sizes human readable instead of just being KB.
 - Added "Open Plugins folder" option to Open folder menu.
-- Fix a small memory leak in updateToolBar (by Diana).
-- Support for LOOT API 0.13+.
 - Added LOOT sorting for Skyrim VR.
-- TTW save parsing fixes courtesy of LostDragonist.
-- Fix for downloads auto-completing.
-- Fix for pausing download not pausing correctly.
 - added open in explorer option to overwrite dialog.
 - added path of the managed game in the setting.
 - increased limit of backups to 10.
 - loot-api updated to 0.13.6.
-- NCC installer uses first primary source if a mod has no metadata.
 - Added CalienteTools to list of accepted top level directories.
 * Changed mod installer to automatically recognize and handle mods packaged as: Data folder + txt file. The txt file will. be added to the mod so that users can see the content.
-* Changed how download speeds are displayed to make them jump around less and have better unit labelling.
 * Added "Open in Folder" option to downloads tab right-click context menu.
-* Fixed "Endorse MO2" button to correctly endorse the SkyrimSE MO2 nexus page even for other managed games.
 * Allowed "Ignore missing data" modlist option to be applied to multiple mods at once.
 * Allowed "Mark as converted" modlist option to be applied to multiple mods at once.
 * Allowed "Open in Explorer" modlist option to be applied to multiple mods at once.
@@ -45,15 +26,28 @@
 * Added "Hide Uninstalled" and "Delete Uninstalled" options to downloads right-click context menu.
 * Added new Feather and Scroll content icon, courtesy of WolfHeartAurora.
 * Added new "Contains INI files" filter, with associated contents icon.
-* Removed MO2 confirmation dialog before closing in case there are exclusively paused downloads.
-* Added a new "Loads Archives" flag to the plugins in the pluginList that are loading an archive. (Warning: this flag will only detect archives from the same mod as the plugin in question).
 * Changed the plugin tooltip to show loaded archives names that are from the same mod as the plugin.
 * Changed double-click action on plugin list to open the mod information window of the containing mod.
-* Fix for wrong size label positioning for downloads.
-* Added check for unmanaged plugins to avoid opening broken mod information dialog.
 * You can now delete the contents of Overwrite by selecting the Overwrite mod and pressing the DEL key (confirmation message will appear).
-* Improved performance when closing mod information dialog.
 * Added "Open Mods folder" menu option to the "Open folder" menu.
+
+### Fixes:
+- Usvfs fix for paths starting with "\".
+- Fix for plugin loadorder locking.
+- Fix for crash when closing the ModInfoDialog while a filter was selected.
+- Fixed crash when resuming downloads.
+- Fix for downloads auto-completing.
+- Fix for pausing download not pausing correctly.
+- Applied changes to make EU#1 Nexus server work properly.
+- Avoided Major gui lockup when "Hide all installed" option is selected in the downloads tab.
+- Avoided some unnecessary refreshes while removing mods.
+- Major Downloads tab performance improvements (several seconds worth of speed up on a single operation).
+- Fix a small memory leak in updateToolBar (by Diana).
+- TTW save parsing fixes courtesy of LostDragonist.
+- NCC installer uses first primary source if a mod has no metadata.
+* Changed how download speeds are displayed to make them jump around less and have better unit labelling.
+* Fixed "Endorse MO2" button to correctly endorse the SkyrimSE MO2 nexus page even for other managed games.
+* Removed MO2 confirmation dialog before closing in case there are exclusively paused downloads.
 * Fixed downloads tab reverting to sorting by FileTime each time the program is opened.
 * Improve robustness of endorsement checks (should get rid of "I've already endorsed this!" issues).
 * Allow more characters in instance names (A-Z, a-z, 0-9, [], (), {}, and +=_-!@#$%^;,.).
@@ -61,7 +55,6 @@
 * Truncate long strings in the plugins tab tooltip.
 * Force NXMhandler.exe registration when the associate with Nexus button is clicked.
 * Changed Fomod installer to not default to back and cancel buttons.
-
 
 ## v2.1.3
 
