@@ -30,6 +30,9 @@
 * Changed double-click action on plugin list to open the mod information window of the containing mod.
 * You can now delete the contents of Overwrite by selecting the Overwrite mod and pressing the DEL key (confirmation message will appear).
 * Added "Open Mods folder" menu option to the "Open folder" menu.
+* Added CTRL+DoubleClick on mods and plugins to open the mod in Explorer.
+* Added ability to copy selected text such as modname or plugin name with CTRL+C.
+
 
 ### Fixes:
 * Usvfs fix for paths starting with "\\".
@@ -55,6 +58,7 @@
 * Truncate long strings in the plugins tab tooltip.
 * Force NXMhandler.exe registration when the associate with Nexus button is clicked.
 * Changed Fomod installer to not default to back and cancel buttons.
+* Tweaked highlighting of mods and plugins to better support dark themes.
 
 ## v2.1.3
 
