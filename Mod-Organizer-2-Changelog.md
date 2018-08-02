@@ -1,21 +1,36 @@
-## v2.1.4 (in-Dev version)
+## v2.1.4
 
-### Dev Build 8
-* Fix for wrong size label positioning for downloads.
-* Added check for unmanaged plugins to avoid opening broken mod information dialog.
-* You can now delete the contents of Overwrite by selecting the Overwrite mod and pressing the DEL key (confirmation message will appear).
-* Improved performance when closing mod information dialog.
-* Added "Open Mods folder" menu option to the "Open folder" menu.
-* Fixed downloads tab reverting to sorting by FileTime each time the program is opened.
-* Improve robustness of endorsement checks (should get rid of "I've already endorsed this!" issues).
-* Allow more characters in instance names (A-Z, a-z, 0-9, [], (), {}, and +=_-!@#$%^;,.).
-* Generate a warning dialog for invalid instance names.
-* Truncate long strings in the plugins tab tooltip.
-* Force NXMhandler.exe registration when the associate with Nexus button is clicked.
-* Changed Fomod installer to not default to back and cancel buttons.
 
-### Dev Build 7
-* Changed mod installer to automatically recognize and handle mods packaged as: Data folder + txt file. The txt file will be added to the mod so that users can see the content.
+### Fixes
+- Usvfs fix for paths starting with "\".
+- Fix for plugin loadorder locking.
+- Fix for crash when closing the ModInfoDialog while a filter was selected.
+- Fixed crash when resuming downloads.
+- Added feature for detecting hung downloads and restarting.
+- Applied changes to make EU#1 Nexus server work properly.
+- Fix edge-case crash with the stuck download checker.
+- Avoided Major gui lockup when "Hide all installed" option is selected in the downloads tab.
+- Major Downloads tab performance improvements (several seconds worth of speed up on a single operation).
+- Avoided some unnecessary refreshes while removing mods.
+- Added "Visit on Nexus" menu entry in the downloads tab.
+- Added confirmation message when deleting downloads.
+- Changed text of messages to more easily distinguish deleting from hiding.
+- Added unhide all downloads option.
+- Made downloads file sizes human readable instead of just being KB.
+- Added "Open Plugins folder" option to Open folder menu.
+- Fix a small memory leak in updateToolBar (by Diana).
+- Support for LOOT API 0.13+.
+- Added LOOT sorting for Skyrim VR.
+- TTW save parsing fixes courtesy of LostDragonist.
+- Fix for downloads auto-completing.
+- Fix for pausing download not pausing correctly.
+- added open in explorer option to overwrite dialog.
+- added path of the managed game in the setting.
+- increased limit of backups to 10.
+- loot-api updated to 0.13.6.
+- NCC installer uses first primary source if a mod has no metadata.
+- Added CalienteTools to list of accepted top level directories.
+* Changed mod installer to automatically recognize and handle mods packaged as: Data folder + txt file. The txt file will. be added to the mod so that users can see the content.
 * Changed how download speeds are displayed to make them jump around less and have better unit labelling.
 * Added "Open in Folder" option to downloads tab right-click context menu.
 * Fixed "Endorse MO2" button to correctly endorse the SkyrimSE MO2 nexus page even for other managed games.
@@ -31,39 +46,22 @@
 * Added new Feather and Scroll content icon, courtesy of WolfHeartAurora.
 * Added new "Contains INI files" filter, with associated contents icon.
 * Removed MO2 confirmation dialog before closing in case there are exclusively paused downloads.
-* Added a new "Loads Archives" flag to the plugins in the pluginList that are loading an archive. (Warning: this flag will only detect archives from the same mod as the plugin in question)
+* Added a new "Loads Archives" flag to the plugins in the pluginList that are loading an archive. (Warning: this flag will only detect archives from the same mod as the plugin in question).
 * Changed the plugin tooltip to show loaded archives names that are from the same mod as the plugin.
 * Changed double-click action on plugin list to open the mod information window of the containing mod.
+* Fix for wrong size label positioning for downloads.
+* Added check for unmanaged plugins to avoid opening broken mod information dialog.
+* You can now delete the contents of Overwrite by selecting the Overwrite mod and pressing the DEL key (confirmation message will appear).
+* Improved performance when closing mod information dialog.
+* Added "Open Mods folder" menu option to the "Open folder" menu.
+* Fixed downloads tab reverting to sorting by FileTime each time the program is opened.
+* Improve robustness of endorsement checks (should get rid of "I've already endorsed this!" issues).
+* Allow more characters in instance names (A-Z, a-z, 0-9, [], (), {}, and +=_-!@#$%^;,.).
+* Generate a warning dialog for invalid instance names.
+* Truncate long strings in the plugins tab tooltip.
+* Force NXMhandler.exe registration when the associate with Nexus button is clicked.
+* Changed Fomod installer to not default to back and cancel buttons.
 
-### Dev Build 6
-- Usvfs fix for paths starting with \
-- Fix for loadorder locking;
-- Fix for crash when closing the ModInfoDialog while a filter was selected.
-- Fixed crash when resuming downloads
-- Added feature for detecting hung downloads and restarting
-- Applied changes to make EU#1 Nexus server work properly
-- Fix edge-case crash with the stuck download checker
-- Avoided Major gui lockup when "Hide all installed" option is selected in the downloads tab.
-- Major Downloads tab performance improvements (several seconds worth of speed up on a single operation).
-- Avoided some unnecessary refreshes while removing mods.
-- Added "Visit on Nexus" menu entry in the downloads tab.
-- Added confirmation message when deleting downloads.
-- Changed text of messages to more easily distinguish deleting from hiding.
-- Added unhide all downloads option
-- Made downloads file sizes human readable instead of just being KB
-- Added "Open Plugins folder" option to Open folder menu.
-- Fix a small memory leak in updateToolBar (by Diana).
-- Support for LOOT API 0.13+
-- Added LOOT sorting for Skyrim VR
-- TTW save parsing fixes courtesy of LostDragonist
-- Fix for downloads auto-completing
-- Fix for pausing download not pausing correctly
-- added open in explorer option to overwrite dialog
-- added path of the managed game in the setting
-- increased limit of backups to 10
-- loot-api updated to 0.13.6
-- NCC installer uses first primary source if a mod has no metadata
-- Added CalienteTools to list of accepted top level directories 
 
 ## v2.1.3
 
@@ -140,7 +138,7 @@
 
 ## v2.1.2
 
-Virtual File System (usvfs) changes:
+### Virtual File System (usvfs) changes:
 - All the files that are edited inside the virtual folder will get properly edited now,
 without getting copied over to overwrite. This means that plugins or masters edited
 in xEdit for example will no longer show up in the overwrite folder as they did before
@@ -160,7 +158,7 @@ present in the virtual folder.
 - Fixed a problem with lower priority files popping up after deleting or renaming mapped files.
 - A great number of stability fixes and improvements.
 
-Graphical Interface changes:
+### Graphical Interface changes:
 - Added support for High DPI Scaling (Forced to System scaling in the exe properties might give better results though).
 - Added maximize button to Fomod installers.
 - Updated the instance selection dialog to better describe Instances.
@@ -185,7 +183,7 @@ accessing relevant folders.
 - Fixed hidden downloads not being flagged as uninstalled.
 - Added flag and description to ESL-flagged ESPs.
 
-Functionality changes and new Features:
+### Functionality changes and new Features:
 - Added Manage Instances dialog to delete instances.
 - Added various confirmation messages when deleting instances or creating new ones.
 - Changed the instance name selection dialog to not let the user choose a name already in use.
@@ -209,7 +207,7 @@ people that have qt dlls referenced in their PATH.
 - Added fix to prevent the same file being downloaded multiple times simultaneously.
 - Fixed Mo showing wrong plugin information when switching between two plugins that have the same name.
 
-Supported Games changes:
+### Supported Games changes:
 - Added missing Oblivion DLC DLCBattlehornCastle.esp to the DLC list.
 - Added custom.ini handling for FO3 and for FNV.
 - Added falloutCustom.ini handling for FNV.
@@ -219,12 +217,12 @@ Supported Games changes:
 - Fixed Morrowind save parsing.
 - Added game support for Tale of Two Wastelands (TTW).
 
-Miscellaneous changes:
+### Miscellaneous changes:
 - Updated 7zip library from 9.20 to 18.01.
 - Added Mo2 version to log files.
 - Updated the Sort Button to use the latest Loot API (should have major performance improvements).
 
-Included translations for:
+### Included translations for:
 -French(fr),
 -Polish(Poland) (pl_PL),
 -Spanish(es),
