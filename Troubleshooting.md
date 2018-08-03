@@ -1,4 +1,4 @@
-This page is an attempt to document common issues and solutions to certain problems with Mod Organizer 2 and USVFS.  If this page does not help, please refer to the [Reporting Issues](https://github.com/Modorganizer2/modorganizer#reporting-issues) section.
+This page is an attempt to dive deeper into some common issues and solutions listed on the [wiki homepage](https://github.com/Modorganizer2/modorganizer/wiki).  Please refer to that page for for other issues.
 
 ## Issue:  Failed to start process (the parameter is incorrect [87])
 
