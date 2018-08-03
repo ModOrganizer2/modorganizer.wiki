@@ -12,6 +12,10 @@ This page is an attempt to document common issues and solutions to certain probl
 
 [Solution: Disable anti-malware and anti-virus programs](#solution-disable-anti-malware-and-anti-virus-programs)
 
+## Issue:  Switching profiles causes MO2 to crash
+
+[Solution:  Add an exclusion for the MO2 installation folder in Acronis](#acronis)
+
 ## Solution: Check the options for the executable
 
 In the Modify Executables dialog, double-check the "start in" and "arguments" fields for the executable having problems.  The possible problems are too numerous to list here.  If you're not sure what they should be, maybe ask in the Discord channel.
