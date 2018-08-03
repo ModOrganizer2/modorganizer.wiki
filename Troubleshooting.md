@@ -5,6 +5,7 @@ This page is an attempt to document common issues and solutions to certain probl
 ## Issue:  Failed to start process (the parameter is incorrect [87])
 
 [Solution: Check the options for the executable](#Solution:-Check-the-options-for-the-executable)
+
 [Solution: Disable anti-malware and anti-virus programs](#Solution:-Disable-anti-malware-and-anti-virus-programs)
 
 ## Issue:  My mods don't show up in LOOT / Wrye Bash / xEdit!
