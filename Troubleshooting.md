@@ -18,7 +18,7 @@ This page is an attempt to document common issues and solutions to certain probl
 
 ## Issue: Browsing for a file or folder causes MO2 to crash
 
-A crash in this manner is usually caused by a program that creates overlay icons on files.  
+A crash in this manner is usually caused by a program that creates overlay icons on files.  This is an incompatibility between these programs and Qt, the GUI framework used by MO2. 
 
 A known offender of this is software for Alienware or Dell computers that may be called Alien Respawn or Dell Backup and Recovery.  This comes stock on many of their computers.  Installing the most recent version of this software should resolve the issue. Alternatively, uninstalling the software should also fix the issue.
 
