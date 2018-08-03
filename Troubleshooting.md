@@ -33,7 +33,7 @@ Note:  This list is non-exhaustive.  This only includes programs we've seen inte
 
 ### Acronis
 
-Some versions of Acronis backup software include anti-ransomware protection.  Adding an exclusion for the entire MO2 installation folder should work.  Last reported: 2018-08-03.
+Some versions of Acronis backup software include anti-ransomware protection.  Adding an exclusion for ModOrganizer.exe should work.  Last reported: 2018-08-03.
 
 ### Avast
 
