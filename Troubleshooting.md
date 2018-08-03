@@ -10,6 +10,10 @@ This page is an attempt to dive deeper into some common issues and solutions lis
 
 [Solution: Disable anti-malware and anti-virus programs](#solution-disable-anti-malware-and-anti-virus-programs)
 
+[Solution:  Do not clear the Windows system log](#solution-do-not-clear-the-windows-system-log)
+
+[Solution: Check the Windows Event Log service](#solution-check-the-windows-event-log-service)
+
 ## Issue:  Switching profiles causes MO2 to crash
 
 [Solution: Disable anti-malware and anti-virus programs](#solution-disable-anti-malware-and-anti-virus-programs)
@@ -50,3 +54,17 @@ No details available.
 ### Windows Defender
 
 No details available.
+
+## Solution: Check the Windows Event Log service
+
+For currently unknown reasons, the Windows Event Log service can be critical to properly hooking some programs like LOOT, Wrye Bash, and xEdit.  As of version 2.1.4, MO2 will warn the user of a busted event log service when running an executable.
+
+To check the state of the service, open the Windows start menu and type "Services".  Find the "Windows Event Log" service in the list.  The status should be "running" and the startup type should be "automatic".  If they are not in this state, double-click the service to bring up the properties.  Change the startup type in the drop-down menu, hit apply, and then hit the start button.  
+
+If the service refuses to start, something could be wrong with Windows logs.  Fixing this is out of the scope of this wiki.  One user has reported success by deleting the logs located somewhere in the C:\Windows folder.
+
+## Solution:  Do not clear the Windows system log
+
+For currently unknown reasons, the Windows system log can cause problems if it has been cleared.  This can happen if it's done manually with the Windows Event Viewer or if it's done automatically with a tool like CCleaner.  Any time the system log is cleared, your PC must be restarted for MO2 to work properly.  
+
+In the case of CCleaner, this should be able to be avoided by disabling the "Advanced > Windows Event Logs" option.  
