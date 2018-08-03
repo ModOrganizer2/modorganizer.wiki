@@ -33,7 +33,7 @@ No details available.
 
 ### Bitdefender
 
-Adding exclusions for the entire MO2 installation folder work for some users.  Other users have had to completely uninstall Bitdefender.  Last reported: 2018-08-01.
+Adding exclusions for the entire MO2 installation folder works for some users.  Other users have had to completely uninstall Bitdefender.  Last reported: 2018-08-01.
 
 ### Malwarebytes
 
