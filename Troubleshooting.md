@@ -24,6 +24,10 @@ A crash in this manner is usually caused by a program that creates overlay icons
 
 A known offender of this is software for Alienware or Dell computers that may be called Alien Respawn or Dell Backup and Recovery.  This comes stock on many of their computers.  Installing the most recent version of this software should resolve the issue. Alternatively, uninstalling the software should also fix the issue.
 
+## Issue: Bodyslide failed to load setup.xrc / BodySlide.xrc file!
+
+[Solution: Disable anti-malware and anti-virus programs](#solution-disable-anti-malware-and-anti-virus-programs)
+
 ## Solution: Check the options for the executable
 
 In the Modify Executables dialog, double-check the "start in" and "arguments" fields for the executable having problems.  The possible problems are too numerous to list here.  If you're not sure what they should be, maybe ask in the Discord channel.
