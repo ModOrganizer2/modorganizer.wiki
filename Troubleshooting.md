@@ -1,3 +1,20 @@
+- [Issue:  Failed to start process (the parameter is incorrect [87])](#issue---failed-to-start-process--the-parameter-is-incorrect--87--)
+- [Issue:  My mods don't show up in LOOT / Wrye Bash / xEdit!](#issue---my-mods-don-t-show-up-in-loot---wrye-bash---xedit-)
+- [Issue:  Switching profiles causes MO2 to crash](#issue---switching-profiles-causes-mo2-to-crash)
+- [Issue: Browsing for a file or folder causes MO2 to crash](#issue--browsing-for-a-file-or-folder-causes-mo2-to-crash)
+- [Issue: Bodyslide failed to load setup.xrc / BodySlide.xrc file!](#issue--bodyslide-failed-to-load-setupxrc---bodyslidexrc-file-)
+- [Solution: Check the options for the executable](#solution--check-the-options-for-the-executable)
+- [Solution: Disable anti-malware and anti-virus programs](#solution--disable-anti-malware-and-anti-virus-programs)
+  * [Acronis](#acronis)
+  * [Avast](#avast)
+  * [Bitdefender](#bitdefender)
+  * [Malwarebytes](#malwarebytes)
+  * [Windows Defender](#windows-defender)
+- [Solution: Check the Windows Event Log service](#solution--check-the-windows-event-log-service)
+- [Solution:  Do not clear the Windows system log](#solution---do-not-clear-the-windows-system-log)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 This page is an attempt to dive deeper into some common issues and solutions listed on the [wiki homepage](https://github.com/Modorganizer2/modorganizer/wiki).  Please refer to that page for for other issues.
 
 ## Issue:  Failed to start process (the parameter is incorrect [87])
