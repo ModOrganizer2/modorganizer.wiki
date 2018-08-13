@@ -2,7 +2,7 @@ This page is an attempt to dive deeper into some common issues and solutions lis
 
 <details>
 <summary><i>Click things with arrows to expand them</i></summary>
-This may not work on Internet Explorer or Microsoft Edge...
+Note: If you see this without clicking on something, this page does not support your browser.  Chrome or Firefox is recommended.
 </details>
 
 ## List of possible issues
