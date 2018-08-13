@@ -45,26 +45,27 @@ This page is an attempt to dive deeper into some common issues and solutions lis
 <details><summary>Disable anti-malware and anti-virus programs</summary><p><a id=solution-anti-malware></a>
 USVFS hooks into the programs you run through MO2.  To many anti-malware programs, this can look like a nefarious action.  Many of these program will interfere with MO2 or USVFS with absolutely no indication to the user.  Adding exclusions or exceptions to the entire MO2 installation folder, not just the executable, may allow MO2 and USVFS to work correctly.  Some particularly stubborn programs seem to not respect exclusions and may need to be completely uninstalled.
 
-Note: Not all users will be affected by this in the same way.
-Note: This list is non-exhaustive.  This only includes programs we've seen interfere.
+_Note: Not all users will be affected by this in the same way._
 
-<b>Acronis</b>
+_Note: This list is non-exhaustive.  This only includes programs we've seen interfere._
+
+**Acronis**
 
 Some versions of Acronis backup software include anti-ransomware protection.  Adding an exclusion for ModOrganizer.exe should work.  Last reported: 2018-08-03.
 
-<b>Avast</b>
+**Avast**
 
 No details available.
 
-<b>Bitdefender</b>
+**Bitdefender**
 
 Adding exclusions for the entire MO2 installation folder works for some users.  Other users have had to completely uninstall Bitdefender.  Last reported: 2018-08-01.
 
-<b>Malwarebytes</b>
+**Malwarebytes**
 
 No details available.
 
-<b>Windows Defender</b>
+**Windows Defender**
 
 No details available.
 </p></details><br>
