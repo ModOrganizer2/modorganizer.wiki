@@ -18,6 +18,7 @@ This may not work on Internet Explorer or Microsoft Edge...
 <details>
   <summary>My mods don't show up in LOOT / Wrye Bash / xEdit!</summary>
   <p><list>
+    <li>Restart your PC</li>
     <li><a href=#user-content-solution-anti-malware>Disable anti-malware and anti-virus programs</a></li>
     <li><a href=#user-content-solution-clear-system-log>Do not clear the Windows system log</a></li>
     <li><a href=#user-content-solution-windows-event-log-service>Check the Windows Event Log service</a></li>
@@ -41,7 +42,7 @@ This may not work on Internet Explorer or Microsoft Edge...
 <details>
   <summary>Bodyslide failed to load setup.xrc / BodySlide.xrc file!</summary>
   <p><list>
-    <li><a href=#user-content-solution-alienware-dell>Update or uninstall Alienware/Dell software</a></li>
+    <li><a href=#user-content-solution-anti-malware>Disable anti-malware and anti-virus programs</a></li>
   </list></p>
 </details><br>
 
