@@ -88,7 +88,7 @@ For currently unknown reasons, the Windows system log can cause problems if it h
 In the case of CCleaner, this should be able to be avoided by disabling the "Advanced > Windows Event Logs" option.
 </p></details><br>
 
-<details><summary>Update or install Alienware/Dell software</summary><p><a id=solution-alienware-dell></a>
+<details><summary>Update or uninstall Alienware/Dell software</summary><p><a id=solution-alienware-dell></a>
 A crash in this manner is usually caused by a program that creates overlay icons on files.  This is an incompatibility between these programs and Qt, the GUI framework used by MO2.
 
 A known offender of this is software for Alienware or Dell computers that may be called Alien Respawn or Dell Backup and Recovery.  This comes stock on many of their computers.  Installing the most recent version of this software should resolve the issue. Alternatively, uninstalling the software should also fix the issue.
