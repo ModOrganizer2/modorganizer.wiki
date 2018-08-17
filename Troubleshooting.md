@@ -40,6 +40,12 @@ This page is an attempt to dive deeper into some common issues and solutions lis
 </list>
 </p></details><br>
 
+<details><summary>Skyrim SE or SKSE64 crashes when launched through MO2!</summary><p>
+<list>
+  <li><a href=#user-content-solution-firewall>Block Skyrim SE in your firewall</a></li>
+</list>
+</p></details><br>
+
 ## List of possible solutions
 
 <details><summary>Disable anti-malware and anti-virus programs</summary><p><a id=solution-anti-malware></a>
@@ -92,4 +98,10 @@ In the case of CCleaner, this should be able to be avoided by disabling the "Adv
 A crash in this manner is usually caused by a program that creates overlay icons on files.  This is an incompatibility between these programs and Qt, the GUI framework used by MO2.
 
 A known offender of this is software for Alienware or Dell computers that may be called Alien Respawn or Dell Backup and Recovery.  This comes stock on many of their computers.  Installing the most recent version of this software should resolve the issue. Alternatively, uninstalling the software should also fix the issue.
+</p></details><br>
+
+<details><summary>Block Skyrim SE in your firewall</summary><p><a id=solution-firewall></a>
+Skyrim SE has an annoying bug where it can crash when able to connect to the internet.  For some reason, launching the game through MO2 can cause this issue to occur, even if it doesn't occur when the game is launched outside of MO2.  To confirm this is an issue, I suggest you disable your entire internet connection and try again.  Pull the Ethernet cable.  Disable your WiFi antenna.  
+
+If the game launches successfully in that state, block anything remotely related to the game from the internet.  That includes the game itself (SkyrimSE.exe), the Creation Kit (CreationKit.exe), and even SKSE64 (skse64_loader.exe).  You can do this with Windows Firewall.  On Windows 10, you'll want to use the app "Windows Defender Firewall with Advanced Security."
 </p></details><br>
