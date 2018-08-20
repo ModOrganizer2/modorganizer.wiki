@@ -3,7 +3,8 @@ Current v2.1.5 development:
 * Added "enable selected" and "disable selected" to mod list context menu
 * Allowed the user to cancel launching an executable when VFS mapping is canceled
 * Prevented the user from deleting the currently active profile
-* Detect errors when writing downloads to disk (e.g., out of space), notify the user, and cancel the download to prevent corruption and crashes
+* Added detection of errors when writing downloads to disk (e.g., out of space), notify the user, and cancel the download to prevent corruption and crashes
+* Fixed included Paper Dark 3.0.1 theme for disabled menu items (introduced in Dev Build 1)
 
 v2.1.5 Dev Build 1:
 * Fixed plugin sort button for Skyrim VR
