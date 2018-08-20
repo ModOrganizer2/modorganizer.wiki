@@ -1,3 +1,5 @@
+_See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
+
 Current v2.1.5 development:
 * Added "enable selected" and "disable selected" to plugin list context menu
 * Added "enable selected" and "disable selected" to mod list context menu
