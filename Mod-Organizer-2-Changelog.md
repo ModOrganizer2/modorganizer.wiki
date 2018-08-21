@@ -16,7 +16,6 @@
 * Modified mod/plugin load order backups to list from newest to oldest
 
 ### Fixes:
-* Fixed included Paper Dark 3.0.1 theme for disabled menu items (introduced in Dev Build 1)
 * Fixed plugin sort button for Skyrim VR
 * Fixed endorsement of newly downloads mods (broken in 2.1.4)
 * Fixed selecting the active profile when opening the profiles dialog
