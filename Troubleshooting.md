@@ -13,7 +13,7 @@ This page is an attempt to dive deeper into some common issues and solutions lis
 </list>
 </p></details><br>
 
-<details><summary>My mods don't show up in LOOT / Wrye Bash / xEdit!</summary><p>
+<details><summary>My mods don't show up in the game / LOOT / Wrye Bash / xEdit!</summary><p>
 <list>
   <li>Restart your PC</li>
   <li><a href=#user-content-solution-anti-malware>Disable anti-malware and anti-virus programs</a></li>
