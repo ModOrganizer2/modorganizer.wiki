@@ -19,6 +19,7 @@ This page is an attempt to dive deeper into some common issues and solutions lis
   <li><a href=#user-content-solution-anti-malware>Disable anti-malware and anti-virus programs</a></li>
   <li><a href=#user-content-solution-clear-system-log>Do not clear the Windows system log</a></li>
   <li><a href=#user-content-solution-windows-event-log-service>Check the Windows Event Log service</a></li>
+  <li><a href=#user-content-solution-windows-update>Check for pending Windows updates</a></li>
 </list>
 </p></details><br>
 
@@ -107,3 +108,6 @@ Skyrim SE has an annoying bug where it can crash when able to connect to the int
 
 If the game launches successfully in that state, block anything remotely related to the game from the internet.  That includes the game itself (SkyrimSE.exe), the Creation Kit (CreationKit.exe), and even SKSE64 (skse64_loader.exe).  You can do this with Windows Firewall.  On Windows 10, you'll want to use the app "Windows Defender Firewall with Advanced Security."
 </p></details><br>
+
+<details><summary>Check for pending Windows updates</summary><p><a id=solution-windows-update></a>
+Another one where we're not quite sure why it matters.  May be related to the Windows event logging stuff. Install any updates you have pending.  
