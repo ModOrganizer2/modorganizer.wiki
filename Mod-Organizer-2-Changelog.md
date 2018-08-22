@@ -21,6 +21,7 @@
 * Fixed selecting the active profile when opening the profiles dialog
 * Fixed the file category (main, update, etc.) when manually querying info
 * Fixed capitalization of "Open in Explorer" in the mod list context menu (thanks, Freso!)
+* Fixed possible crash during write to disk error
 
 ## v2.1.4
 
