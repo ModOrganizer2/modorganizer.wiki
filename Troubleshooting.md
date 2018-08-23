@@ -1,4 +1,13 @@
-This page is an attempt to dive deeper into some common issues and solutions listed on the [wiki homepage](https://github.com/Modorganizer2/modorganizer/wiki).  Please refer to that page for for other issues.
+This page is an attempt to dive deeper into some common issues and solutions.
+
+Before assuming this is a problem with MO2 please make sure to:
+* Test running things outside Mo2.
+* Testing on a new empty profile (select DefaultGameSettings when creating it)
+* Making sure you don't have leftover mods in your actual game folder and data folder that could cause crashes.
+* Have correct version of script extender for the correct version of the game, as well as all the script extender mods being up to date as well.
+* Disabling Antivirus.
+* Completing Windows Updates.
+* Rebooting PC (using the actual "Restart" option, not shutdown, or it will not help). 
 
 <details><summary><i>Click things with arrows to expand them</i></summary>
 <p>Note: If you see this without clicking on something, this page does not support your browser.  Chrome or Firefox is recommended.</p>
