@@ -22,4 +22,6 @@ MO2 lacks OMOD support.  Most mods should provide an archive version with a .7z 
 
 ### Morrowind
 
-Local game settings must remain enabled!  Disabling them may result in corrupting your profile's settings while leaving local game settings enabled. See [issue #503](https://github.com/ModOrganizer2/modorganizer/issues/503) for more details.  
+**Local game settings must remain enabled!**  Disabling them may result in corrupting your profile's settings while leaving local game settings enabled. See [issue #503](https://github.com/ModOrganizer2/modorganizer/issues/503) for more details.  
+
+**Local game saves do not work!**  You can enable them in the profiles dialog but they won't do anything.
