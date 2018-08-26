@@ -1,5 +1,3 @@
-*Last updated 2018-08-05 for Mod Organizer 2.1.4*
-
 This page attempts to document the current state of MO2's game support and known issues that are specific to certain games.  The following games are supported:
 * Skyrim Special Edition
 * Skyrim
