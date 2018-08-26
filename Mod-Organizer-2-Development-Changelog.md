@@ -21,5 +21,5 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
   * Python: v2.7.14 to v3.7.0
   * SIP: v4.19.8 to v4.19.12
   * Qt: v5.10 to v5.11.1
-* Morrowind: Fixed local game settings
+* Morrowind: Fixed local game settings and local game saves
 * Added arguments to nxmhandler.exe to allow compatibility with Vortex, et al.
