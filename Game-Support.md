@@ -5,7 +5,7 @@ This page attempts to document the current state of MO2's game support and known
 * Skyrim
 * Skyrim VR
 * [Oblivion](#oblivion)
-* Morrowind
+* [Morrowind](#morrowind)
 * Fallout 4
 * Fallout 4 VR
 * Fallout 3
@@ -19,3 +19,7 @@ MO2 lacks OMOD support.  Most mods should provide an archive version with a .7z 
 **STEAM**: OBSE does not work for the Steam version of Oblivion.  
 
 **OTHER**: OBSE DLL plugins need to be manually installed in the Oblivion data folder to work.  
+
+### Morrowind
+
+Local game settings must remain enabled!  Disabling them may result in corrupting your profile's settings while leaving local game settings enabled. See [issue #503](https://github.com/ModOrganizer2/modorganizer/issues/503) for more details.  
