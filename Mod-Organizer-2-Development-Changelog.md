@@ -23,3 +23,4 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
   * Qt: v5.10 to v5.11.1
 * Morrowind: Fixed local game settings and local game saves
 * Added arguments to nxmhandler.exe to allow compatibility with Vortex, et al.
+* Add Added ModGroups contents icon and flag
