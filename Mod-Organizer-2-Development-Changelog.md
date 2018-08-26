@@ -14,7 +14,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added option hide files from BSAs in the Data tab.
 * Changed font of files coming from archives in the conflicts window.
 
-### v2.1.6 Development:
+### v2.1.6 Dev Build 1:
 * Updated libraries...
   * lz4: v1.7.1.2 to v1.8.2
   * PyQT: v5.10 to v5.11.2
