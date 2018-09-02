@@ -16,6 +16,12 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added option hide files from BSAs in the Data tab.
 * Changed font of files coming from archives in the conflicts window.
 
+### v2.1.6 Dev Build x:
+* TTW: Fixed priority of plugins based on TTW documentation
+* Fixed crash in nxmhandler.exe
+* Added exception window for uncaught exceptions in nxmhandler.exe
+* Added refresh button to downloads tab
+
 ### v2.1.6 Dev Build 1:
 * Updated libraries...
   * lz4: v1.7.1.2 to v1.8.2
