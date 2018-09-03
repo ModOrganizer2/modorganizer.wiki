@@ -21,6 +21,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Fixed crash in nxmhandler.exe
 * Added exception window for uncaught exceptions in nxmhandler.exe
 * Added refresh button to downloads tab
+* INI Bakery: Remove dead code and reduce extraneous writes to INI files
 
 ### v2.1.6 Dev Build 1:
 * Updated libraries...
