@@ -1,14 +1,13 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
 
-### v2.2.0 Dev Build 3:
+### v2.2.0 Dev Build x:
 **Known Issues:**
 * Opening a mod Information window and closing seems to mess up conflicts until next refresh.
 * Low performance with big setups, need for a caching system and optimizing duplicated tasks.
 * Archives tab shows incorrect order of archives.
 
 **Changes**
-
 * Added Archive (BSAs) conflict detection following normal plugin loading rules.
 * Added new flags for conflicts between BSAs.
 * Added new flags for conflicts between BSAs and loose files.
@@ -17,6 +16,12 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Changed font of files coming from archives in the conflicts window.
 
 ### v2.1.6 Dev Build x:
+* Changed NXMHandler to support Vortex Nexus link association
+* Added ModGroups flag and icon.
+* Fixed Script Extender Plugins filter to actually look for Dlls.
+* Added new Script Extender Files filter that will only check for the script extender folder.
+* Added filter for Mod Backups.
+* Added option to create a Mod Backup to the modlist context menu.
 * TTW: Fixed priority of plugins based on TTW documentation
 * Fixed crash in nxmhandler.exe
 * Added exception window for uncaught exceptions in nxmhandler.exe
