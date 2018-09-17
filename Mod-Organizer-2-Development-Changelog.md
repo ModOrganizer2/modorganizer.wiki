@@ -28,6 +28,8 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added refresh button to downloads tab
 * INI Bakery: Remove dead code and reduce extraneous writes to INI files
 * Fallout 4: Add Ultra High Resolution DLC to list of primary plugins
+* Automatically set CDN as a preferred server
+* Modify labels on Nexus server settings
 
 ### v2.1.6 Dev Build 1:
 * Updated libraries...
