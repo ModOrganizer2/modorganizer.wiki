@@ -17,7 +17,6 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 ### v2.1.6 Dev Build 2:
 * Changed NXMHandler to support Vortex Nexus link association
-* Added ModGroups flag and icon.
 * Fixed Script Extender Plugins filter to actually look for Dlls.
 * Added new Script Extender Files filter that will only check for the script extender folder.
 * Added filter for Mod Backups.
@@ -28,10 +27,6 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added refresh button to downloads tab
 * INI Bakery: Remove dead code and reduce extraneous writes to INI files
 * Fallout 4: Add Ultra High Resolution DLC to list of primary plugins
-* Renamed "Contains Script Extender" filter to "Contains Script Extender Files" 
-* Added "Contains Script Extender" filter to detect script extender DLL files
-* Added "Mod Backup" filter
-* Added ability to create a mod backup in the mod list context menu
 * Fixed NCC installs not having the correct mod ID
 * Added store/restore of geometry for more dialogs
 * Automatically set CDN as a preferred server
