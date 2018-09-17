@@ -28,8 +28,21 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added refresh button to downloads tab
 * INI Bakery: Remove dead code and reduce extraneous writes to INI files
 * Fallout 4: Add Ultra High Resolution DLC to list of primary plugins
+* Renamed "Contains Script Extender" filter to "Contains Script Extender Files" 
+* Added "Contains Script Extender" filter to detect script extender DLL files
+* Added "Mod Backup" filter
+* Added ability to create a mod backup in the mod list context menu
+* Fixed NCC installs not having the correct mod ID
+* Added store/restore of geometry for more dialogs
 * Automatically set CDN as a preferred server
 * Modify labels on Nexus server settings
+* Morrowind: Don't override filetime order and move inactive plugins to the bottom
+* All games:  Preparations for archive conflict parsing.  Should be no functional change (yet)
+* Updated libraries...
+  * loot-api: v0.13.6 to v0.13.7 (primarily improves performance of the sort button)
+  * OpenSSL: v1.0.2o to v1.0.2p
+  * NMM: v0.65.4 to 0.65.9
+  * ICU: v59.1 to v62.1
 
 ### v2.1.6 Dev Build 1:
 * Updated libraries...
