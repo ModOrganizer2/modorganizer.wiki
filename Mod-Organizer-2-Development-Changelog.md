@@ -15,7 +15,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added option hide files from BSAs in the Data tab.
 * Changed font of files coming from archives in the conflicts window.
 
-### v2.1.6 Dev Build x:
+### v2.1.6 Dev Build 2:
 * Changed NXMHandler to support Vortex Nexus link association
 * Added ModGroups flag and icon.
 * Fixed Script Extender Plugins filter to actually look for Dlls.
