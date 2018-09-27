@@ -17,6 +17,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 ### v2.1.6 Dev Build x:
 * FalloutNV/TTW: Expanded maximum length of sArchiveList to support NVAC
+* Expand version in mod info dialog to 12 characters (thanks, Gaerzi!)
 
 ### v2.1.6 Dev Build 2:
 * Changed NXMHandler to support Vortex Nexus link association
