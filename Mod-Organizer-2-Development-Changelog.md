@@ -19,9 +19,9 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * FalloutNV/TTW: Expanded maximum length of sArchiveList to support NVAC
 * Expand version in mod info dialog to 12 characters (thanks, Gaerzi!)
 * Added new FNIS automatic integration tool by AnyOldName3:
-* * Accessible from the puzzle (tools) icon on the top bar.
-* * You can configure the patches you need once and then automatically generate FNIS files with just one click.
-* * Allows you to select a mod where to output the FNIS files.
+  * Accessible from the puzzle (tools) icon on the top bar.
+  * You can configure the patches you need once and then automatically generate FNIS files with just one click.
+  * Allows you to select a mod where to output the FNIS files.
 
 ### v2.1.6 Dev Build 2:
 * Changed NXMHandler to support Vortex Nexus link association
