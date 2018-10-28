@@ -15,6 +15,14 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added option hide files from BSAs in the Data tab.
 * Changed font of files coming from archives in the conflicts window.
 
+### v2.1.6 Dev Build 4:
+* Added modlist Separators:
+  * Create a new separator by right-clicking on the modlist->All mods->Create Separator.
+  * These are in Bold and have centralized text to be more easily distinguished.
+  * You can rename separators. set a category for them and add a Note.
+  * There are more features planned for separators, like color and ability to hide the following mods.
+* Marginally improved modlist and Log view performance when displaying lots of items.
+
 ### v2.1.6 Dev Build 3:
 * FalloutNV/TTW: Expanded maximum length of sArchiveList to support NVAC
 * Expand version in mod info dialog to 12 characters (thanks, Gaerzi!)
