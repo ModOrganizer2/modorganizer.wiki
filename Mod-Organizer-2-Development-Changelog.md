@@ -15,6 +15,9 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added option hide files from BSAs in the Data tab.
 * Changed font of files coming from archives in the conflicts window.
 
+### v2.1.6 Dev Build x:
+* Fixed a crash when extracting an archive fails
+
 ### v2.1.6 Dev Build 4:
 * Added modList Separators:
   * Create a new Separator by right-clicking on the modlist->All mods->Create Separator.
