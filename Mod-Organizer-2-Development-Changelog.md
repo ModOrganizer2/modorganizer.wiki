@@ -22,6 +22,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added send to top/bottom options to the mod list and plugin list
 * Added ability to customize colors for conflict and plugin highlights in Setting.
 * Added Visual Studio 15 and Skyrim themes by chintsu.
+* Fixed mods/plugins highlighting when selecting multiple mods or multiple plugins.
 
 * In Dev Improvements:
   * Fixed separators not getting deleted while deleting multiple items.
