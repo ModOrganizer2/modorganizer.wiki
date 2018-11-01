@@ -18,6 +18,15 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 ### v2.1.6 Dev Build x:
 * Fixed a crash when extracting an archive fails
 * Added send to top/bottom options to the mod list and plugin list
+* Added ability to customize colors for conflict and plugin highlights in Setting.
+* Added Visual Studio 15 and Skyrim themes by chintsu.
+
+* In Dev Improvements:
+  * Fixed separators not getting deleted while deleting multiple items.
+  * Changed cancel button of ColorSelectionDialog to leave previous selected color.
+  * Added reset color context menu option.
+  * Fixed missing Category selection options for Separators.
+  * Changed "Create new Separator" to make it appear over the currently selected mod instead of the bottom of loadorder.
 
 ### v2.1.6 Dev Build 4:
 * Added modList Separators:
