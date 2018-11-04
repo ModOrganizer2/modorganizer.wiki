@@ -16,6 +16,11 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Changed font of files coming from archives in the conflicts window.
 
 ### v2.1.6 Dev Build x:
+* Added send to priority option to the mod list and plugin list
+* In Dev Improvements:
+  * Disable send to commands when sorting by other than priority
+  * Don't change priority of new separator to -1 when right-clicking overwrite
+  * Show separators with the "checked" filter
 
 ### v2.1.6 Dev Build 5:
 * Fixed a crash when extracting an archive fails
@@ -23,7 +28,6 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added ability to customize colors for conflict and plugin highlights in Setting.
 * Added Visual Studio 15 and Skyrim themes by chintsu.
 * Fixed mods/plugins highlighting when selecting multiple mods or multiple plugins.
-
 * In Dev Improvements:
   * Fixed separators not getting deleted while deleting multiple items.
   * Changed cancel button of ColorSelectionDialog to leave previous selected color.
