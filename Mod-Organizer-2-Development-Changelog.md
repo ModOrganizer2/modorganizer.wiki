@@ -17,6 +17,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 ### v2.1.6 Dev Build x:
 * Added send to priority option to the mod list and plugin list
+* Changed the run button to prevent the user from clicking it more than once
 * In Dev Improvements:
   * Disable send to commands when sorting by other than priority
   * Don't change priority of new separator to -1 when right-clicking overwrite
