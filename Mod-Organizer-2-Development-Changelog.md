@@ -15,6 +15,9 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added option hide files from BSAs in the Data tab.
 * Changed font of files coming from archives in the conflicts window.
 
+### v2.1.6 Dev Build x:
+* Modified paths settings to prevent extraneous characters from being saved
+
 ### v2.1.6 Dev Build 5, Patch 1:
 * Added send to priority option to the mod list and plugin list
 * Changed the run button to prevent the user from clicking it more than once
