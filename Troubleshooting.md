@@ -24,6 +24,7 @@ Before assuming this is a problem with MO2 please make sure to:
 
 <details><summary>My mods don't show up in the game / LOOT / Wrye Bash / xEdit!</summary><p>
 <list>
+  <li>Make sure you are running the game/tool using MO2</li>
   <li>Restart your PC</li>
   <li><a href=#user-content-solution-anti-malware>Disable anti-malware and anti-virus programs</a></li>
   <li><a href=#user-content-solution-clear-system-log>Do not clear the Windows system log</a></li>
