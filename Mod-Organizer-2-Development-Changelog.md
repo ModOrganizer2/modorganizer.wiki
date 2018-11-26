@@ -20,6 +20,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added a cancel button and related behavior to "Start Steam?" dialog
 * Improved spacing and sorting in the plugins settings tab
 * Prevented the user from setting a mod to a negative priority
+* Prevented the user from renaming unmanaged and DLC mods
 
 ### v2.1.6 Dev Build 5, Patch 1:
 * Added send to priority option to the mod list and plugin list
