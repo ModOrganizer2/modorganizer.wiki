@@ -17,8 +17,9 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 ### v2.1.6 Dev Build x:
 * Modified paths settings to prevent extraneous characters from being saved
-* Add cancel button and related behavior to "Start Steam?" dialog
-* Improve spacing and sorting in the plugins settings tab
+* Added a cancel button and related behavior to "Start Steam?" dialog
+* Improved spacing and sorting in the plugins settings tab
+* Prevented the user from setting a mod to a negative priority
 
 ### v2.1.6 Dev Build 5, Patch 1:
 * Added send to priority option to the mod list and plugin list
