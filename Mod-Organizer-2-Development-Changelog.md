@@ -21,6 +21,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Improved spacing and sorting in the plugins settings tab
 * Prevented the user from setting a mod to a negative priority
 * Prevented the user from renaming unmanaged and DLC mods
+* Added the ability to blacklist executables from the virtual file system (Settings->Workarounds->Configure Executables Blacklist)
 
 ### v2.1.6 Dev Build 5, Patch 1:
 * Added send to priority option to the mod list and plugin list
