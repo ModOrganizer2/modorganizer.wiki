@@ -15,6 +15,9 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added option hide files from BSAs in the Data tab.
 * Changed font of files coming from archives in the conflicts window.
 
+### v2.1.6 Dev Build x:
+* FO3/FNV/TTW: Added the GECK INI files to the MO2 handled INIs.
+
 ### v2.1.6 Dev Build 6:
 * Modified paths settings to prevent extraneous characters from being saved
 * Added a cancel button and related behavior to "Start Steam?" dialog
