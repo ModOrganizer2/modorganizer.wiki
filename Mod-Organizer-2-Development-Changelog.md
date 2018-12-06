@@ -19,6 +19,8 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * FO3/FNV/TTW: Added the GECK INI files to the MO2 handled INIs.
 * Changed Data tab to show empty directories in the virtual folder. 
 * Changed Data tab to show folders and file icons so that it looks more like an actual explorer.
+* Updated mod list to create empty mods where the user right-clicks.
+* Improved robustness of automatic archive invalidation and other per-profile settings.
 
 ### v2.1.6 Dev Build 6:
 * Modified paths settings to prevent extraneous characters from being saved
