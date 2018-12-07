@@ -21,6 +21,8 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Changed Data tab to show folders and file icons so that it looks more like an actual explorer.
 * Updated mod list to create empty mods where the user right-clicks.
 * Improved robustness of automatic archive invalidation and other per-profile settings.
+* Fixed USVFS issue causing mods to not show if Windows Event Logs are cleared manually or with CCleaner.
+* Fixed USVFS issue that prevents creating BodySlide presets.
 
 ### v2.1.6 Dev Build 6:
 * Modified paths settings to prevent extraneous characters from being saved
