@@ -21,7 +21,8 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Changed Data tab to show folders and file icons so that it looks more like an actual explorer.
 * Updated mod list to create empty mods where the user right-clicks.
 * Improved robustness of automatic archive invalidation and other per-profile settings.
-  * **WARNING:**  This may affect your profile settings in the profile settings window.  It would be prudent to double-check these when updating to this build.  This change may not be backwards compatible with older versions of MO2.
+  * **WARNING:**  This may affect your profile settings in the profile settings window.  It would be prudent to double-check these settings when updating to this build.  This change may not be backwards compatible with older versions of MO2.
+* Renamed "local game settings" and "local savegames" to be more descriptive.
 * Fixed USVFS issue causing mods to not show if Windows Event Logs are cleared manually or with CCleaner.
 * Fixed USVFS issue that prevents creating BodySlide presets.
 
