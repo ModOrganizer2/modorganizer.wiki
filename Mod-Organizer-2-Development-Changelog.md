@@ -16,6 +16,14 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Changed font of files coming from archives in the conflicts window.
 
 ### v2.1.6 Dev Build x:
+* Improved refresh of archives list and save games when changing profile settings
+* Added option to reset MO window geometries (Settings->Workarounds->Reset Window Geometries)
+* Added option to not lock MO when launching an executable (Settings->Workarounds->Lock GUI when running executable)
+* Added SkyrimVR, TTW, and Morrowind to list of suggested instance names
+* Added notes column to mod list (see notes tab in mod info dialog)
+* Added Ctrl-F shortcut to select name filter in mod list and plugin list
+
+### v2.1.6 Dev Build 8:
 * FO3/FNV/TTW: Added the GECK INI files to the MO2 handled INIs.
 * Changed Data tab to show empty directories in the virtual folder. 
 * Changed Data tab to show folders and file icons so that it looks more like an actual explorer.
