@@ -25,6 +25,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Renamed "local game settings" and "local savegames" to be more descriptive.
 * Fixed USVFS issue causing mods to not show if Windows Event Logs are cleared manually or with CCleaner.
 * Fixed USVFS issue that prevents creating BodySlide presets.
+* Added button to clear Geometry data in the workaround settings, to fix UI glitches.
 
 ### v2.1.6 Dev Build 6:
 * Modified paths settings to prevent extraneous characters from being saved
