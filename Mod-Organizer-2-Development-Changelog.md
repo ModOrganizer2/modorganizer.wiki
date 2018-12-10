@@ -22,6 +22,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added SkyrimVR, TTW, and Morrowind to list of suggested instance names
 * Added notes column to mod list (see notes tab in mod info dialog)
 * Added Ctrl-F shortcut to select name filter in mod list and plugin list
+* Fixed file attributes issue that causes XDI.esm to be installed incorrectly
 
 ### v2.1.6 Dev Build 8:
 * FO3/FNV/TTW: Added the GECK INI files to the MO2 handled INIs.
