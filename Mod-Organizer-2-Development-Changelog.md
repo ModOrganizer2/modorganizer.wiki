@@ -65,6 +65,13 @@ TGitCache.exe, Steam.exe, GameOverlayUI.exe.
 * Added dialog that appears when the virtual file system fails in a way that no logs are generated.
 
 ## Improvements
+* Improved profile-specific options to clarify usage:
+    * "Local game settings" is now "Use profile-specific Game INI files".
+    * "Local gamesaves" is now "Use profile-specific Savegames".
+    * Added tooltips to these options to explain their usage.
+* Improved profile-specific options to be stored in settings.ini in the specific profile instead of determined by the state of certain files.
+    * **WARNING:** It would be prudent to double-check that your profile settings are preserved after the update.  If you downgrade to MO 2.1.5 or earlier, you may need to reapply the profile specific options.
+    * **NOTE:** Previously, the "Local game settings" option would be enabled on new instances, profiles, etc.  This is no longer the case.  If you want local game settings to be enabled, you must enable it manually!
 * Removed the hint button from some dialogs as there were no hints.
 * Improved automatic INI changes to only write to INI files if the setting would change.
 * Improved automatic archive invalidation feature to re-establish archive invalidation when launching an executable.
@@ -87,12 +94,7 @@ TGitCache.exe, Steam.exe, GameOverlayUI.exe.
 * Improved renaming a mod to prevent the user from renaming unmanaged mods and DLC.
 * Improved the data tab to show folder and file icons.
 * Improved the data tab to show empty folders.
-* Improved profile-specific options to clarify usage:
-    * "Local game settings" is now "Use profile-specific Game INI files".
-    * "Local gamesaves" is now "Use profile-specific Savegames".
-    * Added tooltips to these options to explain their usage.
-* Improved profile-specific options to be stored in settings.ini in the specific profile instead of determined by the state of certain files.
-    * **WARNING:** It would be prudent to double-check that your profile settings are preserved after the update.  If you downgrade to MO 2.1.5 or earlier, you may need to reapply the profile specific options.
+
 * Improved the instance name selection dialog by adding SkyrimVR, TTW, and Morrowind.
 * Improved the instance name selection dialog by clarifying the usage of the name. 
 * Improved the Notes tab of the mod info dialog to explain its function.
