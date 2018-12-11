@@ -102,6 +102,8 @@ TGitCache.exe, Steam.exe, GameOverlayUI.exe.
 * Improved the instance name selection dialog by clarifying the usage of the name. 
 * Improved the Notes tab of the mod info dialog to explain its function.
 * Improved the tools menu by sorting the tools by name.
+* Improved the tools menu by allowing plugins to define submenus.  
+    * Giving the plugin a display name of "XYZ/foobar" will create a submenu called "XYZ" with the action "foobar" in it.  Any other plugins with the same submenu will be grouped together and listed alphabetically.  Currently, this only allows a submenu depth of 1.
 * NXM handler improvements:
     * Added Morrowind to the list of known games.
     * Added support for passing arguments to registered binaries (allows support for Vortex).
