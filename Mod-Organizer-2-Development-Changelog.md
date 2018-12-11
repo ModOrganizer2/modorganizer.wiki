@@ -15,108 +15,118 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added option hide files from BSAs in the Data tab.
 * Changed font of files coming from archives in the conflicts window.
 
-### v2.1.6 Dev Build x:
-* Improved refresh of archives list and save games when changing profile settings
-* Added option to reset MO window geometries (Settings->Workarounds->Reset Window Geometries)
-* Added option to not lock MO when launching an executable (Settings->Workarounds->Lock GUI when running executable)
-* Added SkyrimVR, TTW, and Morrowind to list of suggested instance names
-* Added notes column to mod list (see notes tab in mod info dialog)
-* Added Ctrl-F shortcut to select name filter in mod list and plugin list
-* Fixed file attributes issue that causes XDI.esm to be installed incorrectly
+# v2.1.6:
+## Fixes
+* Fixed extracting files with POSIX file attributes (fixes installation problems with XDI.esm).
+* Fixed the virtual file system failing when Windows event logs have been cleared (fixes issues with CCleaner, Windows Updates, and blank USVFS logs).
+* Fixed the virtual file system failing to create files that were previously created and deleted (fixes issues with Bodyslide and *possibly* Wrye Bash).
+* Fixed NCC installs ending up with an incorrect mod ID.
+* Fixed NCC installs adding a space to the end of mod names.
+* Fixed crash when 7-zip fails to extract a file.
+* Fixed ESMs being disabled when disabling a mod when there are other mods with the same ESM available.
 
-### v2.1.6 Dev Build 8:
-* FO3/FNV/TTW: Added the GECK INI files to the MO2 handled INIs.
-* Changed Data tab to show empty directories in the virtual folder. 
-* Changed Data tab to show folders and file icons so that it looks more like an actual explorer.
-* Updated mod list to create empty mods where the user right-clicks.
-* Improved robustness of automatic archive invalidation and other per-profile settings.
-  * **WARNING:**  This may affect your profile settings in the profile settings window.  It would be prudent to double-check these settings when updating to this build.  This change may not be backwards compatible with older versions of MO2.
-* Renamed "local game settings" and "local savegames" to be more descriptive.
-* Fixed USVFS issue causing mods to not show if Windows Event Logs are cleared manually or with CCleaner.
-* Fixed USVFS issue that prevents creating BodySlide presets.
-
-### v2.1.6 Dev Build 6:
-* Modified paths settings to prevent extraneous characters from being saved
-* Added a cancel button and related behavior to "Start Steam?" dialog
-* Improved spacing and sorting in the plugins settings tab
-* Prevented the user from setting a mod to a negative priority
-* Prevented the user from renaming unmanaged and DLC mods
-* Added the ability to blacklist executables from the virtual file system (Settings->Workarounds->Configure Executables Blacklist)
-
-### v2.1.6 Dev Build 5, Patch 1:
-* Added send to priority option to the mod list and plugin list
-* Changed the run button to prevent the user from clicking it more than once
-* In Dev Improvements:
-  * Disable send to commands when sorting by other than priority
-  * Don't change priority of new separator to -1 when right-clicking overwrite
-  * Show separators with the "checked" filter
-
-### v2.1.6 Dev Build 5:
-* Fixed a crash when extracting an archive fails
-* Added send to top/bottom options to the mod list and plugin list
-* Added ability to customize colors for conflict and plugin highlights in Setting.
-* Added Visual Studio 15 and Skyrim themes by chintsu.
-* Fixed mods/plugins highlighting when selecting multiple mods or multiple plugins.
-* In Dev Improvements:
-  * Fixed separators not getting deleted while deleting multiple items.
-  * Changed cancel button of ColorSelectionDialog to leave previous selected color.
-  * Added reset color context menu option.
-  * Fixed missing Category selection options for Separators.
-  * Changed "Create new Separator" to make it appear over the currently selected mod instead of the bottom of loadorder.
-
-### v2.1.6 Dev Build 4:
-* Added modList Separators:
-  * Create a new Separator by right-clicking on the modlist->All mods->Create Separator.
-  * These are in Bold and have centralized text to be more easily distinguished.
-  * You can rename separators, set categories and add Notes to them.
-  * You can set a custom Color for the separator by right-clicking->Select Color.
-  * Color will show up on the scroll bar for easier navigation.
-  * There are more features planned for separators, like the ability to hide the following mods.
-* Improved modlist and Log view performance when populated with lots of items.
-
-### v2.1.6 Dev Build 3:
-* FalloutNV/TTW: Expanded maximum length of sArchiveList to support NVAC
-* Expand version in mod info dialog to 12 characters (thanks, Gaerzi!)
+## New Features
 * Added new FNIS automatic integration tool by AnyOldName3:
-  * Accessible from the puzzle (tools) icon on the top bar.
-  * You can configure the patches you need once and then automatically generate FNIS files with just one click.
-  * Allows you to select a mod where to output the FNIS files.
-* Changed "Ignore missing game data" to no longer just make an empty Textures folder and instead save properly the choice.
-* Changed NXMHandler to use the first "other" handler if a game's handler is not found.
-* Updated libraries (lz4, NMM, PyQt, Qt, SIP)
-* Increased filter view size to not cut off filter names
+    * Accessible from the puzzle (tools) icon on the top bar.
+    * You can configure the patches you ned once and then automatically generate FNIS files with just one click.
+    * Allows you to select a mod where to output the FNIS files.
+    * **WARNING:** If you have GenerateFNISforUser.exe configured as an executable, disable the "Create files in mod instead of overwrite" option.
+* Added separators for the mod list:
+    * To create a separator, select the "create separator" option next to the "create empty mod" option in the mod list context menu.
+    * Custom colors may be assigned to separators by right-clicking the separator and choosing the "select color..." option.  Separator colors will be displayed in the mod list scrollbar to help you find them.
+    * Custom colors may be removed from separators by right-clicking the separator and choosing the "reset color" option.
+* Added "send to" functionality to the mod list and plugin list context menus:
+    * Selecting "top" or "bottom" will send the mod or plugin to the top or bottom of the list.
+    * Selecting "priority..." will allow you to set a specific priority for the mod or plugin.
+    * Selecting "separator..." in the mod list only will allow you to send the bottom of a section as defined by your separators.
+* Added executable blacklisting.  This prevents executables from being hooked by the virtual file system.  This can be used to prevent situations where a random program, e.g. Steam.exe, is hooked after running an executable.
+    * This option is accessible in the workarounds settings with the "Configurable Executables Blacklist"
+    * The default blacklist contains these programs: Chrome.exe, Firefox.exe, TSVNCache.exe, 
+TGitCache.exe, Steam.exe, GameOverlayUI.exe.
+* Added a notes column to the mod list:
+    * The data in this column can be set in the mod info dialog (double-click the mod) in the Notes tab.  The top entry field will be shown in the column.  The bottom entry field will be shown in the tooltip you get when hovering over the column.
+    * This column is hidden by default.  It may be shown by right-clicking the column headers in the mod list (Mod Name, Priority, etc.) and checking Notes.  
+    * **WARNING:** The notes column will appear to the right of the priority column.  You'll probably have to scroll over to see it.
+* Added support for .modgroups files.  They will be shown in the contents column, the flags column, and are an allowed top level game data file.
+* Added refresh button to downloads tab.
+* Added "Contains Script Extender Files" filter to report any mods with a script extender folder (no DLLs required).
+* Added "Mod Backup" filter to display mod backups.
+* Added the ability to create a mod backup from the mod list context menu.
+* Added window geometry memory (size, shape, etc.) for many dialogs and windows.
+* Added the ability to reset window geometry memory in the workarounds settings.
+* Added the ability to customize the color of conflict highlighting and plugin hightling in the general settings.  This is especially useful for users of dark themes.
+* Added the ability to prevent locking the MO GUI when running an executable.  This option is available in the workarounds settings by clearing "Lock GUI when running executable".  
+    * **WARNING:** Disable this setting at your own risk.
+* Added keyboard shortcuts for the mod list and plugin list name filters.  Ctrl+F will select the filter.  ESC will clear the filter when the filter is selected.
+* Added the following community themes:
+    * VS2015 variants and Skyrim, courtesy of chintsu!
+    * Night Eyes, courtesy of ciathyza!
+    * Transparent variants (101 Green, BOSS, Skyrim), courtesy of Gernash!
+* Added dialog that appears when the virtual file system fails in a way that no logs are generated.
 
-### v2.1.6 Dev Build 2:
-* Changed NXMHandler to support Vortex Nexus link association
-* Fixed Script Extender Plugins filter to actually look for Dlls.
-* Added new Script Extender Files filter that will only check for the script extender folder.
-* Added filter for Mod Backups.
-* Added option to create a Mod Backup to the modlist context menu.
-* TTW: Fixed priority of plugins based on TTW documentation
-* Fixed crash in nxmhandler.exe
-* Added exception window for uncaught exceptions in nxmhandler.exe
-* Added refresh button to downloads tab
-* INI Bakery: Remove dead code and reduce extraneous writes to INI files
-* Fallout 4: Add Ultra High Resolution DLC to list of primary plugins
-* Fixed NCC installs not having the correct mod ID
-* Added store/restore of geometry for more dialogs
-* Automatically set CDN as a preferred server
-* Modify labels on Nexus server settings
-* Morrowind: Don't override filetime order and move inactive plugins to the bottom
-* All games:  Preparations for archive conflict parsing.  Should be no functional change (yet)
-* Updated libraries...
-  * loot-api: v0.13.6 to v0.13.7 (primarily improves performance of the sort button)
-  * OpenSSL: v1.0.2o to v1.0.2p
-  * NMM: v0.65.4 to 0.65.9
-  * ICU: v59.1 to v62.1
+## Improvements
+* Removed the hint button from some dialogs as there were no hints.
+* Improved automatic INI changes to only write to INI files if the setting would change.
+* Improved automatic archive invalidation feature to re-establish archive invalidation when launching an executable.
+* Improved refreshing of data when profile settings have changed.
+* Improved "Contains Script Extender" filter to look for the existence of plugins (DLLs).
+* Improved Nexus download settings to automatically set the CDN as a preferred server.  Premium users should still get premium speeds from the CDN.  Most users will not need to change these settings.
+* Improved the mod version field to allow up to 12 characters.
+* Improved "ignore missing game data" option to not create an empty textures folder.
+* Improved filter pane size to not cut off filter names with standard configurations.
+* Improved performance of the main window when a lot of data is being displayed.
+* Improved "create empty mod" to create the mod at the priority where you've right-clicked.
+* Improved mod and plugin highlights when selecting multiple mods or multiple plugins.
+* Improved instance switching when MO is launched with moshortcut://<instance>:.
+* Improved the "run" button by not allowing the user to press it more than once.
+* Improved paths settings to prevent extraneous characters from being saved (e.g., an extra slash in the overwrite setting which breaks everything).
+* Improved "Start Steam?" dialog to include a cancel button.  The executable will not be launched if this is selected.
+* Improved plugins settings to display the full name of each setting.
+* Improved plugins settings to sort the installed plugins.
+* Improved setting a mod priority to prevent the user from entering a negative priority.
+* Improved renaming a mod to prevent the user from renaming unmanaged mods and DLC.
+* Improved the data tab to show folder and file icons.
+* Improved the data tab to show empty folders.
+* Improved profile-specific options to clarify usage:
+    * "Local game settings" is now "Use profile-specific Game INI files".
+    * "Local gamesaves" is now "Use profile-specific Savegames".
+    * Added tooltips to these options to explain their usage.
+* Improved profile-specific options to be stored in settings.ini in the specific profile instead of determined by the state of certain files.
+    * **WARNING:** It would be prudent to double-check that your profile settings are preserved after the update.  If you downgrade to MO 2.1.5 or earlier, you may need to reapply the profile specific options.
+* Improved the instance name selection dialog by adding SkyrimVR, TTW, and Morrowind.
+* Improved the instance name selection dialog by clarifying the usage of the name. 
+* Improved the Notes tab of the mod info dialog to explain its function.
+* NXM handler improvements:
+    * Added Morrowind to the list of known games.
+    * Added support for passing arguments to registered binaries (allows support for Vortex).
+    * Fixed adding arguments when adding an unknown binary from the registry.
+    * Fixed crash when NXM:// registry entry is invalid or missing.
+    * Added dialog to display exceptions.
+    * Added support for "other" games.  If no registered handler is found for the game specified, the first "other" entry found will be used.
+* Python plugin improvements:
+    * Added missing PyUnicode_Check which prevented QVariants being created from Python 3 strings.
+    * Fixed typo preventing IOrganizer::setPluginSetting from being used in Python.
+    * Added forgotten PyDict_Check.
+    * Added support for the default (invalid) QVariant.
+    * Added working version of IOrganizer::waitForApplication 
+    * Updates to support move from Python 2 to Python 3
+        * **NOTE:** All third-party Python plugins will need to be updated after updating to this version.
 
-### v2.1.6 Dev Build 1:
-* Updated libraries...
-  * lz4: v1.7.1.2 to v1.8.2
-  * PyQT: v5.10 to v5.11.2
-  * Python: v2.7.14 to v3.7.0
-  * SIP: v4.19.8 to v4.19.12
-  * Qt: v5.10 to v5.11.1
-* Morrowind: Fixed local game settings and local game saves
-* Added arguments to nxmhandler.exe to allow compatibility with Vortex, et al.
-* Added Added ModGroups contents icon and flag
+## Game-Specific Changes
+* FO3, FNV, TTW: Added support for GECKCustom.ini and GECKPrefs.ini.
+* FNV, TTW: Extended the maximum archive string length to 8192 character to support NVAC.
+* FO4: Added Ultra High Resolution DLC to the list of primary plugins.
+* Morrowind: Added support for local gamesaves.
+* Morrowind: Don't override filetime order and move inactive plugins to the bottom.
+
+## Miscellaneous
+* Updated libraries and tools:
+    * Python from 2.7.14 to 3.7.0
+    * ICU from 59.1 to ICU 62.1
+    * loot-api from 0.13.6 to 0.13.7
+    * lz4 from v1.8.1.2 to v1.8.3
+    * NMM from 0.65.4 to 0.65.10
+    * OpenSSL from 1.0.2o to 1.0.2p
+    * SIP from 4.19.8 to 4.19.13
+    * Qt from 5.10.0 to 5.11.2
+
