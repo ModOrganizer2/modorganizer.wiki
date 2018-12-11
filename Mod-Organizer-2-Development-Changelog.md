@@ -63,6 +63,7 @@ TGitCache.exe, Steam.exe, GameOverlayUI.exe.
     * Night Eyes, courtesy of ciathyza!
     * Transparent variants (101 Green, BOSS, Skyrim), courtesy of Gernash!
 * Added dialog that appears when the virtual file system fails in a way that no logs are generated.
+* Added a lockout of the MO GUI when full refreshes are happening.  Interacting during this period is known to cause crashes.
 
 ## Improvements
 * Improved profile-specific options to clarify usage:
@@ -97,6 +98,7 @@ TGitCache.exe, Steam.exe, GameOverlayUI.exe.
 * Improved the instance name selection dialog by adding SkyrimVR, TTW, and Morrowind.
 * Improved the instance name selection dialog by clarifying the usage of the name. 
 * Improved the Notes tab of the mod info dialog to explain its function.
+* Improved the tools menu by sorting the tools by name.
 * NXM handler improvements:
     * Added Morrowind to the list of known games.
     * Added support for passing arguments to registered binaries (allows support for Vortex).
