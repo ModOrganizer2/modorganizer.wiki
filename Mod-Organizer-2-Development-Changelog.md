@@ -112,6 +112,7 @@ TGitCache.exe, Steam.exe, GameOverlayUI.exe.
     * Fixed crash when NXM:// registry entry is invalid or missing.
     * Added dialog to display exceptions.
     * Added support for "other" games.  If no registered handler is found for the game specified, the first "other" entry found will be used.
+    * Added the name of the game to the dialog that pops up when no registered handler is found.
 * Python plugin improvements:
     * Added missing PyUnicode_Check which prevented QVariants being created from Python 3 strings.
     * Fixed typo preventing IOrganizer::setPluginSetting from being used in Python.
