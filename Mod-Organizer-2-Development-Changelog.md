@@ -71,7 +71,7 @@ TGitCache.exe, Steam.exe, GameOverlayUI.exe.
 * Improved refreshing of data when profile settings have changed.
 * Improved "Contains Script Extender" filter to look for the existence of plugins (DLLs).
 * Improved Nexus download settings to automatically set the CDN as a preferred server.  Premium users should still get premium speeds from the CDN.  Most users will not need to change these settings.
-* Improved the mod version field to allow up to 12 characters.
+* Improved the mod version field to allow up to 12 characters, courtesy of Gaerzi.
 * Improved "ignore missing game data" option to not create an empty textures folder.
 * Improved filter pane size to not cut off filter names with standard configurations.
 * Improved performance of the main window when a lot of data is being displayed.
