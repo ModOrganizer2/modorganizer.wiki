@@ -94,7 +94,6 @@ TGitCache.exe, Steam.exe, GameOverlayUI.exe.
 * Improved renaming a mod to prevent the user from renaming unmanaged mods and DLC.
 * Improved the data tab to show folder and file icons.
 * Improved the data tab to show empty folders.
-
 * Improved the instance name selection dialog by adding SkyrimVR, TTW, and Morrowind.
 * Improved the instance name selection dialog by clarifying the usage of the name. 
 * Improved the Notes tab of the mod info dialog to explain its function.
