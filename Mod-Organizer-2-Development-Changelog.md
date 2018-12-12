@@ -35,6 +35,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
     * To create a separator, select the "create separator" option next to the "create empty mod" option in the mod list context menu.
     * Custom colors may be assigned to separators by right-clicking the separator and choosing the "select color..." option.  Separator colors will be displayed in the mod list scrollbar to help you find them.
     * Custom colors may be removed from separators by right-clicking the separator and choosing the "reset color" option.
+    * Collapsible Separators are planned but pose some significant implementation difficulties, so it might take a little longer for this feature to arrive.
 * Added "send to" functionality to the mod list and plugin list context menus:
     * Selecting "top" or "bottom" will send the mod or plugin to the top or bottom of the list.
     * Selecting "priority..." will allow you to set a specific priority for the mod or plugin.
