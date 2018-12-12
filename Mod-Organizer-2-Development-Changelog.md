@@ -62,6 +62,7 @@ TGitCache.exe, Steam.exe, GameOverlayUI.exe.
     * VS2015 variants and Skyrim, courtesy of chintsu!
     * Night Eyes, courtesy of ciathyza!
     * Transparent variants (101 Green, BOSS, Skyrim), courtesy of Gernash!
+    * Updated Paper Dark and Paper Light themes, courtesy of 6788-00!
 * Added dialog that appears when the virtual file system fails in a way that no logs are generated.
 * Added a lockout of the MO GUI when full refreshes are happening.  Interacting during this period is known to cause crashes.
 * Added the ability to change the path to the managed game in the paths settings.
