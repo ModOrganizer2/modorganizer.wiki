@@ -24,6 +24,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Fixed NCC installs adding a space to the end of mod names.
 * Fixed crash when 7-zip fails to extract a file.
 * Fixed ESMs being disabled when disabling a mod when there are other mods with the same ESM available.
+* Fixed FOMOD installs that contain read-only files.
 
 ## New Features
 * Added new FNIS automatic integration tool by AnyOldName3:
