@@ -33,7 +33,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * New installer!:
    * All files are downloaded with the installer.  No more errors about being unable to download files.
    * The default install path is now "C:\Modding\MO2" in order to avoid UAC issues with portable instances.
-   * The installer will remember your previous install path in future updates.
+   * The installer will remember your previous install path in future automatic updates.
 * Added separators for the mod list:
    * To create a separator, select the "create separator" option next to the "create empty mod" option in the mod list context menu.
    * Custom colors may be assigned to separators by right-clicking the separator and choosing the "select color..." option.  Separator colors will be displayed in the mod list scrollbar to help you find them.
