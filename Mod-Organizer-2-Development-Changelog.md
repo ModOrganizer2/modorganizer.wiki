@@ -80,14 +80,14 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 * Improved profile-specific options to clarify usage:
    * "Local game settings" is now "Use profile-specific Game INI files".
-   * "Local gamesaves" is now "Use profile-specific Savegames".
+   * "Local gamesaves" is now "Use profile-specific Save Games".
    * Added tooltips to these options to explain their usage.
 * Improved profile-specific options to be stored in settings.ini in the specific profile instead of determined by the state of certain files.
    * **WARNING:** It would be prudent to double-check that your profile settings are preserved after the update.  If you downgrade to MO 2.1.5 or earlier, you may need to reapply the profile specific options.
-   * **NOTE:** Previously, the "Local game settings" option would be enabled on new instances, profiles, etc.  This is no longer the case.  If you want local game settings to be enabled, you must enable it manually!
 * Removed the hint button from some dialogs as there were no hints.
 * Improved automatic INI changes to only write to INI files if the setting would change.
 * Improved automatic archive invalidation feature to re-establish archive invalidation when launching an executable.
+* Improved profile-specific game settings feature to re-establish profile-specific game settings if INI files go missing.
 * Improved refreshing of data when profile settings have changed.
 * Improved "Contains Script Extender" filter to look for the existence of plugins (DLLs).
 * Improved Nexus download settings to automatically set the CDN as a preferred server.  Premium users should still get premium speeds from the CDN.  Most users will not need to change these settings.
