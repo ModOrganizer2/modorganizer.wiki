@@ -31,7 +31,8 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 ## New Features
 
 * New installer!:
-   * All files are downloaded with the installer.  No more errors about being unable to download files.
+   * All MO2 files are downloaded with the installer.  No more errors about being unable to download MO2 files.
+   * External dependencies like Microsoft Visual C++ 2017 Redistributables will be downloaded and installed as needed.
    * The default install path is now "C:\Modding\MO2" in order to avoid UAC issues with portable instances.
    * The installer will remember your previous install path in future automatic updates.
 * Added separators for the mod list:
