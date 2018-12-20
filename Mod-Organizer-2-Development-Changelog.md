@@ -76,6 +76,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added a lockout of the MO GUI when full refreshes are happening.  Interacting during this period is known to cause crashes.
 * Added the ability to change the path to the managed game in the paths settings.
 * Added "open origin in explorer" option to the plugin list context menu.
+* Added "open INIs folder" option in navigation menu
 
 ## Improvements
 
@@ -116,6 +117,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Improved the tools menu by allowing plugins to define submenus.
    * Giving the plugin a display name of "XYZ/foobar" will create a submenu called "XYZ" with the action "foobar" in it.  Any other plugins with the same submenu will be grouped together and listed alphabetically.  Currently, this only allows a submenu depth of 1.
 * Improved game detection by no longer requiring a game launcher to be present.
+* Improved "open instance folder" navigation option to open the instance folder instead of the base directory folder.
 * NXM handler improvements:
    * Added Morrowind to the list of known games.
    * Added support for passing arguments to registered binaries (allows support for Vortex).
