@@ -25,9 +25,9 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added dialog that will clear the read-only flag on INI files when writing to them.
 * Added dialogs to catch and report exceptions that happen when closing MO2.
 * Added enumerations for plugin states and mod states for python plugins.
+* Added option for the user to "won't endorse" MO2 itself.
 * Added sorting for the notes column in the mod list.
 * Added support for GIF animations in the FOMOD installer.
-* Allow the user to "won't endorse" MO2 itself.
 * Changed "Namefilter" objects to "Filter" objects to reflect additional functionality below.
 * Changed "visit on nexus", "unendorse", "endorse", and "won't endorse" options to work with multiple mods.
 * Changed double-clicking of mod list to open the relevant tab of the mod information dialog.
