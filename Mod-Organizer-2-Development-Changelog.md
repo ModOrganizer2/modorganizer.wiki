@@ -20,7 +20,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added active mod and active plugin counters.
   * See the top-right of each list.
   * Click/hover over it for additional information.
-* Added an option to disable endorsements (Settings > Nexus > Endorsement integegration).
+* Added an option to disable endorsements (Settings > Nexus > Endorsement integration).
 * Added Ctrl+F and ESC hotkeys for the downloads tab filter.
 * Added dialog that will clear the read-only flag on INI files when writing to them.
 * Added dialogs to catch and report exceptions that happen when closing MO2.
