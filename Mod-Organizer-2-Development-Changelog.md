@@ -13,3 +13,30 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added option to disable Archive conflict parsing to keep performance high.
 * Added option hide files from BSAs in the Data tab.
 * Changed font of files coming from archives in the conflicts window.
+
+### v2.1.7 Dev Build 1:
+**Changes**
+* Added "skyrimcustom.ini" support for Skyrim SE.
+* Added active mod and active plugin counters.
+  * See the top-right of each list.
+  * Click/hover over it for additional information.
+* Added an option to disable endorsements (Settings > Nexus > Endorsement integegration).
+* Added Ctrl+F and ESC hotkeys for the downloads tab filter.
+* Added dialog that will clear the read-only flag on INI files when writing to them.
+* Added dialogs to catch and report exceptions that happen when closing MO2.
+* Added enumerations for plugin states and mod states for python plugins.
+* Added sorting for the notes column in the mod list.
+* Added support for GIF animations in the FOMOD installer.
+* Allow the user to "won't endorse" MO2 itself.
+* Changed "Namefilter" objects to "Filter" objects to reflect additional functionality below.
+* Changed "visit on nexus", "unendorse", "endorse", and "won't endorse" options to work with multiple mods.
+* Changed double-clicking of mod list to open the relevant tab of the mod information dialog.
+* Changed ESC hotkey to clear the filter when the list is selected.
+* Changed mod list filter to also search categories, nexus IDs, and notes.
+* Fixed description not loading when the mod information dialog opens with the Nexus tab selected.
+* Fixed installer not being able to locate a prior installation that had spaces in it.
+* Fixed the missing INI dialog popping up when creating a new instance that supports archive invalidation.
+* Improved display of long file names in the downloads tab.
+* Improved launching executables that require administrator.
+  * MO2 will restart itself as administrator.  You will be required to retry whatever you were doing that caused the prompt.
+* Improved tooltip for alternate game source flag.
