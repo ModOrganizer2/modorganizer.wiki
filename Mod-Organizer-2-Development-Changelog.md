@@ -14,7 +14,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added option hide files from BSAs in the Data tab.
 * Changed font of files coming from archives in the conflicts window.
 
-### v2.1.7 Dev Build 1:
+### v2.1.7alpha1:
 **Changes**
 * Added "skyrimcustom.ini" support for Skyrim SE.
 * Added active mod and active plugin counters.
