@@ -14,6 +14,18 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added option hide files from BSAs in the Data tab.
 * Changed font of files coming from archives in the conflicts window.
 
+### v2.1.7alpha2:
+**Changes**
+* Fixed Skyrim plugin list (invalid priorities, resetting when running Wrye Bash).
+* Fixed warning about missing signal.
+* Fixed warning about missing English translations.
+* Fixed counters not updating when switching profiles.
+* Fixed "Loads BSA" flag to find loaded archives in the entire virtual folder.
+* Added file attribute checker to basic diagnosis plugin.
+  * When launching an executable, this will search your game directory and MO2 mods directory for files that have invalid attributes.  If any are found, this will offer to fix them.  
+  * This is disabled by default. It may be activated in the MO2 plugins settings > Basic Diagnosis Plugin > check_fileattributes.
+  * "Invalid attributes" are defined as not having the archive flag and having any other flag. Read-only. System.  Hidden. Etc.  This is known to affect Skyrim, Skyrim SE, Fallout 4, and Fallout 76.  
+
 ### v2.1.7alpha1:
 **Changes**
 * Added "skyrimcustom.ini" support for Skyrim SE.
