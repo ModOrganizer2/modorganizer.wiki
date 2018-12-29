@@ -16,6 +16,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 ### v2.1.7alpha2:
 **Changes**
+* Fixed download list refresh, courtesy of bshd!
 * Fixed Skyrim plugin list (invalid priorities, resetting when running Wrye Bash).
 * Fixed warning about missing signal.
 * Fixed warning about missing English translations.
