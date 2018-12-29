@@ -82,6 +82,10 @@ Adding exclusions for the entire MO2 installation folder works for some users.  
 
 No details available.
 
+**VIPRE Advanced Security**
+
+Adding exclusions for the entire MO2 installation folder works for some users.  Other users have had to manually specify exclusions for each executable in the MO2 installation folder.  Last reported: 2018-12-29.
+
 **Windows Defender**
 
 No details available.
