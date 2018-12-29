@@ -25,7 +25,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added file attribute checker to basic diagnosis plugin.
   * When launching an executable, this will search your game directory and MO2 mods directory for files that have invalid attributes.  If any are found, this will offer to fix them.  
   * This is disabled by default. It may be activated in the MO2 plugins settings > Basic Diagnosis Plugin > check_fileattributes.
-  * "Invalid attributes" are defined as not having the archive flag and having any other flag. Read-only. System.  Hidden. Etc.  This is known to affect Skyrim, Skyrim SE, Fallout 4, and Fallout 76.  This is known to affect games and creation kits.
+  * "Invalid attributes" are defined as not having the archive flag and having any other flag. Read-only. System.  Hidden. Etc.  Files with these flags may not be loaded properly. This is known to affect Skyrim, Skyrim SE, Fallout 4, and Fallout 76.  This is known to affect games and creation kits.
 
 ### v2.1.7alpha1:
 **Changes**
