@@ -14,6 +14,14 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added option hide files from BSAs in the Data tab.
 * Changed font of files coming from archives in the conflicts window.
 
+### v2.1.7alpha3:
+**Changes**
+* More improvments to Skyrim plugin order.
+* Fixes to file attribute checker.
+* Fixed FOMOD installer being completely hidden when the FOMOD has no options.
+* Added alpha settings to color selections.
+* Improved display of long file names in the downloads tab.
+
 ### v2.1.7alpha2:
 **Changes**
 * Fixed download list refresh, courtesy of bshd!
