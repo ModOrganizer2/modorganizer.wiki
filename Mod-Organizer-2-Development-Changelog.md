@@ -2,7 +2,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 ### v2.2.0 Dev Build 7:
 **Known Issues:**
-* Opening a mod Information window and closing seems to mess up conflicts until next refresh.
+* Possible crashes on FNV and FO3.
 * Low performance with big setups, need for a caching system and optimizing duplicated tasks.
 * Archives tab shows incorrect order of archives.
 
@@ -13,6 +13,15 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added option to disable Archive conflict parsing to keep performance high.
 * Added option hide files from BSAs in the Data tab.
 * Changed font of files coming from archives in the conflicts window.
+
+### v2.1.7alpha4:
+**Changes**
+* Completely revamped downloads tab to use actual columns (thanks to bshd!)
+  * Fixed the long standing issue of download progress bar not moving.
+  * Fixed "You already downloaded this file" dialog to show name and allow other downloads to be started.
+  * Added ability to hide columns from the downloads tab (right click on header).
+* Changed Send To Separator dialog to list separators in priority order instead of alphabetically.
+ 
 
 ### v2.1.7alpha3:
 **Changes**
