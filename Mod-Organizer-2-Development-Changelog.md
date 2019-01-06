@@ -14,6 +14,17 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added option hide files from BSAs in the Data tab.
 * Changed font of files coming from archives in the conflicts window.
 
+### v2.1.7alpah5:
+**Changes**
+* Update to libloot 0.14.0, boost 1.69.0, Qt 5.12.0, PyQt 5.12 dev version, SIP 4.19.14 dev version, OpenSSL 1.0.2q, and ICU 063.1
+* Update to Qt fixes windows shifting when opened
+* Add 'NetScriptFramework' as top level directory
+* Improved support for non-ASCII paths, file names, and text
+* Fixed and improved counters visuals, performance, and functionality
+* Improved performance when enabling/disabling mods
+*  Fixed download list spacing/sizing/padding
+* Added Tannin to thanks in about dialog
+
 ### v2.1.7alpha4:
 **Changes**
 * Completely revamped downloads tab to use actual columns (thanks to bshd!)
