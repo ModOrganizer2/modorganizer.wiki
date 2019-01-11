@@ -14,11 +14,31 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added option hide files from BSAs in the Data tab.
 * Changed font of files coming from archives in the conflicts window.
 
+### v2.1.7alpha6:
+**Changes**
+* Initial OBSE support!
+  * This is done through loading the OBSE DLL when Oblivion.exe is hooked by USVFS.  This can be setup in the edit executables dialog.  Example: https://i.imgur.com/8UL3yrV.png
+  * This feature theoretically supports force loading any DLL like SKSE, NVSE, etc.
+* Added "shadersfx" as a valid game data folder.
+* Fixed some version notification messages.
+* Changed "delete profile-specific INIs" and "delete profile-specific saves" dialogs to be able to remember the user's selection.
+* Fixed dropping files on the downloads tab.
+* Fixed updating valid mod status when moving files from overwrite.
+* Fixed crash that would happen when trying to install mods that are querying info.
+* Changed notes tab to save rich text across restart.
+* Fixed issue where the incorrect URL would be saved for a mod after running a FOMOD installer.
+* Added web page URL field in mod info dialog.  This will be used for opening web pages when the mod's nexus ID is invalid.
+* Changed "visit on Nexus" and "open web page" actions to open both Nexus pages and custom pages.
+* Changed downgrade warning to only occur once.
+* Updated Paper Automata theme to A2-2.0 (new download list support + other changes)
+* Updated Paper Dark and Paper Light themes to 5.0 (new download list support + other changes)
+* Updated dev versions of SIP and PyQT
+
 ### v2.1.7alpah5:
 **Changes**
-* Update to libloot 0.14.0, boost 1.69.0, Qt 5.12.0, PyQt 5.12 dev version, SIP 4.19.14 dev version, OpenSSL 1.0.2q, and ICU 063.1
-* Update to Qt fixes windows shifting when opened
-* Add 'NetScriptFramework' as top level directory
+* Updated to libloot 0.14.0, boost 1.69.0, Qt 5.12.0, PyQt 5.12 dev version, SIP 4.19.14 dev version, OpenSSL 1.0.2q, and ICU 063.1
+* Updated to Qt fixes windows shifting when opened
+* Added "NetScriptFramework" as top level directory
 * Improved support for non-ASCII paths, file names, and text
 * Fixed and improved counters visuals, performance, and functionality
 * Improved performance when enabling/disabling mods
