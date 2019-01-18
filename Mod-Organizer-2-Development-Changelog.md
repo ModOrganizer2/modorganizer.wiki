@@ -18,7 +18,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 **Changes**
 * Overhauled text search for pluginlist and modlsit:
   * Spaces are now considered logical AND, each word is a keyword that must be present in the mod (name/note/category).
-  * Each words do not have to match full words, "Skyrim" will match "SkyrimSpecialEdition".
+  * Each word does not have to match a full word, searching "static improvement" will match "StaticMeshImprovements".
   * By using keywords (`OR` `||` `|` `;`) the search can be divided in OR segments (OR wins over AND).
 *  Added link to discord and documentation to help menu.
 *  Added Parchment theme by TheBobAbides.
