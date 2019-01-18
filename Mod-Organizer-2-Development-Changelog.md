@@ -7,6 +7,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Archives tab shows incorrect order of archives.
 
 **Changes**
+* Fixed wrong conflicts indication after closing a mod information window or disabling/enabling a mod.
 * Added Archive (BSAs) conflict detection following normal plugin loading rules.
 * Added new flags for conflicts between BSAs.
 * Added new flags for conflicts between BSAs and loose files.
