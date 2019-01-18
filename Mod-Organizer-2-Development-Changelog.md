@@ -14,6 +14,17 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added option hide files from BSAs in the Data tab.
 * Changed font of files coming from archives in the conflicts window.
 
+### v2.1.7alpha7:
+**Changes**
+* Overhauled text search for pluginlist and modlsit:
+  * Spaces are now considered logical AND, each word is a keyword that must be present in the mod (name/note/category).
+  * Each words do not have to match full words, "Skyrim" will match "SkyrimSpecialEdition".
+  * By using keywords (`OR` `||` `|` `;`) the search can be divided in OR segments (OR wins over AND).
+*  Added link to discord and documentation to help menu.
+*  Added Parchment theme by TheBobAbides.
+*  Improved overwrite description and warning.
+*  Updated internal 7zip library to 18.06 (performance and bugfix update).
+
 ### v2.1.7alpha6:
 **Changes**
 * Initial OBSE support!
