@@ -28,8 +28,10 @@
 
 5. Select Oblivion.exe, Check the **Force Load Libraries** and click on the **Configure Libraries** button
 
-6. Check the line that says `Oblivion.exe` and `obse_1_2_416.dll`.
+6. Check the checkbox on the line that says `Oblivion.exe` and `obse_1_2_416.dll`.
 
 7. Now MO2 will load the OBSE dll each time you start Oblivion.exe. You **should NOT** run OBSE obse_loader.exe to start the game.
 
-8. If you wish to start the game without OBSE, deselect the **Force Load Libraries** option from the Oblivion.exe executable.
+8. All OBSE plugins installed in MO2 should now be seen by the game, and you no longer need to install them in the game folder like in MO1.
+
+9. If you wish to start the game without OBSE, deselect the **Force Load Libraries** option from the Oblivion.exe executable.
