@@ -2,10 +2,15 @@
 ## Warning: this procedure applies to all versions of OBSE (Steam/non Steam).
 
 1. Download OBSE from the official website https://obse.silverlock.org/ , you will ONLY need these files:
-  * `obse_1_2_416.dll`    (This is where all the OBSE code actually is)
-  * `obse_editor_1_2.dll` (Used for the Oblivion Construction Set) 
-  * `obse_loader.exe`     (**This loader is no longer needed** except for running the Construction Set with OBSE using the `-editor` parameter)
-  * `Data`                (This only contains an INI file for OBSE and could be installed as a MO2 mod)
+  * `obse_1_2_416.dll`    
+    (This is where all the OBSE code actually is)
+  * `obse_editor_1_2.dll` 
+    (Used for the Oblivion Construction Set) 
+  * `obse_loader.exe`     
+    (**This loader is no longer needed** except for running the Construction Set with OBSE using the `-editor` parameter)
+  * `Data`          
+    (This only contains an INI file for OBSE and could be installed as a MO2 mod)
+
 2. Place `obse_1_2_416.dll` and `Data` in the Oblivion game folder, the one that contains `Oblivion.exe`.
 
 3. If you also wish to use the Construction Set with OBSE also copy `obse_loader.exe`and `obse_editor_1_2.dll` into the game folder, otherwise you may skip this step.
