@@ -5,10 +5,13 @@
   
     * `obse_1_2_416.dll`
        (This is where all the OBSE code actually is)
+
     * `obse_editor_1_2.dll`
        (Used for the Oblivion Construction Set) 
+
     * `obse_loader.exe`
        (**This loader is no longer needed** except for running the Construction Set with OBSE using the `-editor` parameter)
+
     * `Data`          
        (This only contains an INI file for OBSE and could be installed as a MO2 mod)
 
