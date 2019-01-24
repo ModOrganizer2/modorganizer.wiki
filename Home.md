@@ -15,3 +15,6 @@ https://github.com/ModOrganizer2/modorganizer-umbrella
 
 ### Writing MO2 plugins:
 https://github.com/ModOrganizer2/modorganizer/wiki/Writing-Mod-Organizer-Plugins
+
+### Running OBSE with MO2:
+https://github.com/ModOrganizer2/modorganizer/wiki/Oblivion-OBSE-and-MO2.
