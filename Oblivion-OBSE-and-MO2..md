@@ -1,5 +1,5 @@
 # Using OBSE with ModOrganizer 2 for MO2 version 2.1.7 or newer
-## Note: this procedure applies to all versions of OBSE (Steam/non Steam).
+## Note: this procedure applies to all versions of OBSE (Steam/GOG).
 
 1. Download OBSE from the official website https://obse.silverlock.org/ , you will ONLY need these files:
   
