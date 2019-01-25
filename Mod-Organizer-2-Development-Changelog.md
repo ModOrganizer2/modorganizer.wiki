@@ -1,4 +1,17 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
+### v2.2.0 Dev Build 9:
+**Changes**
+* Archive parsing is now considered experimental and disabled by default.  It can be enabled by checking Settings > Workarounds > Enable parsing of Archives
+* Added "Move content to mod..." option to overwrite context menu.  This merges the contents of the overwrite with the mod.
+* Improved display of notes and alternate game source tooltips.
+* Improved performance when enabling/disabling many mods at once.
+* Fixed a crash with the "disable selected" option while the "checked" filter is active (and similar cases).
+* Improved performance of plugin list refresh.
+* Improved text of the "choose instance name" dialog.
+* Changed mod list to open conflicts tab when double-clicking on mod flags.
+* Fixed library forced loading when using MO shortcuts.
+* Fixed the installation progress bar covering the BSA extractor dialog.
+* Improved tooltips and location of archive parsing option.
 
 ### v2.2.0 Dev Build 7:
 **Known Issues:**
