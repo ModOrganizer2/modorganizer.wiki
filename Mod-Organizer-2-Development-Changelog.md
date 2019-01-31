@@ -1,7 +1,7 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
 ### v2.2.0 Dev Build 10 - NEW API:
-**Changes***
+**Changes**
 * Rewritten API to use the brand new Nexus API
   * You must reauthenticate within the Settings Nexus tab
     * You no longer enter user credentials, instead you will see a button. Click this button and you will be redirected to Nexus where it will ask you to log in and then authenticate the request for MO2. Once this is done MO2 will automatically receive and store your API key. If you revoke this key on Nexus, you will need to click the button to revoke your local credentials and then request a new key.
