@@ -1,4 +1,20 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
+
+### v2.2.0 Dev Build 10:
+**Changes**
+* Fixed order of files in USVFS (fixes some problems with Race Menu and possibly other DLL mods).
+* Fixed NCC installer to preserve the full install path for files out the MO2 downloads folder.
+* Fixed some Nexus IDs for games (probably doesn't change anything).
+* Fixed name of Skyrim SE (fixes some problems with preloaders).
+* Changed display of MO2 version to always include at least 3 segments (2.2.0 vs 2.2).
+* Changed various logs to be more consistent in format and content.
+* Added geometry memory for problems dialog.
+* Renamed problems to notifications as they don't always need to be fixed.
+* Fixed errors being generated when the data tab's "write to file" is canceled.
+* Changed edit executables dialog to auto-populate the title when browsing for an executable.
+* Fixed the mod list flags column to not add invisible icons that don't need to be there.
+* Fixed modsSortedByProfilePriority to not return overwrite or backup mods (fixes MO2->OpenMW plugin)
+
 ### v2.2.0 Dev Build 9:
 **Changes**
 * Archive parsing is now considered experimental and disabled by default.  It can be enabled by checking Settings > Workarounds > Enable parsing of Archives
