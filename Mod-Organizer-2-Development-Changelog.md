@@ -1,5 +1,22 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### v2.2.0 Dev Build 10 - NEW API:
+**Changes***
+* Rewritten API to use the brand new Nexus API
+  * You must reauthenticate within the Settings Nexus tab
+    * You no longer enter user credentials, instead you will see a button. Click this button and you will be redirected to Nexus where it will ask you to log in and then authenticate the request for MO2. Once this is done MO2 will automatically receive and store your API key. If you revoke this key on Nexus, you will need to click the button to revoke your local credentials and then request a new key.
+  * Requests are (currently) limited to 2500 a day and 100 per hour. (They are consumed simultaneously.)
+    * Your currently remaining requests as well as the count of currently queued requests are now displayed at the bottom of the Mod list.
+  * MO2 will now gradually scan 10 mods every 5 minutes - though you can still force check all mods if desired
+    * This scan will prioritize mods that were least-recently checked for updates
+  * Mods track the last update and will not fetch new data until an hour has passed
+    * This info is visible in the version tooltip in the mod list, and the versions will be italicized when they are due for an update
+  * Version info now uses author-defined file updates to help locate 'correct' update paths
+    * If we find a file update and it isn't flagged as old or deleted, we 'prefer' that update version
+  * The file category (main, update, old, deleted...) is now used to determine if a mod is outdated
+* Credential storage has been migrated to a more secure encryption scheme which is tied to your Windows account
+* Did I miss anything? Maybe!
+
 ### v2.2.0 Dev Build 10:
 **Changes**
 * Fixed order of files in USVFS (fixes some problems with Race Menu and possibly other DLL mods).
