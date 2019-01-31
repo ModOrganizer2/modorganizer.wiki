@@ -30,11 +30,6 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Improved tooltips and location of archive parsing option.
 
 ### v2.2.0 Dev Build 7:
-**Known Issues:**
-* Possible crashes on FNV and FO3.
-* Low performance with big setups, need for a caching system and optimizing duplicated tasks.
-* Archives tab shows incorrect order of archives.
-
 **Changes**
 * Fixed wrong conflicts indication after closing a mod information window or disabling/enabling a mod.
 * Added Archive (BSAs) conflict detection following normal plugin loading rules.
