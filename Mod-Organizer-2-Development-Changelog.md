@@ -1,5 +1,22 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### v2.2.0 New API v3:
+**Changes**
+* Various stability improvements
+* Proper handling of download requests for standard users
+* Fixes to eliminate duplicate requests with bulk update checks and multiple installs of one mod
+* Optional cache timeout methods
+  * Fixed at 1 day
+  * Dynamic based on last modified date on Nexus
+    * < 1mo = 2hr, < 3mo = 4hr, < 6mo = 6hr, < 1yr = 12hr, > 1yr = 1dy
+    * May take up to a day to get modified date info depending on when you last updated mod info
+  * Toggle method in Nexus > Settings
+* Using Windows Credential Manager to store sensitive data
+  * Maintained across all instances tied to the current Windows user
+  * Will require re-authenticating one last time
+* Some backend header changes for API calls requested by Nexus team
+* Maybe more?
+
 ### v2.2.0 Dev Build 10 - NEW API:
 **Changes**
 * Rewritten API to use the brand new Nexus API
