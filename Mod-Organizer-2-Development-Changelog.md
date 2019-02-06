@@ -3,6 +3,9 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 ### v2.2.0 New API v3:
 **Changes**
 * Various stability improvements
+* Fix for Qt5WebSockets.dll not loading from `dlls`
+  * Delete any old copy in the root directory if you are upgrading an existing install
+* Some lootcli updates for better compatibility with v0.14 masterlists
 * Proper handling of download requests for standard users
 * Fixes to eliminate duplicate requests with bulk update checks and multiple installs of one mod
 * Optional cache timeout methods
