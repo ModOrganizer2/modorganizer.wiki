@@ -37,6 +37,18 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Credential storage has been migrated to a more secure encryption scheme which is tied to your Windows account
 * Did I miss anything? Maybe!
 
+### v2.2.0 Beta 1
+**Changes**
+* Added a compact mode for the mod list flags column.  This is activated when the column is smaller than the width of 6 icons.
+* Added Discord, GOG Galaxy, and Spotify to the default executable blacklist.
+* Added logs to the NXM handler.
+* Added support for Enderal: Forgotten Stories on Steam.
+* All sorts of performance improvements from Al.
+* Changed archive parsing option to better explain how experimental it is.
+* Changed palette of small notification window to improve readability and customization through themes.
+* Changed primary game plugins to not be case-sensitive.
+* Fixed crash when disabling while the "checked" filter is active and similar cases.
+
 ### v2.2.0 Dev Build 10:
 **Changes**
 * Fixed order of files in USVFS (fixes some problems with Race Menu and possibly other DLL mods).
