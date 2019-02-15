@@ -40,7 +40,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 ### v2.2.0 Beta 2
 **Changes**
 * Fixed Enderal plugin
-Warning:  Until Enderal team does not release an update the game will be unable to read the MO2 plugins.txt, instead reading the one in Appdata/Local/enderal due to an incompatibility with USVFS and SkyrimRedirector.dll. They are on it.
+  * **Warning:**  Until Enderal team does not release an update the game will be unable to read the MO2 plugins.txt, instead reading the one in Appdata/Local/enderal due to an incompatibility with USVFS and SkyrimRedirector.dll. They are on it.
 * Fixed saving data related to profile-specific save games
 * Fixed memory leak related to the mod list context menu
 * Improved browsing for a game to manage when the choice is ambiguous.  For example, browsing to the Fallout NV folder will allow you to choose Fallout NV or TTW.
