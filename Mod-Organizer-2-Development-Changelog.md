@@ -37,6 +37,16 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Credential storage has been migrated to a more secure encryption scheme which is tied to your Windows account
 * Did I miss anything? Maybe!
 
+### v2.2.0 Beta 3
+**Changes**
+* Changed order of Enderal primary plugins
+  * This fixes a weird AI problem with Bandits when Update.esm is loaded before Enderal - Forgotten Stories.esm.
+* Improved implementation of USVFS executable blacklisting
+* Fixed issue deleting save games for Skyrim and Enderal.
+* Removed incorrect Nexus information from game plugins.
+* Fixed some errors that pop up when downloading files with a dialog active.
+* Fixed crashing when installing two mods at once (by preventing the user from doing that).
+
 ### v2.2.0 Beta 2
 **Changes**
 * Fixed Enderal plugin
