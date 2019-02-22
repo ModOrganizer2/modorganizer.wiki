@@ -1,5 +1,23 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer 2.2.0 Beta 4 @Feedback
+
+API changes (from "New API Version 4"):
+* Added helpful message when API key is not valid or present.
+* Fixed issue with downloads not being removed on failure.
+* Fixed seconds calculation on update timeout.
+* Fixed display of file names when querying info.
+* Improved message for already pending or started downloads.
+* Improved update check to look one hour in the past to prevent time mismatches.
+
+Other changes (from "2.2.0 Beta 3"):
+* USVFS: Fixed children processes not knowing about files deleted by parents.
+  * This should fix a problem with FNIS when certain files are not deleted before running FNIS.
+* Added space to message to appease Yoosk.
+* Fixed not being able to install mods after canceling a mod installation.
+* Improved checking for running Steam.
+  * If Steam is being run as admin, user will be prompted to restart MO as admin.  This helps avoid issues where, for example, running SKSE causes the Skyrim launcher to appear.
+
 ### v2.2.0 New API v3:
 **Changes**
 * Various stability improvements
