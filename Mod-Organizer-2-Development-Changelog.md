@@ -1,6 +1,20 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
-### Mod Organizer 2.2.0 Beta 4 @Feedback
+### Mod Organizer 2.2.0 Beta 5
+Changes:
+* Improved file attribute checker of basic diagnosis plugin to remove compressed and sparse file attributes.
+* Fixed setting the game name of installed mods.
+* Fixed using the game name when checking for updates to mods.
+* Added function to get configured mods directory (not currently used for anything).
+* Added 4096 character limit to the download description tooltip.
+* Changed download description to the file description instead of the mod changelog.
+* Don't populate newestVersion when downloading a mod.
+* Fixed files being added to the updated filter when checking for updates.
+* Fixed "unignore update" appearing for mods that haven't had updates ignored.
+* Changed "force-check updates" to ignore the update check timeouts.
+* Removed the spoofed NMM version in the workarounds settings and the user agent string.
+
+### Mod Organizer 2.2.0 Beta 4
 
 API changes (from "New API Version 4"):
 * Added helpful message when API key is not valid or present.
