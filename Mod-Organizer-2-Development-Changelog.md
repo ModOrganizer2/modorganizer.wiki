@@ -13,6 +13,7 @@ Changes:
 * Fixed "unignore update" appearing for mods that haven't had updates ignored.
 * Changed "force-check updates" to ignore the update check timeouts.
 * Removed the spoofed NMM version in the workarounds settings and the user agent string.
+* Added automatic update check after installing a mod.
 
 ### Mod Organizer 2.2.0 Beta 4
 
