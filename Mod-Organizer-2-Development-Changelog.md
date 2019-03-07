@@ -1,5 +1,21 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer 2.2.0 Beta 6
+Changes:
+* USVFS: Removed TEMP directory workaround.  Might fix some issues with Wrye Bash on Windows 7.  Should improve performance.  Should not introduce any additional bugs *\*cough cough\**.
+* Improved reporting of MO update checks to not pop up unneeded dialogs.
+* Improved translatability of some log messages in FOMOD installer.
+* Disabled and hid the configurator plugin (can be enabled again in the MO2 plugins settings).
+* Fixed paths shown for games when browsing during instance creation.
+* Added setting to hide the API counter (Settings > Nexus > Hide API Request Counter)
+* Improved reporting of failed login checks on startup.
+* Added support to report tracked status of mods and set the tracked status for a mod.
+  * New push-pin icon in the mod list flags column.
+  * Right-click mod > "start tracking" or "stop tracking"
+  * Updates when you perform a global update check
+* Improved query info for downloads to perform MD5 searches before bugging the user.
+  * In most normal cases, this means the user doesn't have to select a game, mod ID, or file.
+
 ### Mod Organizer 2.2.0 Beta 5
 Changes:
 * Improved file attribute checker of basic diagnosis plugin to remove compressed and sparse file attributes.
