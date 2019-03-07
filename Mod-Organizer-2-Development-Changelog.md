@@ -16,7 +16,7 @@ Changes:
 * Improved query info for downloads to perform MD5 searches before bugging the user.
   * In most normal cases, this means the user doesn't have to select a game, mod ID, or file.
 * Updated to Qt 5.12.2 snapshot
-  * Not official released but close enough to test
+  * Not officially released but close enough to test
   * Fixes issues with text alignment when it becomes elided (long text getting ... added to it)
 
 ### Mod Organizer 2.2.0 Beta 5
