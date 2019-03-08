@@ -18,6 +18,7 @@ Changes:
 * Updated to Qt 5.12.2 snapshot
   * Not officially released but close enough to test
   * Fixes issues with text alignment when it becomes elided (long text getting ... added to it)
+* Added support for downloading/updating mods from Enderal Nexus.
 
 ### Mod Organizer 2.2.0 Beta 5
 Changes:
