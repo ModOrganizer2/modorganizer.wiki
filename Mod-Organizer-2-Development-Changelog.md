@@ -1,5 +1,24 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer 2.2.0 Beta 7
+Changes:
+* USVFS: Keep track of deleted directories (fixes problem with SkyProc/DSR).
+* USVFS: Replace hooks for CreateFileA/W/2 with improved NtCreateFile (fixes problem with WB).
+* Oblivion: Fix reading/writing archive list in oblivion.ini (fixes automatic archive invalidation).
+* File attribute checker: All else fails, set the archive attribute on files.
+* Improved function and error reporting for dropping files on mod list.
+* Updated the "what's this" description of profiles.
+* Improved timeout behavior when logging in to Nexus
+* Updated tutorials and stylesheets for the problems->notifications change.
+* Fixed conflict detection concerning the overwrite mod.
+* Improved mod highlights when no mod is selected. 
+* Improved mod list to trigger mod conflict highlights when the overwrite mod is selected.
+* Improved mod list to trigger selected plugin highlights when the overwrite mod is selected.
+* Improved update of mod list when the overwrite mod is cleared.
+* Added "Explore Virtual Folder" as a default executable.
+  * This launches an included copy of Explorer++ in the game directory.
+* Updated to Qt 5.12.2 final (no real changes)
+
 ### Mod Organizer 2.2.0 Beta 6
 Changes:
 * USVFS: Removed TEMP directory workaround.  Might fix some issues with Wrye Bash on Windows 7.  Should improve performance.  Should not introduce any additional bugs *\*cough cough\**.
