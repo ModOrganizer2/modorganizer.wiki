@@ -4,6 +4,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 Changes:
 * Fixed being able to move overwrite files to mods to replace files.
 * Changed update requests to not delete the Nexus ID on hidden or deleted mods.
+* Changed mod list to not display Nexus ID of 0 (which is considered invalid).
 * Changed failed API requests to update the API request counter.
 * Changed newly added downloads to use the MD5 info search instead (should provide more accurate information).
 * Added support for info log messages (gets rid of "[?]" in logs and adds lightbulbs to some messages).
