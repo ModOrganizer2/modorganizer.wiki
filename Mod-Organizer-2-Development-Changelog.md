@@ -1,5 +1,15 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer 2.2.0 Beta 7, Patch 1
+Changes:
+* Fixed being able to move overwrite files to mods to replace files.
+* Changed update requests to not delete the Nexus ID on hidden or deleted mods.
+* Changed failed API requests to update the API request counter.
+* Changed newly added downloads to use the MD5 info search instead (should provide more accurate information).
+* Added support for info log messages (gets rid of "[?]" in logs and adds lightbulbs to some messages).
+* Changed check for updates to only change to the updated filter if mods are being checked for update or mods already have updates available.
+* Fixed update check to not ignore files younger than an hour old...? (Questionable, needs better testing.)
+
 ### Mod Organizer 2.2.0 Beta 7
 Changes:
 * USVFS: Keep track of deleted directories (fixes problem with SkyProc/DSR).
