@@ -1,5 +1,32 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer 2.2.0 Beta 8
+
+Changes
+* Added plugin to read script extender logs and detect some issues like outdated plugins (kudos to AnyOldName3)
+* Modified FNIS integration plugin to allow writing logs to another mod.
+* Fixed errors when the TMP folder doesn't exist when launching MO2.
+* Changed mo_interface.log to allow one million lines instead of one thousand.
+* Fixed query info behavior when multiple replies are received for one MD5 search.
+* Added additional query to MD5 search to get file description.
+* Changed instance manager to prevent the type of instance from changing due to other settings.
+* Fixed not being able to select another instance if the current instance's game plugin goes missing.
+* Fixed the notification button not being updated after certain GUI actions.
+* Changed notification behavior to ignore notifications from plugins returning isActive is false.
+
+### Mod Organizer 2.2.0 Beta 7, Patch 2 
+
+Changes:
+* Fixed being able to move overwrite files to mods to replace files.
+* Changed update requests to not delete the Nexus ID on hidden or deleted mods.
+* Changed mod list to not display a Nexus ID of 0 (which is considered invalid)
+* Changed failed API requests to update the API request counter.
+* Added support for info log messages (gets rid of "[?]" in logs and adds lightbulbs to some messages).
+* Changed check for updates to only change to the updated filter if mods are being checked for update or mods already have updates available.
+* Fixed update check to not ignore files younger than an hour old...? (Questionable, needs better testing.)
+
+Removes "Changed newly added downloads to use the MD5 info search instead (should provide more accurate information)" from previous patch due to crashing when downloading mods.
+
 ### Mod Organizer 2.2.0 Beta 7, Patch 1
 Changes:
 * Fixed being able to move overwrite files to mods to replace files.
