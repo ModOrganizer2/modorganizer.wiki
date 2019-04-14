@@ -1,5 +1,23 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer 2.2.0 Beta 9
+
+Changes
+* Installer: Improve handling of dependencies between plugins
+* Script Extender Checker Plugin:
+  * Add setting to disable plugin
+  * Improve detection of OBSE plugins
+  * Only report problem plugins if they can't be loaded by either the game or the creation kit
+  * Do not report files that no longer exist
+  * Improve notification by listing the file origin and providing steps to fix problems
+* Added more crash protection when game plugins are not installed
+* Fixed getFileOrigins (used by checker plugin above)
+* Fixed performance when selecting many mods
+* Updated tooltip for Nexus settings
+* Fixed mod update checks... finally?
+* Fixed typo in missing INI dialog
+* Improved ignoring of missing English translations
+
 ### Mod Organizer 2.2.0 Beta 8
 
 Changes
