@@ -1,5 +1,15 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer 2.2.0 Release Candidate 1
+
+Changes
+* Updated to Qt 5.12.2 (used since 2.2.0beta6 therefore no real change).
+* Updated PyQT to 5.12.1.
+* Updated SIP to 4.19.15.
+* Added protection against invalid "start in" directories for executables.
+* Added the plugins that are missing masters to the missing master notification.
+* Updated a bunch of stuff for Appveyor support (thanks, @Lepresidente )
+
 ### Mod Organizer 2.2.0 Beta 9
 
 Changes
