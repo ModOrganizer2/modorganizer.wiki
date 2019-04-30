@@ -1,5 +1,11 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer 2.2.0 Release Candidate 2
+
+Changes
+* Prompt user to restart MO when the Nexus API is changed.
+* Clicking reset window geometries is locked in and happens even when settings are canceled.
+
 ### Mod Organizer 2.2.0 Release Candidate 1
 
 Changes
