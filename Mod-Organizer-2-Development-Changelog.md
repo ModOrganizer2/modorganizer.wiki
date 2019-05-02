@@ -1,5 +1,10 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer 2.2.0 Release Candidate 3
+
+Changes:
+* Fix DDS previews in conflicts tab and data tab
+
 ### Mod Organizer 2.2.0 Release Candidate 2
 
 Changes
