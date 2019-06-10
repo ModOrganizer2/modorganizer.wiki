@@ -3,7 +3,7 @@ This page attempts to document the current state of MO2's game support and known
 * Skyrim
 * Skyrim VR
 * [Oblivion](#oblivion)
-* [Morrowind](#morrowind)
+* Morrowind
 * Fallout 4
 * Fallout 4 VR
 * Fallout 3
