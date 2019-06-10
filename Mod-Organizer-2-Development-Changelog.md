@@ -1,5 +1,34 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer v2.2.1 – Alpha Build 15
+* Dependency updates:
+  - Python 3.7.3
+  - MSVC 2019
+  - LZ4 1.9.1
+  - libloot 0.14.6
+  - boost 1.70
+* Building liblz4 from source
+* Updates to NXM link handling to properly support premium accounts and report validation issues
+* Adding experimental support for Morrowind sorting via the latest libloot
+* Adjusting behavior of mod updates when some mods are older than one month
+  - Queues up just the mods that haven't been checked within 30 days
+  - Adds a message to inform the user
+  - Will require running another check once complete for any remaining < 30 day mods
+* Enable multiple selection operations in the Conflict tree and File tree of Mod Info.
+* New list in the conflict tab that shows non-conflicted files.
+* Fixed crash when hiding files from the filetree.
+* Added mod name, version and nexus id columns to the download list.
+* Added a "preview" menu item in the filetree tab of the mod info window.
+* Fixed the main window getting focused when hovering save games.
+* Possible fix for a crash when clicking certain mods in the mod list.
+* Added a new list in the Conflict tab that shows which mod overwrites, or is overwritten by the current mod, for every file.
+* Added a new item in the context menu: "Go to" will show all the mods involved with conflicts for the selected file.
+* Added a standard main menu.
+* Added some options to the toolbar to make it smaller.
+* Rework of the executables dialog
+ - Fixes not being able to reorder certain executables in the list.
+ - The "Modify" button is gone. Edit things, press OK when you're done.
+
 ### Mod Organizer 2.2.0 Release Candidate 3
 
 Changes:
