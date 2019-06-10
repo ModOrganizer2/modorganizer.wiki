@@ -25,9 +25,9 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * Added a new item in the context menu: "Go to" will show all the mods involved with conflicts for the selected file.
 * Added a standard main menu.
 * Added some options to the toolbar to make it smaller.
-* Rework of the executables dialog
- - Fixes not being able to reorder certain executables in the list.
- - The "Modify" button is gone. Edit things, press OK when you're done.
+* Rework of the executables dialog:
+  - Fixes not being able to reorder certain executables in the list.
+  - The "Modify" button is gone. Edit things, press OK when you're done.
 
 ### Mod Organizer 2.2.0 Release Candidate 3
 
