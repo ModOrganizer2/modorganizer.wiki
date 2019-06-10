@@ -12,11 +12,7 @@ This page attempts to document the current state of MO2's game support and known
 
 ### Oblivion
 
-MO2 lacks OMOD support.  Most mods should provide an archive version with a .7z or .rar file.  Use these instead.
-
-*STEAM*: OBSE does not work for the Steam version of Oblivion.  
-
-*OTHER*: OBSE DLL plugins need to be manually installed in the Oblivion data folder to work.  
+To use OBSE in conjunction with MO2 you need to follow these steps: https://github.com/ModOrganizer2/modorganizer/wiki/Running-Oblivion-OBSE-with-MO2
 
 ### Morrowind
 
