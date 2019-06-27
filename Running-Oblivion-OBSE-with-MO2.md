@@ -39,7 +39,7 @@
 
 ## Why is this needed?
 OBSE and MO2 both need to load libraries into the game to work. MO2 needs to be the first one to do so or otherwise it will not be able to show the OBSE plugins from the mods to OBSE. 
-Mo2 needs to launch the programs it want's to load it's library in.
+Mo2 needs to launch the programs it wants to load it's library in.
 OBSE has two different methods to load itself, one for the Steam edition of the game and one for the GOG edition of the game.
 The steam edition relied on Steam itself to load the obse dll and people needed to run the game from Steam, so obviously MO2 would not be able to load it's virtualization library.
 The gog edition relied on a launcher, but the launcher was actually injecting OBSE before even MO2 could inject his own dll.
