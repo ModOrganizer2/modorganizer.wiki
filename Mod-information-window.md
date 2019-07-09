@@ -66,3 +66,24 @@ There is also a _filter_ at the bottom right which filters files on all three co
 Mods can be assigned _categories_ which can be displayed in a column as well as used by filters in the main mod list. A mod can have multiple categories, but can only have one _primary_ category. The primary category can be selected in  a list at the bottom of the mod information window that contains all the selected categories. It is shown in the main mod list under the _Category_ column.
 
 If all the categories for a mod are unchecked, the mod cannot have a primary category, the list at the bottom will be disabled and the column for that mod in the main list will be empty.
+
+## Nexus Info
+<a href="https://user-images.githubusercontent.com/14251494/60929418-42fe0200-a27f-11e9-83c7-799e99300ed7.png"><img src="https://user-images.githubusercontent.com/14251494/60929418-42fe0200-a27f-11e9-83c7-799e99300ed7.png" width="400" align="right"></a>
+
+The _Nexus Info_ tab shows information related to the mod on the Nexus website. If the mod has a valid ID, its description page from Nexus will be displayed, along with other information.
+
+The ID associated with this mod is shown in the top-left. It can be changed at any time. This is normally unnecessary, as Mod Organizer is able to retrieve or infer the ID from the downloaded archive. However, if the ID is missing or Mod Organizer is unable to correctly guess the ID, it can be entered manually here. If the ID is 0, then the mod is assumed to not exist on Nexus. This is the case for mods created manually from Mod Organizer, for example.
+
+Next to the ID is the _Source Game_. It should normally be the same game as the one being currently managed by Mod Organizer. The source game is purely for display purposes: if it does not match the currently managed game, a green icon <img src="https://user-images.githubusercontent.com/14251494/60929659-3f1eaf80-a280-11e9-8b97-282ba8051225.png"> will be shown in the mod list. This usually indicates that a mod for a different game was installed, such as installing a _Skyrim_ mod in a _Skyrim Special Edition_ instance. If Mod Organizer did not detect the source game properly, it can be changed manually here.
+
+The mod's _version_ is displayed last on that row. Mod Organizer tries its best to figure out the version of a mod based on the filename of the downloaded archive. It is mostly to check for updates, by comparing the current version from what is available on Nexus. If the version was detected incorrectly, it can be changed manually here.
+
+There is a row of buttons just below these values. _Refresh_ will refresh the webpage currently loaded in the integrated browser, if any. This webpage is cached by Mod Organizer, but will update automatically once the cache expires. Pressing this button will force a refresh of the page. _Open in Browser_ will open that webpage in the default browser.
+
+<a href="https://user-images.githubusercontent.com/14251494/60930205-91f96680-a282-11e9-9691-f636e3a231a8.png"><img src="https://user-images.githubusercontent.com/14251494/60930205-91f96680-a282-11e9-9691-f636e3a231a8.png" width="200" align="left"></a>
+
+_Endorse_ and _Track_ will either endorse or track the mod on Nexus. Endorsing can be done once per mod and tracking will enable notifications when the mod changes on Nexus. Both these actions can also be done from the Nexus website instead.
+
+The webpage that is displayed is based on the mod ID. If the ID is 0, no webpage is displayed. If the ID is incorrect, a webpage for a different mod may be displayed. Clicking links in the webpage will open them in the default browser.
+
+At the bottom of the tab is an option for a _custom URL_. Checking the checkbox and entering the address of a webpage will enable it. This will add an option when right-clicking the mod in the main list to visit this page in the default browser. This address can be for any webpage. The button _Open in Browser_ next to the custom URL will open that URL in the default browser.
