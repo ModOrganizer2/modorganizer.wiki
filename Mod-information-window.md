@@ -22,3 +22,13 @@ This tab shows all the images present in the mod in a list on the left. Clicking
 The list can be resized by moving the handle just to the right of it. Resizing the list will also resize the thumbnails so they are always square. Below the list is a checkbox to show `.dds` files. These are typically textures provided by the mod. This checkbox is unchecked by default because some mods can have thousands of those textures, which would flood the list. At the bottom of this section is a _filter_, which can be used to filter the images by name.
 
 A larger version of the selected image is displayed on the right. Above the image is an _Open in Explorer_ button, which opens Windows Explorer and navigates to the file. Next to the button is the path to the file, followed by its dimensions in pixels.
+
+## Optional ESPs
+<a href="https://user-images.githubusercontent.com/14251494/60926828-c0247980-a275-11e9-9831-7a105fb483ec.png"><img src="https://user-images.githubusercontent.com/14251494/60926828-c0247980-a275-11e9-9831-7a105fb483ec.png" width="400" align="right"></a>
+Mods can have a variety of _plugins_, usually with the extension `.esp`, `.esm` or `.esl`. The game will only recognize these plugins if they are in the root folder of the mod. If they are in a subfolder, they will not be used by the game. Therefore, Mod Organizer can move these files in and out of the root as a way of enabling and disabling these plugins.
+
+The list on the right captioned _Available ESPs_ shows all the plugins that are in the root folder of the mod. These plugins can be disabled by selecting them and clicking the arrow pointing to the left. Once disabled, the plugin will appear in the list to the left, captioned _Optional ESPs_. These plugins will not be used by the game.
+
+When a plugin is disabled, the file is moved to a new folder named `optional` in the mod's root folder. If the plugin is then enabled again, the file will be moved back to the root folder. Therefore, after moving plugins back and forth, an empty `optional` folder may be left in the mod's root folder. This is normal and the folder can be deleted.
+
+If a plugin is already in a subfolder when the mod information window is opened, Mod Organizer will remember that folder as long as the window stays open. If the plugin is activated, it will be moved to the root folder. If it is then disabled again, it will be moved back to its original folder, _not_ `optional`. However, if the plugin is activated and the mod information window is closed, that information is lost. Reopening the window and disabling the plugin will move it to the `optional` folder.
