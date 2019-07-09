@@ -59,3 +59,10 @@ The _Advanced_ tab shows only one list with three columns. The list contains all
 At the bottom are a few options. If _Show files that have no conflicts_ is unchecked, files that only exist in this mod will not be visible, since they do not conflict with anything. The other options determine whether all the mods involved in the conflict should be displayed, or only the nearest mods. For example, if two other mods provide the same file, but both are lower in priority, the nearest mod is the one that has the highest priority. If the option is checked, only the nearest mod is displayed in the first or third columns.
 
 There is also a _filter_ at the bottom right which filters files on all three columns.
+
+## Categories
+<a href="https://user-images.githubusercontent.com/14251494/60929259-9754b200-a27e-11e9-95ed-8dc3a689faea.png"><img src="https://user-images.githubusercontent.com/14251494/60929259-9754b200-a27e-11e9-95ed-8dc3a689faea.png" width="400" align="right"></a>
+
+Mods can be assigned _categories_ which can be displayed in a column as well as used by filters in the main mod list. A mod can have multiple categories, but can only have one _primary_ category. The primary category can be selected in  a list at the bottom of the mod information window that contains all the selected categories. It is shown in the main mod list under the _Category_ column.
+
+If all the categories for a mod are unchecked, the mod cannot have a primary category, the list at the bottom will be disabled and the column for that mod in the main list will be empty.
