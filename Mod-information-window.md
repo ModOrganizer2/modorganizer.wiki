@@ -50,3 +50,12 @@ The _General_ tab shows three lists:
  - The bottom list shows files in this mod that do not conflict at all. When the game looks for these files, this mod will provide them.
 
 The number of files in each of these lists is displayed in a box to the right. These lists can also be collapsed by clicking their caption. The arrow icon will change depending on whether the list is collapsed or not.
+
+### Advanced
+<a href="https://user-images.githubusercontent.com/14251494/60928498-b3a31f80-a27b-11e9-93db-a60d80a45bcc.png"><img src="https://user-images.githubusercontent.com/14251494/60928498-b3a31f80-a27b-11e9-93db-a60d80a45bcc.png" width="400" align="right"></a>
+
+The _Advanced_ tab shows only one list with three columns. The list contains all the files that exist in this mod, regardless of whether they are used by the game or not. The first column lists all the mods that provide the same file, but are _lower_ in priority. The last column lists all the mods that provide the same file, but are _higher_ in priority. The middle column shows the file name.
+
+At the bottom are a few options. If _Show files that have no conflicts_ is unchecked, files that only exist in this mod will not be visible, since they do not conflict with anything. The other options determine whether all the mods involved in the conflict should be displayed, or only the nearest mods. For example, if two other mods provide the same file, but both are lower in priority, the nearest mod is the one that has the highest priority. If the option is checked, only the nearest mod is displayed in the first or third columns.
+
+There is also a _filter_ at the bottom right which filters files on all three columns.
