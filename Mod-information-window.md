@@ -87,3 +87,8 @@ _Endorse_ and _Track_ will either endorse or track the mod on Nexus. Endorsing c
 The webpage that is displayed is based on the mod ID. If the ID is 0, no webpage is displayed. If the ID is incorrect, a webpage for a different mod may be displayed. Clicking links in the webpage will open them in the default browser.
 
 At the bottom of the tab is an option for a _custom URL_. Checking the checkbox and entering the address of a webpage will enable it. This will add an option when right-clicking the mod in the main list to visit this page in the default browser. This address can be for any webpage. The button _Open in Browser_ next to the custom URL will open that URL in the default browser.
+
+## Notes
+<a href="https://user-images.githubusercontent.com/14251494/60930303-fae0de80-a282-11e9-9c52-8d509dc42ec8.png"><img src="https://user-images.githubusercontent.com/14251494/60930303-fae0de80-a282-11e9-9c52-8d509dc42ec8.png" width="400" align="right"></a>
+
+The _Notes_ tab allows for entering arbitrary notes for mods. The first field is for a short note on the mod. It is displayed in the _Notes_ column of the main mod list. The second field is for _comments_ and will only be displayed here. HTML content can be pasted in the comments from a webpage.
