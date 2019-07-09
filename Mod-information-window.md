@@ -32,3 +32,21 @@ The list on the right captioned _Available ESPs_ shows all the plugins that are 
 When a plugin is disabled, the file is moved to a new folder named `optional` in the mod's root folder. If the plugin is then enabled again, the file will be moved back to the root folder. Therefore, after moving plugins back and forth, an empty `optional` folder may be left in the mod's root folder. This is normal and the folder can be deleted.
 
 If a plugin is already in a subfolder when the mod information window is opened, Mod Organizer will remember that folder as long as the window stays open. If the plugin is activated, it will be moved to the root folder. If it is then disabled again, it will be moved back to its original folder, _not_ `optional`. However, if the plugin is activated and the mod information window is closed, that information is lost. Reopening the window and disabling the plugin will move it to the `optional` folder.
+
+## Conflicts
+<a href="https://user-images.githubusercontent.com/14251494/60927449-febb3380-a277-11e9-9de3-7780ba1e7552.png"><img src="https://user-images.githubusercontent.com/14251494/60927449-febb3380-a277-11e9-9de3-7780ba1e7552.png" width="400"></a>
+
+The _Conflicts_ tab has two sub-tabs: _General_ and _Advanced_. Both are used to display conflicting files between the selected mod and other mods. Conflicts are not necessarily a problem, but they may indicate an incompatibility between two mods. When the same file is present in two or more mods, the _priority_ column of these mods in the main list determines which mod wins.
+
+### General
+<a href="https://user-images.githubusercontent.com/14251494/60927345-95d3bb80-a277-11e9-9545-6e9e6ead5825.png"><img src="https://user-images.githubusercontent.com/14251494/60927345-95d3bb80-a277-11e9-9545-6e9e6ead5825.png" width="400" align="right"></a>
+
+The _General_ tab shows three lists:
+
+ - The top list shows files from this mod that also exist in other mods that have a _lower_ priority. When the game looks for these files, it will use those provided by this mod. The second column, _Overwritten Mods_, shows all the other mods that contain the same file, but were ignored because their priority is lower.
+
+ - The middle list shows the opposite: it shows the files from this mod that also exist in other mods with a _higher_ priority. When the game looks for these files, it will _not_ use the files from this mod. Instead, the game will use the file provided by the mod mentioned in the second column, _Providing Mod_.
+
+ - The bottom list shows files in this mod that do not conflict at all. When the game looks for these files, this mod will provide them.
+
+The number of files in each of these lists is displayed in a box to the right. These lists can also be collapsed by clicking their caption. The arrow icon will change depending on whether the list is collapsed or not.
