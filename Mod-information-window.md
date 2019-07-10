@@ -46,6 +46,8 @@ If a plugin is already in a subfolder when the mod information window is opened,
 
 The _Conflicts_ tab has two sub-tabs: _General_ and _Advanced_. Both are used to display conflicting files between the selected mod and other mods. Conflicts are not necessarily a problem, but they may indicate an incompatibility between two mods. When the same file is present in two or more mods, the _priority_ column of these mods in the main list determines which mod wins.
 
+All the conflict lists will show a menu when right-clicking files. For _Preview_, _Hide_ and _Unhide_, see [the filetree](#Filetree). The item _Goto_ will open a submenu with all the mods involved with the current items: mods that are being replaced, and mods that replace the current one. Clicking a mod in this menu will switch to it.
+
 ### General
 <a href="https://user-images.githubusercontent.com/14251494/60927345-95d3bb80-a277-11e9-9545-6e9e6ead5825.png"><img src="https://user-images.githubusercontent.com/14251494/60927345-95d3bb80-a277-11e9-9545-6e9e6ead5825.png" width="400" align="right"></a>
 
