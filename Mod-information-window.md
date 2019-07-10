@@ -108,3 +108,16 @@ At the bottom of the tab is an option for a _custom URL_. Checking the checkbox 
 <a href="https://user-images.githubusercontent.com/14251494/60930303-fae0de80-a282-11e9-9c52-8d509dc42ec8.png"><img src="https://user-images.githubusercontent.com/14251494/60930303-fae0de80-a282-11e9-9c52-8d509dc42ec8.png" width="400" align="right"></a>
 
 The _Notes_ tab allows for entering arbitrary notes for mods. The first field is for a short note on the mod. It is displayed in the _Notes_ column of the main mod list. The second field is for _comments_ and will only be displayed here. HTML content can be pasted in the comments from a webpage.
+
+<br clear="right">
+
+## Filetree
+<a href="https://user-images.githubusercontent.com/14251494/60930410-67f47400-a283-11e9-8ac3-bfd504712cb5.png"><img src="https://user-images.githubusercontent.com/14251494/60930410-67f47400-a283-11e9-8ac3-bfd504712cb5.png" width="400" align="right"></a>
+
+The file tree shows all the files that are inside the mod's folder in the form of a tree. Folders can be expanded to show the files they contain. Right-clicking an item will open a menu with several self-explanatory items, but also with three that may not be: _Preview_, _Hide_ and _Unhide_.
+
+The preview menu item will be enabled for files that are supported, such as images and text files. It will open a window with the content of that file.
+
+_Hiding_ a file simply means adding a `.mohidden` suffix to the filename and _unhiding_ removes that suffix. For example, hiding a file named `bucket01.dds` would rename it to `bucket01.dds.mohidden`. Unhiding that file would rename it back to `bucket01.dds`. This relies on the fact that games will look for files with very specific names and adding `.mohidden` makes it unlikely they will be found. That file would then be "hidden" from the game.
+
+The _Open Mod in Explorer_ button at the top will open Windows Explorer and navigate to the root folder for this mod.
