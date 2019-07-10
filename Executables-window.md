@@ -1,6 +1,6 @@
 <a href="https://user-images.githubusercontent.com/14251494/60931816-18b14200-a289-11e9-8fd3-90b3e9710a90.png"><img src="https://user-images.githubusercontent.com/14251494/60931816-18b14200-a289-11e9-8fd3-90b3e9710a90.png" width="400" align="right"></a>
 
-_Executables_ are shortcuts to programs. These executbales are kept in a list accessible in the top right corner of Mod Organizer. After selecting an executable, clicking the _Run_ button will start it. The different between starting an executable this way or double-clicking on it in Windows Explorer is that it will be using Mod Organizer's virtual file system.
+_Executables_ are shortcuts to programs. These executables are kept in a list accessible in the top right corner of Mod Organizer. After selecting an executable, clicking the _Run_ button will start it. The different between starting an executable this way or double-clicking on it in Windows Explorer is that it will be using Mod Organizer's virtual file system.
 
 If a game is started from Windows Explorer, or through a shortcut created by the game's installer, mods installed in Mod Organizer will not be available. Programs have to be started through Mod Organizer by clicking on the _Run_ button to have mods work correctly.
 
