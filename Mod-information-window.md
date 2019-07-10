@@ -5,6 +5,8 @@ The mod information window is opened by double-clicking a mod in the list. It ha
 
 Some tabs are displayed with grey text. This is to signal that these tabs are empty of information. In this example, the mod has no INI files, images, conflicts or notes. These tabs can be selected regardless, but will not contain useful information.
 
+<br clear="right">
+
 ## Text and INI Files
 <a href="https://user-images.githubusercontent.com/14251494/60925740-89009900-a272-11e9-9fd8-a8714ee488a2.png"><img src="https://user-images.githubusercontent.com/14251494/60925740-89009900-a272-11e9-9fd8-a8714ee488a2.png" width="400" align="right"></a>
 Both the Text and INI Files tabs are similar: they show text files in a list on the left and clicking them shows their content in the editor on the right. Text files are any files ending with `.txt`, while INI files end in `.ini` or `.cfg`.
@@ -15,6 +17,8 @@ Next to the save button is a toggle for word wrap. When on, lines that extend pa
 
 Below the file list is a _filter_. It can be used to filter items in the list by name.
 
+<br clear="right">
+
 ## Images
 <a href="https://user-images.githubusercontent.com/14251494/60926540-d5e56f00-a274-11e9-8cbe-cacbb2d69e39.png"><img src="https://user-images.githubusercontent.com/14251494/60926540-d5e56f00-a274-11e9-8cbe-cacbb2d69e39.png" width="400" align="right"></a>
 This tab shows all the images present in the mod in a list on the left. Clicking an image in the list will display it on the right. The intent of this tab is to show images like screenshots or documentation, although it will display any kind of image file.
@@ -22,6 +26,8 @@ This tab shows all the images present in the mod in a list on the left. Clicking
 The list can be resized by moving the handle just to the right of it. Resizing the list will also resize the thumbnails so they are always square. Below the list is a checkbox to show `.dds` files. These are typically textures provided by the mod. This checkbox is unchecked by default because some mods can have thousands of those textures, which would flood the list. At the bottom of this section is a _filter_, which can be used to filter the images by name.
 
 A larger version of the selected image is displayed on the right. Above the image is an _Open in Explorer_ button, which opens Windows Explorer and navigates to the file. Next to the button is the path to the file, followed by its dimensions in pixels.
+
+<br clear="right">
 
 ## Optional ESPs
 <a href="https://user-images.githubusercontent.com/14251494/60926828-c0247980-a275-11e9-9831-7a105fb483ec.png"><img src="https://user-images.githubusercontent.com/14251494/60926828-c0247980-a275-11e9-9831-7a105fb483ec.png" width="400" align="right"></a>
@@ -32,6 +38,8 @@ The list on the right captioned _Available ESPs_ shows all the plugins that are 
 When a plugin is disabled, the file is moved to a new folder named `optional` in the mod's root folder. If the plugin is then enabled again, the file will be moved back to the root folder. Therefore, after moving plugins back and forth, an empty `optional` folder may be left in the mod's root folder. This is normal and the folder can be deleted.
 
 If a plugin is already in a subfolder when the mod information window is opened, Mod Organizer will remember that folder as long as the window stays open. If the plugin is activated, it will be moved to the root folder. If it is then disabled again, it will be moved back to its original folder, _not_ `optional`. However, if the plugin is activated and the mod information window is closed, that information is lost. Reopening the window and disabling the plugin will move it to the `optional` folder.
+
+<br clear="right">
 
 ## Conflicts
 <a href="https://user-images.githubusercontent.com/14251494/60927449-febb3380-a277-11e9-9de3-7780ba1e7552.png"><img src="https://user-images.githubusercontent.com/14251494/60927449-febb3380-a277-11e9-9de3-7780ba1e7552.png" width="400"></a>
@@ -51,6 +59,8 @@ The _General_ tab shows three lists:
 
 The number of files in each of these lists is displayed in a box to the right. These lists can also be collapsed by clicking their caption. The arrow icon will change depending on whether the list is collapsed or not.
 
+<br clear="right">
+
 ### Advanced
 <a href="https://user-images.githubusercontent.com/14251494/60928498-b3a31f80-a27b-11e9-93db-a60d80a45bcc.png"><img src="https://user-images.githubusercontent.com/14251494/60928498-b3a31f80-a27b-11e9-93db-a60d80a45bcc.png" width="400" align="right"></a>
 
@@ -60,12 +70,16 @@ At the bottom are a few options. If _Show files that have no conflicts_ is unche
 
 There is also a _filter_ at the bottom right which filters files on all three columns.
 
+<br clear="right">
+
 ## Categories
 <a href="https://user-images.githubusercontent.com/14251494/60929259-9754b200-a27e-11e9-95ed-8dc3a689faea.png"><img src="https://user-images.githubusercontent.com/14251494/60929259-9754b200-a27e-11e9-95ed-8dc3a689faea.png" width="400" align="right"></a>
 
 Mods can be assigned _categories_ which can be displayed in a column as well as used by filters in the main mod list. A mod can have multiple categories, but can only have one _primary_ category. The primary category can be selected in  a list at the bottom of the mod information window that contains all the selected categories. It is shown in the main mod list under the _Category_ column.
 
 If all the categories for a mod are unchecked, the mod cannot have a primary category, the list at the bottom will be disabled and the column for that mod in the main list will be empty.
+
+<br clear="right">
 
 ## Nexus Info
 <a href="https://user-images.githubusercontent.com/14251494/60929418-42fe0200-a27f-11e9-83c7-799e99300ed7.png"><img src="https://user-images.githubusercontent.com/14251494/60929418-42fe0200-a27f-11e9-83c7-799e99300ed7.png" width="400" align="right"></a>
@@ -87,6 +101,8 @@ _Endorse_ and _Track_ will either endorse or track the mod on Nexus. Endorsing c
 The webpage that is displayed is based on the mod ID. If the ID is 0, no webpage is displayed. If the ID is incorrect, a webpage for a different mod may be displayed. Clicking links in the webpage will open them in the default browser.
 
 At the bottom of the tab is an option for a _custom URL_. Checking the checkbox and entering the address of a webpage will enable it. This will add an option when right-clicking the mod in the main list to visit this page in the default browser. This address can be for any webpage. The button _Open in Browser_ next to the custom URL will open that URL in the default browser.
+
+<br clear="both">
 
 ## Notes
 <a href="https://user-images.githubusercontent.com/14251494/60930303-fae0de80-a282-11e9-9c52-8d509dc42ec8.png"><img src="https://user-images.githubusercontent.com/14251494/60930303-fae0de80-a282-11e9-9c52-8d509dc42ec8.png" width="400" align="right"></a>
