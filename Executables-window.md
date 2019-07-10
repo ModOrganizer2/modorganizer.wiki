@@ -22,3 +22,39 @@ At the top are several buttons:
 Each game that is supported by Mod Organizer comes as a _plugin_. It is typically a `.dll` file in the `plugins` folder of Mod Organizer. These plugins know about the variety of executables that come with specific games. For example, the Skyrim Special Edition plugin knows about SKSE (`skse64_loader.exe`), the game executable (`SkyrimSE.exe`) and the game's launcher (`SkyrimSELauncher.exe`). All games also provide a shortcut to `Explorer++`, a program similar to Windows Explorer that can be used to browse the game's Data folder as seen from the game's perspective.
 
 These executables are typically mandatory for running and managing the game correctly. If they ever get deleted from the list, or modified in a way that breaks them, the _broom_ button can be clicked to re-add all the default executables with their default settings. If there are currently executables in the list with the same name, they are renamed to move them out of the way.
+
+## Executable settings
+On the right is a series of settings for the selected executable.
+
+### Title
+The display name of the executable, shown in the list as well as on the toolbar and menu. The title setting is also used when running shortcuts created in the start menu or the toolbar. If a shortcut is added and the executable's title later renamed, the shortcut will not be able to start the program.
+
+### Binary
+The path to the executable to run.
+
+### Start in
+The folder set as "current" when running the executable. Also called "working directory".
+
+### Arguments
+Options to pass to the program when started. Some programs require arguments to function correctly. For example, DynDOLOD needs the `-sse` to work with Skyrim Special Edition.
+
+### Overwrite Steam AppID
+Steam games need to know their ID on Steam when they're launched. The game plugin will typically have it set properly (for example, Skyrim Special edition is 489830), but it can be overridden here if there's a problem.
+
+### Create Files in Mod instead of Overwrite
+Some executables will save files to the hard drive when they're run. If they were run outside of Mod Organizer (by double-clicking them in Windows Explorer, for example), they would typically save these files in the game's Data folder. When run through Mod Organizer, these files will end up in the _overwrite_ folder, a catch-all folder for all files saved by executables.
+
+   If a mod is selected in this list, the files will be saved in its folder instead of the overwrite folder. A typical use of this feature would be for a program like FNIS, which needs to write a bunch of files. After creating an empty mod named something like "FNIS Output", it can be selected in the list. Any time FNIS generates files, they will be put in a folder "FNIS Output" in the mods folder. These pseudo-mods can then be re-ordered normally in the mod list and their content inspected in the [[mod info window|mod-information-window]].
+
+### Force Load Libraries
+<a href="https://user-images.githubusercontent.com/14251494/60933667-4ac6a200-a291-11e9-96ef-dc52acf912ec.png"><img src="https://user-images.githubusercontent.com/14251494/60933667-4ac6a200-a291-11e9-96ef-dc52acf912ec.png" width="400" align="right"></a>
+
+This is mostly for OBSE. It's way to force an executable to load specific `.dll` files on startup. Once the option is checked, clicking _Configure Libraries_ will open a new window where DLLs can be selected and injected into the given process.
+
+### Use Application's Icon for shortcuts
+When a shortcut to an executable is created on the desktop or the start menu, it does not point directly to the binary. Instead, the shortcut will start `ModOrganizer.exe` and give it the name of the executable to run so the virtual file system is active when the program runs.
+
+Because the shortcut actually points to `ModOrganizer.exe` instead of the actual program, it will use Mod Organizer's icon. Checking this box will change the shortcut to use the program's icon instead of Mod Organizer's. This is a purely visual change.
+
+### Profile specific settings
+Both _Create Files in Mod instead of Overwrite_ and _Force Load Libraries_ are profile-specific settings. When changing to a different profile, these settings may need to be changed again.
