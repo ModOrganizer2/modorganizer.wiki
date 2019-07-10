@@ -3,6 +3,10 @@
  - [[Troubleshooting]]
  - [[Running OBSE with MO2|Running-Oblivion-OBSE-with-MO2]]
 
+### User interface
+ - [[The mod information window|mod-information-window]]
+ - [[The executables window|executables-window]]
+
 ### Changes
  - [[What's new|What is new]]
  - [[Changelog|Mod-Organizer-2-Changelog]]
