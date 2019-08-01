@@ -101,6 +101,7 @@ The Mod Information window has been completely reworked internally ([in depth ov
 
 ### Translations
 * Full translations for French, Japanese, Polish, Portuguese (Brazil) and Spanish.
+  - Thanks to Yoplala, yohru, Yoosk, zDas, fiama, and all of our other translators.
 * Partial translations for Dutch, Russian, and Chinese.
 * Minimal translations for Hungarian, Korean, Italian, Swedish, German. Help appreciated.
 
