@@ -71,6 +71,9 @@ The Mod Info window has been completely reworked internally ([in depth overview]
 * Skyrim SE instances can now read save files from Skyrim LE.
 * Fixed a rare crash when selecting mods.
 * Fixed a rare crash when switching instances while checking for updates was ongoing.
+* Improved modlist refresh performance.
+* Fixed tutorials getting stuck.
+
 
 ### Dependencies
 
@@ -82,6 +85,9 @@ The Mod Info window has been completely reworked internally ([in depth overview]
 * Python 3.7.4
 * sip 4.19.17
 * Qt 5.12.4
+
+### Translations
+
 
 
 ## v2.2.0
