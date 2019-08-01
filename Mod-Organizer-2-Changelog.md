@@ -79,8 +79,8 @@ The Mod Info window has been completely reworked internally ([in depth overview]
 * Improved modlist refresh performance.
 * Fixed tutorials getting stuck.
 * Improved CSV export to sort by priority and resemble modlist.txt more.
+* A lot of internal refactoring of the code for better organization and maintainability. 
 * Various text and UI improvements all around.
-
 
 ### Dependencies
 
