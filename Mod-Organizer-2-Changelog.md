@@ -63,7 +63,8 @@ The Mod Info window has been completely reworked internally ([in depth overview]
 
 ### Nexus API
 * Added support for impending nexus game code changes.
-* 
+* Changed mod updated detection to more closely reflect server behavior.
+* Better handling of connection failures.
 
 ### Fixes
 
