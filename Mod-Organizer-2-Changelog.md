@@ -42,7 +42,7 @@ The [Mod Info window](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-inf
   - Switched the orientation of the lists.
 
 * Conflicts:
-  - Added a third list in the for non conflicted mods. ([#278](https://github.com/ModOrganizer2/modorganizer/issues/278))
+  - Added a third list to the conflicts tab for non conflicted files. ([#278](https://github.com/ModOrganizer2/modorganizer/issues/278))
   - All three lists are collapsible.
   - Multiple selection. ([#255](https://github.com/ModOrganizer2/modorganizer/issues/255))
   - Added "Go to..." in the context menu to switch to other mods.
