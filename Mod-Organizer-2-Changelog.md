@@ -57,7 +57,7 @@ The Mod Info window has been completely reworked internally ([in depth overview]
   - Added preview menu item. ([#630](https://github.com/ModOrganizer2/modorganizer/issues/630))
   - Multiple selection.
 
-### usvfs
+### Usvfs
 * Fixed a handle leak that would make Wrye Bash complain about a folder in use on Windows 1803.
 * Fixed a crash while moving files across drives, mostly triggered by xEdit.
 
