@@ -254,6 +254,7 @@ The Mod Information window has been completely reworked internally ([in depth ov
 * Oblivion: Fixed reading and writing the archive list in Oblivion.ini (fixes automatic archive invalidation).
 * Morrowind: Fixed looking at the incorrect folder when the Morrowind registry key is missing or invalid.
 * Morrowind: Better support for automatically finding Steam installs.
+* Morrowind: Experimental support for integrated sorting via libloot 0.14.x.
 * Skyrim: Fixed plugin ordering when running Wrye Bash or disabling plugins.
 * Skyrim: Fixed error when deleting save games with SKSE co-saves. 
 * Skyrim SE: Added support for skyrimcustom.ini to profiles and INI editor.
