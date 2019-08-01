@@ -51,7 +51,7 @@ The Mod Info window has been completely reworked internally ([in depth overview]
 * Nexus Info
   - Added a button to track the mod on Nexus.
   - An arbitrary URL can now always be entered at the bottom. It is displayed when right-clicking a mod in the main window.
-  - The appearance of the web page now matches Nexus more closely.
+  - Greatly enhanced description page appearance and fixed links, images, quotes and spoilers.
 
 * Filetree:
   - Added preview menu item. ([#630](https://github.com/ModOrganizer2/modorganizer/issues/630))
@@ -60,6 +60,10 @@ The Mod Info window has been completely reworked internally ([in depth overview]
 ### usvfs
 * Fixed a handle leak that would make Wrye Bash complain about a folder in use on Windows 1803.
 * Fixed a crash while moving files across drives, mostly triggered by xEdit.
+
+### Nexus API
+* Added support for impending nexus game code changes.
+* 
 
 ### Fixes
 
