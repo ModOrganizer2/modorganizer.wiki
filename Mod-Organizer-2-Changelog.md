@@ -46,7 +46,7 @@ The [Mod Info window](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-inf
   - All three lists are collapsible.
   - Multiple selection. ([#255](https://github.com/ModOrganizer2/modorganizer/issues/255))
   - Added "Go to..." in the context menu to switch to other mods.
-  - New advanced conflict view, [click here for in depth overview.](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-information-window#conflicts).
+  - New advanced conflict view, [in depth overview...](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-information-window#conflicts)
 
 * Nexus Info
   - Added a button to track the mod on Nexus.
