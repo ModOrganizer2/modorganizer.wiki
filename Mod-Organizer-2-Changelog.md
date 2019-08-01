@@ -21,9 +21,9 @@
 * Data tab:
   - Added "Open Origin in Explorer" in the context menu.
 
-### Mod Info Window
+### Mod Information Window
 
-The Mod Info window has been completely reworked internally ([in depth overview](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-information-window)). Its appearance is similar, but it should be faster and has many improvements.
+The Mod Information window has been completely reworked internally ([in depth overview](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-information-window)). Its appearance is similar, but it should be faster and has many improvements.
 
 * Text and INI files:
   - Editor uses monospace font.
