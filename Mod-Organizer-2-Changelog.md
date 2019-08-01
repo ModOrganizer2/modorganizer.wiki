@@ -13,7 +13,7 @@
   - The _Modify_ button has been removed, changes are saved automatically when pressing _OK_ or _Apply_.
 
 * Settings:
-  - The Nexus API can now be manually entered.
+  - The Nexus API key can now be manually entered.
 
 * Downloads tab:
   - Added three new columns in the download list: mod name, version and Nexus ID. ([#439](https://github.com/ModOrganizer2/modorganizer/issues/439))
@@ -62,9 +62,12 @@ The Mod Information window has been completely reworked internally ([in depth ov
 * Fixed a crash while moving files across drives, mostly triggered by xEdit.
 
 ### Nexus API
-* Added support for impending nexus game code changes.
-* Changed mod updated detection to more closely reflect server behavior.
+* Added support for impending nexus game code changes for download links.
+* Changed mod updated detection to more closely reflect server behavior for "previous month" requests.
 * Better handling of connection failures.
+* Reworked handling of extremely large and old modlists that exceed the available request limit.
+  - Should no longer repeat checks for the same mod while there are still older, unchecked mods.
+  - More informational.
 
 ### Fixes
 
@@ -77,7 +80,9 @@ The Mod Information window has been completely reworked internally ([in depth ov
 * Fixed a rare crash when selecting mods.
 * Fixed a rare crash when switching instances while checking for updates was ongoing.
 * Improved modlist refresh performance.
-* Fixed tutorials getting stuck.
+* Fixed multiple issues with the tutorials system and reworked some code to prevent future breakages.
+* Fix handling of download URLs to properly work with "premium" links
+  - Non-premium accounts will be notified if the link is expired or other info is missing
 * Improved CSV export to sort by priority and resemble modlist.txt more.
 * A lot of internal refactoring of the code for better organization and maintainability. 
 * Various text and UI improvements all around.
@@ -94,8 +99,9 @@ The Mod Information window has been completely reworked internally ([in depth ov
 * Qt 5.12.4
 
 ### Translations
-* Updated translations for French, Japanese, Polish, Portuguese(Brazil) and Spanish.
-
+* Full translations for French, Japanese, Polish, Portuguese (Brazil) and Spanish.
+* Partial translations for Dutch, Russian, and Chinese.
+* Minimal translations for Hungarian, Korean, Italian, Swedish, German. Help appreciated.
 
 ## v2.2.0
 
