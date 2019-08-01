@@ -8,7 +8,7 @@
   - The API stats have been moved to the status bar.
 
 * Executables:
-  - Reworked the executables dialog [(in depth overview...)](https://github.com/ModOrganizer2/modorganizer/wiki/Executables-window).
+  - Reworked the executables dialog ([in depth overview...](https://github.com/ModOrganizer2/modorganizer/wiki/Executables-window)).
   - Executables now support reordering correctly. The order in the list is reflected on the toolbar and the _Run_ menu.
   - The _Modify_ button has been removed, changes are saved automatically when pressing _OK_ or _Apply_.
 
