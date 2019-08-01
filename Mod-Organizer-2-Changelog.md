@@ -1,3 +1,89 @@
+## 2.2.1
+
+### Features
+
+* Main window:
+  - New standard menu, status bar and more toolbar options.
+  - They can all be hidden and the toolbar can be made smaller.
+  - The API stats have been moved to the status bar.
+
+* Executables:
+  - Reworked the [executables dialog](https://github.com/ModOrganizer2/modorganizer/wiki/Executables-window).
+  - Executables now support reordering correctly. The order in the list is reflected on the toolbar and the _Run_ menu.
+  - The _Modify_ button has been removed, changes are saved automatically when pressing _OK_ or _Apply_.
+
+* Settings:
+  - The Nexus API can now be manually entered.
+
+* Downloads tab:
+  - Added three new columns in the download list: mod name, version and Nexus ID. ([#439](https://github.com/ModOrganizer2/modorganizer/issues/439))
+
+* Data tab:
+  - Added "Open Origin in Explorer" in the context menu.
+
+### Mod Info Window
+
+The [Mod Info window](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-information-window) has been completely reworked internally. Its appearance is similar, but it should be faster and has many improvements.
+
+* Text and INI files:
+  - Editor uses monospace font.
+  - Added a toolbar with buttons for saving, word wrap and opening the file in Explorer. The file path is also displayed.
+  - Pressing `Ctrl+S` in the editor saves the file.
+  - Added a search box below the file lists.
+
+* Images:
+  - Thumbnails are shown in a vertical list on the left.
+  - Added a toolbar with a button to open the file in Explorer and an area to display the file path.
+  - All image types are supported.
+  - DDS files (typically textures) are supported but disabled by default because some mods have thousands of them. A checkbox below the list enables them.
+  - Added a search box below the list.
+  
+* Optional ESPs:
+  - Switched the orientation of the lists.
+
+* Conflicts:
+  - Added a third list in the for non conflicted mods. ([#278](https://github.com/ModOrganizer2/modorganizer/issues/278))
+  - All three lists are collapsible.
+  - Multiple selection. ([#255](https://github.com/ModOrganizer2/modorganizer/issues/255))
+  - Added "Go to..." in the context menu to switch to other mods.
+  - [New advanced conflict list](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-information-window#conflicts).
+
+* Nexus Info
+  - Added a button to track the mod on Nexus.
+  - An arbitrary URL can now always be entered at the bottom. It is displayed when right-clicking a mod in the main window.
+  - The appearance of the web page now matches Nexus more closely.
+
+* Filetree:
+  - Added preview menu item. ([#630](https://github.com/ModOrganizer2/modorganizer/issues/630))
+  - Multiple selection.
+
+### usvfs
+* Fixed a handle leak that would make Wrye Bash complain about a folder in use on Windows 1803.
+* Fixed a crash while moving files across drives, mostly triggered by xEdit.
+
+### Fixes
+
+* The remove mods confirmation dialog now limits the number of items displayed. ([#24](https://github.com/ModOrganizer2/modorganizer/issues/24))
+* Hovering a save won't activate the main window anymore. ([#700](https://github.com/ModOrganizer2/modorganizer/issues/700))
+* Splash screen is now displayed on the same monitor as the main window.
+* Various lists did not show the context menu at the proper position.
+* Fixed the loading progress bar being stuck at 1%.
+* Skyrim SE instances can now read save files from Skyrim LE.
+* Fixed a rare crash when selecting mods.
+* Fixed a rare crash when switching instances while checking for updates was ongoing.
+
+### Dependencies
+
+* Updated to Visual Studio 2019
+* icu 64.2
+* loot 0.14.8
+* OpenSSL 1.1.1c
+* PyQt 5.12.3
+* Python 3.7.4
+* sip 4.19.17
+* Qt 5.12.4
+
+
 ## v2.2.0
 
 ### Fixes
