@@ -23,7 +23,7 @@
 
 ### Mod Info Window
 
-The Mod Info window ([overview...](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-information-window)) has been completely reworked internally. Its appearance is similar, but it should be faster and has many improvements.
+The Mod Info window ([in depth overview](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-information-window)) has been completely reworked internally. Its appearance is similar, but it should be faster and has many improvements.
 
 * Text and INI files:
   - Editor uses monospace font.
