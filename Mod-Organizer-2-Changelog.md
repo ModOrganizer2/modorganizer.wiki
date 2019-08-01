@@ -58,6 +58,10 @@ The Mod Information window has been completely reworked internally ([in depth ov
   - Added preview menu item. ([#630](https://github.com/ModOrganizer2/modorganizer/issues/630))
   - Multiple selection.
 
+* Games:
+  - Morrowind: Experimental support for integrated sorting via libloot 0.14.x.
+  - Skyrim SE instances can now read save files from Skyrim LE.
+
 ### Usvfs
 * Fixed a handle leak that would make Wrye Bash complain about a folder in use on Windows 1803.
 * Fixed a crash while moving files across drives, mostly triggered by xEdit.
@@ -77,7 +81,6 @@ The Mod Information window has been completely reworked internally ([in depth ov
 * Splash screen is now displayed on the same monitor as the main window.
 * Various lists did not show the context menu at the proper position.
 * Fixed the loading progress bar being stuck at 1%.
-* Skyrim SE instances can now read save files from Skyrim LE.
 * Fixed a rare crash when selecting mods.
 * Fixed a rare crash when switching instances while checking for updates was ongoing.
 * Improved modlist refresh performance.
@@ -255,7 +258,6 @@ The Mod Information window has been completely reworked internally ([in depth ov
 * Oblivion: Fixed reading and writing the archive list in Oblivion.ini (fixes automatic archive invalidation).
 * Morrowind: Fixed looking at the incorrect folder when the Morrowind registry key is missing or invalid.
 * Morrowind: Better support for automatically finding Steam installs.
-* Morrowind: Experimental support for integrated sorting via libloot 0.14.x.
 * Skyrim: Fixed plugin ordering when running Wrye Bash or disabling plugins.
 * Skyrim: Fixed error when deleting save games with SKSE co-saves. 
 * Skyrim SE: Added support for skyrimcustom.ini to profiles and INI editor.
