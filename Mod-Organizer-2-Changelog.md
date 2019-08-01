@@ -94,7 +94,7 @@ The Mod Info window has been completely reworked internally ([in depth overview]
 * Qt 5.12.4
 
 ### Translations
-
+* Updated translations for French, Japanese, Polish, Portuguese(Brazil) and Spanish.
 
 
 ## v2.2.0
