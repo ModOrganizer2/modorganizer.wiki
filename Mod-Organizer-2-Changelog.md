@@ -6,6 +6,7 @@
   - New standard menu, status bar and more toolbar options.
   - They can all be hidden and the toolbar can be made smaller.
   - The API stats have been moved to the status bar.
+  - On initialization, MO2 will attempt to detect symlinks on important paths and will warn the user if any are detected.
 
 * Executables:
   - Reworked the executables dialog, [in depth overview...](https://github.com/ModOrganizer2/modorganizer/wiki/Executables-window)
