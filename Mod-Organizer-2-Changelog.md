@@ -58,9 +58,9 @@ The Mod Information window has been completely reworked internally ([in depth ov
   - Added preview menu item. ([#630](https://github.com/ModOrganizer2/modorganizer/issues/630))
   - Multiple selection.
 
-* Games:
-  - Morrowind: Experimental support for integrated sorting via libloot 0.14.x.
-  - Skyrim SE instances can now read save files from Skyrim LE.
+### Games
+* Morrowind: Experimental support for integrated sorting via libloot 0.14.x.
+* Skyrim SE instances can now read save files from Skyrim LE.
 
 ### Usvfs
 * Fixed a handle leak that would make Wrye Bash complain about a folder in use on Windows 1803.
