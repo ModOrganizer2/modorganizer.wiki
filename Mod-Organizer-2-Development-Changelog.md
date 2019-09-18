@@ -1,6 +1,7 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
 ### Mod Organizer v2.2.2 - Alpha Build 1
+* [Qt 5.13](https://github.com/ModOrganizer2/modorganizer/pull/806)
 * [Logging rework](https://github.com/ModOrganizer2/modorganizer/pull/807)
 * [Settings rework](https://github.com/ModOrganizer2/modorganizer/pull/808)
 * [Logging fixes](https://github.com/ModOrganizer2/modorganizer/pull/809)
