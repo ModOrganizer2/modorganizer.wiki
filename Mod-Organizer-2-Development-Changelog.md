@@ -1,5 +1,21 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer v2.2.2 - Alpha Build 2
+* [Settings Dialog by isa](https://github.com/ModOrganizer2/modorganizer/pull/842)
+  * Make sure windows and dialogs are on screen
+  * Added option to keep dialogs centered over the main window
+  * Visual rework of the General settings tab
+  * Added toggle for checking for updates, removed old dubious code
+  * Now using ColorTable for colors instead of buttons
+  * Query Qt for its default styles instead of hardcoding "Fusion" (added old windows style)
+* [Added new dds Texture preview plugin developed by AnyOldName3](https://github.com/ModOrganizer2/modorganizer-preview_dds)
+  * Supports all texture formats used by the supported games.
+  * Includes useful information on the previewed file like the pixelcount.
+* [Added support for previewing other types of text files such as ini, log, json and cfg](https://github.com/ModOrganizer2/modorganizer-preview_base/commit/29b8a77baa6fd8f47b369ca69871e8999b640b1a)
+* [Fixed query info not working on large files due to failing md5 hashing. By LostDragonist](https://github.com/ModOrganizer2/modorganizer/commit/a7afc1664cfa59ca827c186a47101ab5d7eda9ca)
+* [Made the filters section on the left of the modlist resizable](https://github.com/ModOrganizer2/modorganizer/commit/b389161077675752b6f551e7a6563c4eb0e0ca80)
+
+
 ### Mod Organizer v2.2.2 - Alpha Build 1
 * [Qt 5.13](https://github.com/ModOrganizer2/modorganizer/pull/806)
 * [Logging rework](https://github.com/ModOrganizer2/modorganizer/pull/807)
