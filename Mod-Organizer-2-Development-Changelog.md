@@ -15,6 +15,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 * [Added support for previewing other types of text files such as ini, log, json and cfg](https://github.com/ModOrganizer2/modorganizer-preview_base/commit/29b8a77baa6fd8f47b369ca69871e8999b640b1a)
 * [Fixed query info not working on large files due to failing md5 hashing. By LostDragonist](https://github.com/ModOrganizer2/modorganizer/commit/a7afc1664cfa59ca827c186a47101ab5d7eda9ca)
 * [Made the filters section on the left of the modlist resizable](https://github.com/ModOrganizer2/modorganizer/commit/b389161077675752b6f551e7a6563c4eb0e0ca80)
+* [Rework of the various confirmation dialogs shown when starting executables, such as the "Incorrect Parameter" one.](https://github.com/ModOrganizer2/modorganizer/pull/839)
 
 
 ### Mod Organizer v2.2.2 - Alpha Build 1
