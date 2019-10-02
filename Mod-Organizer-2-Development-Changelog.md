@@ -10,7 +10,8 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
   * Query Qt for its default styles instead of hardcoding "Fusion" (added old windows style)
 * [Added new dds Texture preview plugin developed by AnyOldName3](https://github.com/ModOrganizer2/modorganizer-preview_dds)
   * Supports all texture formats used by the supported games.
-  * Includes useful information on the previewed file like the pixelcount.
+  * Includes useful information on the previewed file like internal format and pixel size.
+  * Can set a custom color as background for viewing transparent textures that aren't easy to see on a traditional checkerboard background.
 * [Added support for previewing other types of text files such as ini, log, json and cfg](https://github.com/ModOrganizer2/modorganizer-preview_base/commit/29b8a77baa6fd8f47b369ca69871e8999b640b1a)
 * [Fixed query info not working on large files due to failing md5 hashing. By LostDragonist](https://github.com/ModOrganizer2/modorganizer/commit/a7afc1664cfa59ca827c186a47101ab5d7eda9ca)
 * [Made the filters section on the left of the modlist resizable](https://github.com/ModOrganizer2/modorganizer/commit/b389161077675752b6f551e7a6563c4eb0e0ca80)
