@@ -1,5 +1,41 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer v2.2.2 - Alpha Build 4
+New UI features
+* Added a "Remember my choice" option for clearing the read-only flag on INI files.
+* Added "No valid game data" and "No Nexus ID" filters ([#295](https://github.com/ModOrganizer2/modorganizer/issues/295))
+* Added a toggle for the Log panel in the context menu.
+
+UI fixes:
+* Some tooltips were missing or had the wrong text
+* Better errors for failed files extraction
+* Fixed API stats visibility not respecting setting on startup ([#828](https://github.com/ModOrganizer2/modorganizer/issues/828))
+* Symlinks now only warn in the log instead of closing MO.
+* Fixed Categories panel collapsing when minimizing the window.
+* Fixed window geometries not being remembered when restarting MO from the Settings dialog. This is part of [a larger set of changes on MO's exit procedure](https://github.com/ModOrganizer2/modorganizer/pull/858).
+* The disappearing Sort button has now reappeared. (Thanks Syer10!)
+
+Blocked files:
+* MO will scan for any blocked files on startup and log them as warnings.
+* Blocked files typically come from blocked archives, like 7z files. Blocked archives are typically marked as such by Windows when downloading them. Unless archives are manually unblocked (right-click, Properties, check "Unblock" at the bottom), the files they extract will also be blocked.
+* Blocked files, especially executables and DLLs, cause all sorts of issues by being somewhat sandboxed by Windows.
+
+Connection dialog that opens on startup:
+* It won't show before the first failure, which should prevent it from flickering on startup.
+* It will attempt to connect multiple times before failing with "Try again".
+* Fixed theme errors spam when restarting MO because the dialog wasn't destroyed.
+
+Executables dialog:
+* Added a new "Hide" option to hide an executable from the main window: hidden executables will not be visible in the dropdown, the toolbar or the menu.
+* When it's opened, the dialog will automatically select the same executable that's selected in the main window.
+* The "Add" button now shows a menu: add new, add from file and clone selected.
+* Removed separators and backups from the "output to mod" list.
+
+USVFS:
+* Updated to 4.4.4.
+* [Deprecation of a bunch of stuff](https://github.com/ModOrganizer2/usvfs/pull/23) having to do with passing settings between MO and usvfs.
+* Added a hidden setting to delay process creation, useful for developers.
+
 ### Mod Organizer v2.2.2 - Alpha Build 3
 * Updated to Qt 5.13.1
 * Fixed freezing in the settings dialog (thanks Syer10)
