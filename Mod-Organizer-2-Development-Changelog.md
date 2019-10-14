@@ -1,5 +1,10 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer v2.2.2 - Alpha Build 3
+* Updated to Qt 5.13.1
+* Fixed freezing in the settings dialog (thanks Syer10)
+* Fixed issue when disabling profile-specific game saves (LostDragonist)
+
 ### Mod Organizer v2.2.2 - Alpha Build 2
 * [Settings Dialog by isa](https://github.com/ModOrganizer2/modorganizer/pull/842)
   * Make sure windows and dialogs are on screen
