@@ -1,7 +1,21 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer v2.2.2 - Alpha Build 5
+New UI features:
+* Added a button to the images tab in the mod information dialog to open a preview window for the image.
+* Added LOOT to the default executables for Morrowind games.
+
+UI fixes:
+* Fixed an issue when editing the title for executables when the title contains spaces.
+* Fixed plugin list showing plugins as "light" for games that do not support light plugins.
+* Improved selection of mod ID when querying info on a download that could not be found with an MD5 search.
+* Removed a mention of 32-bit Java when adding .jar executables.  This suggested that 32-bit Java specifically was required when any version of Java will likely work.
+
+USVFS:
+* Fixed a null string being passed to MoveFileExA() and MoveFileWithProgressA() when dwFlags specifies MOVEFILE_DELAY_UNTIL_REBOOT.  This should be fairly rare issue that most people would not have run into. 
+
 ### Mod Organizer v2.2.2 - Alpha Build 4
-New UI features
+New UI features:
 * Added a "Remember my choice" option for clearing the read-only flag on INI files.
 * Added "No valid game data" and "No Nexus ID" filters ([#295](https://github.com/ModOrganizer2/modorganizer/issues/295))
 * Added a toggle for the Log panel in the context menu.
