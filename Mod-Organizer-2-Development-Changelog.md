@@ -1,5 +1,39 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer v2.2.2 - RC1
+General UI changes:
+* Added a toggle in the settings to hide the confirmation when switching instances
+* Some folders are now ignored in the instance dialog ("Cache" and "QtWebEngine")
+* Overwrite dialog now sorts ascending by default and the filetree is sortable
+* Added link to Transifex in the Settings ([#756](https://github.com/ModOrganizer2/modorganizer/issues/756))
+* Allow relative paths for binaries in the executables ([#669](https://github.com/ModOrganizer2/modorganizer/issues/669))
+* Added "Open MO2 Stylesheets" to the "Open folders" button and an "Explore..." button next to the theme in the Settings ([#914](https://github.com/ModOrganizer2/modorganizer/issues/914))
+* New "Source game" column in the Downloads tab.
+
+Filters:
+* The filters list has changed to only react to single clicks instead of being selection-based. Each filter has three states: not included, included, inverted (shown as "NOT"). Clicking a filter cycles through these states, right-clicking cycles backwards. ([#553](https://github.com/ModOrganizer2/modorganizer/issues/553))
+* Because filters can now be inverted easily, redundant ones have been removed (such as "not endorsed")
+* There's a new option for separators so they can either be filtered normally (old behaviour), always be shown or always be hidden.
+* New filter: "Tracked on Nexus".
+
+File lists (Data, Conflicts, Filetree):
+* Launching a program from the Filetree is now hooked, like in the Data and Conflicts tabs.
+* Added "Open Mod Info" to the context menu in Data
+* Added "Open with VFS" to all three lists for files that are not executable. This will start the associated program hooked and open the file selected.
+* Double-clicking behaviour:
+  * By default, double-clicking an item in the list will launch the file. If it's an executable, it is started hooked. If not, the associated program is launched unhooked (same behaviour as the "Open" menu item).
+  * An new option is available in the Settings: "Open preview on double-click". If enabled, files that have a preview handler will open the preview window instead (such .txt, .dds, etc.)
+
+Fixes:
+* Links now respect theme colours
+* Fixed crash when changing the categories on mods while a filter is selected ([#723](https://github.com/ModOrganizer2/modorganizer/issues/723))
+* The lock overlay is now only shown for hooked processes.
+
+Other:
+* Removed a spurious error about missing servers when downloading a file.
+* Added a check on startup for game or MO folders in "Program Files" ([#714](https://github.com/ModOrganizer2/modorganizer/issues/714))
+* Updated 6788's stylesheets
+
 ### Mod Organizer v2.2.2 - Alpha Builds 7 and 8
 * The lock dialog that appears when launching a program has been reworked so that it's an overlay instead of an actual dialog. The main window can now be minimized, resized, etc. At the same time, I've rewritten basically all the code that controls how programs are launched, so I'm hoping things continue to work.
 * The "Sort" button has been revamped. The dialog that opens will now show the raw output from LOOT (controlled by a new log level setting in the Diagnostics tab) and a detailed report once LOOT has finished sorting. Some of that information is also available in the Plugins tab as tooltips and icons: errors for incompatibilities and missing masters, lightbulbs for general messages and brooms for dirty plugins. Sorting should also be much faster.
