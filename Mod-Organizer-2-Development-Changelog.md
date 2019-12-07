@@ -1,5 +1,17 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer v2.2.2 - Alpha Build 6
+* Updated dependencies
+  - Python 3.7.5
+  - spdlog 1.4.2
+* Updates to python
+  - Core py files are now packed into a zip (again)
+  - Added support for bzip, zlib, and openssl
+* Allow for manual installation of FOMOD C# installers [NCC]
+* Improved naming of new executables
+  - Extensions will be removed using "Add from a file..."
+  - Adding an executable to an empty option or adding from the data tab context menu will only drop the extension
+
 ### Mod Organizer v2.2.2 - Alpha Build 5
 New UI features:
 * Added a button to the images tab in the mod information dialog to open a preview window for the image.
