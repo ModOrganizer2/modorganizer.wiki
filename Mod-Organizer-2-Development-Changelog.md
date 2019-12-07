@@ -1,5 +1,12 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer v2.2.2 - Alpha Builds 7 and 8
+* The lock dialog that appears when launching a program has been reworked so that it's an overlay instead of an actual dialog. The main window can now be minimized, resized, etc. At the same time, I've rewritten basically all the code that controls how programs are launched, so I'm hoping things continue to work.
+* The "Sort" button has been revamped. The dialog that opens will now show the raw output from LOOT (controlled by a new log level setting in the Diagnostics tab) and a detailed report once LOOT has finished sorting. Some of that information is also available in the Plugins tab as tooltips and icons: errors for incompatibilities and missing masters, lightbulbs for general messages and brooms for dirty plugins. Sorting should also be much faster.
+* A tentative fix for the "failed to receive from instance" error message. It should be gone. For good.
+* The new dialog that shows a list of possible matches when no mods were found is now sorted by date.
+* usvfs 4.4.6: Fixed a rare crash when starting multiple processes quickly.
+
 ### Mod Organizer v2.2.2 - Alpha Build 6
 * Updated dependencies
   - Python 3.7.5
