@@ -9,6 +9,7 @@ General UI changes:
 * Allow relative paths for binaries in the executables ([#669](https://github.com/ModOrganizer2/modorganizer/issues/669))
 * Added "Open MO2 Stylesheets" to the "Open folders" button and an "Explore..." button next to the theme in the Settings ([#914](https://github.com/ModOrganizer2/modorganizer/issues/914))
 * New "Source game" column in the Downloads tab.
+* The conflict icons have been moved to a dedicated column in the mod list.
 
 Filters:
 * The filters list has changed to only react to single clicks instead of being selection-based. Each filter has three states: not included, included, inverted (shown as "NOT"). Clicking a filter cycles through these states, right-clicking cycles backwards. ([#553](https://github.com/ModOrganizer2/modorganizer/issues/553))
