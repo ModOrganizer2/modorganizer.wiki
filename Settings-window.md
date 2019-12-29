@@ -38,7 +38,7 @@ Opens the list of available categories where their names or IDs can be changed. 
 ### Download List
 
 #### Show Meta Information
-The "Name" column in download list normally shows the filename on disk of the download. Enabling this option will show the name of the mod instead if it can be found on Nexus.
+The "Name" column in the download list normally shows the filename on disk of the download. Enabling this option will show the name of the mod instead if it can be found on Nexus.
 
 #### Compact List
 Reduces the height of the items in the list so that more are visible.
