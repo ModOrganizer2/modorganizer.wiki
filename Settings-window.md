@@ -75,3 +75,51 @@ The next entries _Downloads_, _Mods_, _Caches_, _Profiles_ and _Overwrite_ defin
 Changing any of the folders will _not_ move the files. This has to be done manually. It is recommended to first change the paths, close Mod Organizer, move the files manually to the new locations and then start Mod Organizer again once the transfer has completed.
 
 The last entry _Managed Game_ can be changed if the game has been reinstalled to a different folder, for example.
+
+## Nexus
+<a href="https://user-images.githubusercontent.com/14251494/71560345-c5010380-2a36-11ea-91ba-26da7b6b3c93.png"><img src="https://user-images.githubusercontent.com/14251494/71560345-c5010380-2a36-11ea-91ba-26da7b6b3c93.png" width="400" align="right"></a>
+
+This tab configures the credentials for Nexus as well as some general network settings.
+
+### Nexus connection
+
+Any operation within Mod Organizer that queries the Nexus website, including downloading files, requires an _API key_. This is a long string of random characters that is generated per account and is visible on [[the account page on Nexus|https://www.nexusmods.com/users/myaccount?tab=api]]. Mod Organizer must have this key to be able to talk to Nexus.
+
+There are two ways to enter this key into Mod Organizer:
+
+- Clicking the _Connect to Nexus_ button will open a web page in the system's default browser. Clicking the yellow _Authorise_ button will automatically send the key back to Mod Organizer, which will then display "Linked with Nexus Successfully."
+
+  <a href="https://user-images.githubusercontent.com/14251494/71560408-9899b700-2a37-11ea-9686-8203b7ac4fc0.png"><img src="https://user-images.githubusercontent.com/14251494/71560408-9899b700-2a37-11ea-9686-8203b7ac4fc0.png" width="300" align="center"></a>
+
+- Clicking the _Enter API Key Manually_ button will open a new window where the key can be entered manually. The _Open Browser_ button will open the web page [[https://www.nexusmods.com/users/myaccount?tab=api]] in the system's default browser. On the web page, the API key will be visible next to _Mod Organizer 2_. If there is no key available, clicking _Request an API key_ will create one. The key can then be copied and pasted into the box in Mod Organizer.
+
+  <a href="https://user-images.githubusercontent.com/14251494/71560542-14483380-2a39-11ea-857c-c372c3816d57.png"><img src="https://user-images.githubusercontent.com/14251494/71560542-14483380-2a39-11ea-857c-c372c3816d57.png" width="300" align="center"></a>
+
+The easiest way to link Mod Organizer with Nexus is the first method. However, the server used to communicate with Nexus is sometimes unavailable. The manual method will usually work at all times.
+
+Regardless of the method used, the API key will be stored in the Windows Credential Manager and can be seen by opening the Windows Start Menu, typing "credential" and selecting "Manage Windows Credentials". The key is stored under "Generic Credentials" with the name `ModOrganizer2_APIKEY`.
+
+Clicking _Disconnect from Nexus_ will make Mod Organizer forget about the API key entirely.
+
+Mod Organizer needs to be restarted after it is linked. Once linked with an account, it will display the user ID, username and account type on top, as well as some statistics about the remaining number of requests.
+
+#### Offline Mode
+Prevents Mod Organizer from connecting to the internet at all.
+
+#### Endorsement Integration
+Shows whether mods have been endorsed or not in the mod list.
+
+#### Use HTTP Proxy
+Whether Mod Organizer should use the system proxy settings to connect to the internet.
+
+#### Hide API Request Counter
+Whether to hide the API informations in the status bar.
+
+#### Associate with "Download with manager" links
+Sets Mod Organizer to run when clicking _Mod Manager Download_ on Nexus.
+
+#### Clear Cache
+Mod Organizer has an internal cache when it accesses web pages, much like a regular browser. This clears it. It shouldn't be necessary.
+
+#### Servers
+This is mostly useful for premium users. Anytime a file is downloaded, a list of servers where files can be downloaded from is provided from Nexus. These servers will appear in the list of _Known Servers_ and can be moved to the _Preferred Servers_ list in any order. When downloading files, the preferred servers will be used first.
