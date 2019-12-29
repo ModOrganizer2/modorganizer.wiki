@@ -1,5 +1,7 @@
 The Settings window allows for changing settings related to Mod Organizer or the current instance. Settings are saved per-instance.
 
+<br clear="right">
+
 ## General
 <a href="https://user-images.githubusercontent.com/14251494/71559312-954bfe80-2a2a-11ea-9456-17e9bc7347d0.png"><img src="https://user-images.githubusercontent.com/14251494/71559312-954bfe80-2a2a-11ea-9456-17e9bc7347d0.png" width="400" align="right"></a>
 
@@ -60,6 +62,7 @@ When enabled, the scrollbar in the mod list (if available) will draw marks at th
 #### Reset Colors
 This button will reset all the colors to their default values.
 
+<br clear="right">
 
 ## Paths
 <a href="https://user-images.githubusercontent.com/14251494/71560119-c3820c00-2a33-11ea-850f-f3a6bb557683.png"><img src="https://user-images.githubusercontent.com/14251494/71560119-c3820c00-2a33-11ea-850f-f3a6bb557683.png" width="400" align="right"></a>
@@ -75,6 +78,8 @@ The next entries _Downloads_, _Mods_, _Caches_, _Profiles_ and _Overwrite_ defin
 Changing any of the folders will _not_ move the files. This has to be done manually. It is recommended to first change the paths, close Mod Organizer, move the files manually to the new locations and then start Mod Organizer again once the transfer has completed.
 
 The last entry _Managed Game_ can be changed if the game has been reinstalled to a different folder, for example.
+
+<br clear="right">
 
 ## Nexus
 <a href="https://user-images.githubusercontent.com/14251494/71560345-c5010380-2a36-11ea-91ba-26da7b6b3c93.png"><img src="https://user-images.githubusercontent.com/14251494/71560345-c5010380-2a36-11ea-91ba-26da7b6b3c93.png" width="400" align="right"></a>
@@ -124,14 +129,28 @@ Mod Organizer has an internal cache when it accesses web pages, much like a regu
 #### Servers
 This is mostly useful for premium users. Anytime a file is downloaded, a list of servers where files can be downloaded from is provided from Nexus. These servers will appear in the list of _Known Servers_ and can be moved to the _Preferred Servers_ list in any order. When downloading files, the preferred servers will be used first.
 
+<br clear="right">
 
 ## Steam
 <a href="https://user-images.githubusercontent.com/14251494/71560819-6fc7f080-2a3c-11ea-8f23-23a0feadd39c.png"><img src="https://user-images.githubusercontent.com/14251494/71560819-6fc7f080-2a3c-11ea-8f23-23a0feadd39c.png" width="400" align="right"></a>
 
-Mod Organizer can start Steam automatically when it detects that the game requires it. It will use the username and password provided here when starting Steam. A few things to note:
+Mod Organizer can start Steam automatically when it detects that the game requires it. It will use the username and password provided here when starting Steam. The username is stored in the instance's `ModOrganizer.ini`, but the password is in the Windows Credential Manager and can be seen by opening the Windows Start Menu, typing "credential" and selecting "Manage Windows Credentials". The key is stored under "Generic Credentials" with the name `ModOrganizer2_steam_password`.
+
+A few things to note:
 
 - Steam itself has a way of remembering credentials, which should probably be used instead by leaving these entries blank.
 - Entering the credentials in Mod Organizer can interfere with 2FA (two-factor authentication).
 - The username and password are passed in plaintext in the command line when starting Steam and so will be visible in Task Manager or other tools.
 
 In general, this feature shouldn't be used at all.
+
+<br clear="right">
+
+## Plugins
+<a href="https://user-images.githubusercontent.com/14251494/71560973-195bb180-2a3e-11ea-92fe-8830c4f6aba1.png"><img src="https://user-images.githubusercontent.com/14251494/71560973-195bb180-2a3e-11ea-92fe-8830c4f6aba1.png" width="400" align="right"></a>
+
+Mod Organizer comes with a variety of plugins installed in the `plugins/` folder. Every game that can be managed has its own plugin, but there are also various tools provided by plugins.
+
+Plugins can have settings that can be configured in this tab. Clicking on a plugin in the list on the left will display information on the right, as well as all the options it supports. Some plugins have no options. Double-clicking on a setting will show a box where the value can be changed.
+
+The _Blacklisted Plugins_ list at the bottom shows plugins that have been disabled by Mod Organizer. This happens when a plugin fails to load on startup. Blacklisted plugins can be enabled again by selecting them in this list and pressing the _Delete_ key on the keyboard.
