@@ -1,7 +1,14 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
-### Mod Organizer v2.2.2 - RC2
+### Mod Organizer v2.2.2 - RC3
+- Fixed double-clicking directories opening Explorer in the data tab
+- Fixed weird looking preview image button in the mod info image tab
+- Updates to dark theme for savegame list alt row colors
+- Improvements to how cancelling installs is handled to remove extraneous error messages
+- Reworked handling of several strings to allow them to translate correctly
+- Added translations for BSA Packer and Enderal game plugin
 
+### Mod Organizer v2.2.2 - RC2
 - Double-clicking on an executable in the Data, Conflicts or Filetree tabs will now always run unhooked. A new context menu item "Execute with VFS" is available.
 - Changed the default behaviour of double-clicking on a non-executable file to open a preview instead of running the associated program.
 - Alternate row colours for the Saves and Data lists.
