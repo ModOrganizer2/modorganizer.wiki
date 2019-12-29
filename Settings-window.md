@@ -59,3 +59,19 @@ When enabled, the scrollbar in the mod list (if available) will draw marks at th
 
 #### Reset Colors
 This button will reset all the colors to their default values.
+
+
+## Paths
+<a href="https://user-images.githubusercontent.com/14251494/71560119-c3820c00-2a33-11ea-850f-f3a6bb557683.png"><img src="https://user-images.githubusercontent.com/14251494/71560119-c3820c00-2a33-11ea-850f-f3a6bb557683.png" width="400" align="right"></a>
+
+The _Paths_ tab configures the various paths for the current instance.
+
+The first entry is the _Base Directory_, which is a folder that can be used in the entries below by using the name `%BASE_DIR%`. This allows for easily changing the folder where most of the files are stored for a particular instance.
+
+Note that regardless of the base directory, an instance will always have a folder in `C:\Users\username\AppData\Local\ModOrganizer`. This folder contains `ModOrganizer.ini` as well as some folders like `crashDumps` and `logs`. These files and folders are critical to Mod Organizer and cannot be moved. For a portable instance, these critical files and folders are always inside Mod Organizer's installation folder and cannot be moved. The base directory is only a convenient "variable" that can be used in the entries below it and is not used otherwise by Mod Organizer.
+
+The next entries _Downloads_, _Mods_, _Caches_, _Profiles_ and _Overwrite_ define where the corresponding files are stored. Any mention of `%BASE_DIR%` in their text will be replaced by the text in the _Base Directory_. These folders are independent and can reside on different drives.
+
+Changing any of the folders will _not_ move the files. This has to be done manually. It is recommended to first change the paths, close Mod Organizer, move the files manually to the new locations and then start Mod Organizer again once the transfer has completed.
+
+The last entry _Managed Game_ can be changed if the game has been reinstalled to a different folder, for example.
