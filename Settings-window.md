@@ -94,11 +94,11 @@ There are two ways to enter this key into Mod Organizer:
 
 - Clicking the _Connect to Nexus_ button will open a web page in the system's default browser. Clicking the yellow _Authorise_ button will automatically send the key back to Mod Organizer, which will then display "Linked with Nexus Successfully."
 
-  <a href="https://user-images.githubusercontent.com/14251494/71560408-9899b700-2a37-11ea-9686-8203b7ac4fc0.png"><img src="https://user-images.githubusercontent.com/14251494/71560408-9899b700-2a37-11ea-9686-8203b7ac4fc0.png" width="300" align="center"></a>
+  <p align="center"><a href="https://user-images.githubusercontent.com/14251494/71560408-9899b700-2a37-11ea-9686-8203b7ac4fc0.png"><img src="https://user-images.githubusercontent.com/14251494/71560408-9899b700-2a37-11ea-9686-8203b7ac4fc0.png" width="300"></a></p>
 
 - Clicking the _Enter API Key Manually_ button will open a new window where the key can be entered manually. The _Open Browser_ button will open the web page [[https://www.nexusmods.com/users/myaccount?tab=api]] in the system's default browser. On the web page, the API key will be visible next to _Mod Organizer 2_. If there is no key available, clicking _Request an API key_ will create one. The key can then be copied and pasted into the box in Mod Organizer.
 
-  <a href="https://user-images.githubusercontent.com/14251494/71560542-14483380-2a39-11ea-857c-c372c3816d57.png"><img src="https://user-images.githubusercontent.com/14251494/71560542-14483380-2a39-11ea-857c-c372c3816d57.png" width="300" align="center"></a>
+  <p align="center"><a href="https://user-images.githubusercontent.com/14251494/71560542-14483380-2a39-11ea-857c-c372c3816d57.png"><img src="https://user-images.githubusercontent.com/14251494/71560542-14483380-2a39-11ea-857c-c372c3816d57.png" width="300"></a></p>
 
 The easiest way to link Mod Organizer with Nexus is the first method. However, the server used to communicate with Nexus is sometimes unavailable. The manual method will usually work at all times.
 
