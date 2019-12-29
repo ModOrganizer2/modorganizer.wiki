@@ -6,6 +6,7 @@
 ### User interface
  - [[The mod information window|mod-information-window]]
  - [[The executables window|executables-window]]
+ - [[The settings window|settings-window]]
 
 ### Changes
  - [[What's new|What is new]]
