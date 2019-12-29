@@ -204,7 +204,7 @@ This setting is mostly broken and shouldn't be used.
 Mods that are installed directly in the game's folder, including official DLCs, are usually shown in the mod list as being either _Unmanaged_ or _DLC_. Their presence is merely informational since they cannot be controlled from Mod Organizer. Unchecking this option will hide them.
 
 #### Back-date BSAs
-todo
+Some games will never load loose files if they are older than the game's `.bsa` files. This changes the last modified date of the `.bsa` files to a date far in the past, typically 1 January 2000.
 
 #### Configure Executables Blacklist
 Mod Organizer will sometimes stay locked while waiting for unexpected programs to terminate, like `Chrome.exe` or `Spotify.exe`. Until this problem is fixed, programs that are unlikely to be started from Mod Organizer but are sometimes wrongly picked up by the lock overlay can be specified in this list.
