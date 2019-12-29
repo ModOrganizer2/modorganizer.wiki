@@ -1,5 +1,22 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer v2.2.2 - RC5
+Locking:
+- Fixed MO not staying locked for all processes when quitting
+- Fixed possible crash or incorrectly saved settings when clicking the X again when MO was already locked
+- Fixed the overlay getting shown on dialog boxes or windows too small to show the unlock button
+- Better handling of moving the overlay to non-modal dialogs like the overwrite dialog
+- Fixed crash when closing an overlayed dialog
+
+Loot:
+ - Added a specific error when a firewall might be blocking loot
+ - Added an error when a file is in `loadorder.txt` but not on disk
+ - Fixed progress bar still moving after loot failed
+ - Added warnings and errors to the markdown report
+
+Others:
+ - Text selection in the ini editor is now still visible when opening the find dialog
+
 ### Mod Organizer v2.2.2 - RC4
 - Fixed a few problems with tutorials not displaying correctly
 - Fixed oversight that caused manual installs to fail
