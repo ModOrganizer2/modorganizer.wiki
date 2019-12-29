@@ -154,3 +154,60 @@ Mod Organizer comes with a variety of plugins installed in the `plugins/` folder
 Plugins can have settings that can be configured in this tab. Clicking on a plugin in the list on the left will display information on the right, as well as all the options it supports. Some plugins have no options. Double-clicking on a setting will show a box where the value can be changed.
 
 The _Blacklisted Plugins_ list at the bottom shows plugins that have been disabled by Mod Organizer. This happens when a plugin fails to load on startup. Blacklisted plugins can be enabled again by selecting them in this list and pressing the _Delete_ key on the keyboard.
+
+<br clear="right">
+
+## Workarounds
+<a href="https://user-images.githubusercontent.com/14251494/71561051-5bd1be00-2a3f-11ea-9114-d94ca0fc0d88.png"><img src="https://user-images.githubusercontent.com/14251494/71561051-5bd1be00-2a3f-11ea-9114-d94ca0fc0d88.png" width="400" align="right"></a>
+
+This tab contains mostly advanced options and a few tools to fix problems.
+
+#### Steam App ID
+Contains the Steam ID of the currently managed game. It can be changed if incorrect.
+
+#### Load Mechanism
+Mod Organizer used to have several mechanisms to inject its virtual filesystem into games and programs. These mechanisms have all been removed except for "Mod Organizer", which makes this box useless because there's only one choice. It's there because of inertia and bureaucratic resistance.
+
+#### Hide inactive ESPs/ESMSs
+This setting is obsolete and doesn't do anything. It shouldn't be there, really.
+
+#### Lock GUI when running executable
+Unchecking this option will never show the lock overlay when launching programs.
+
+When a program is launched through Mod Organizer, the user interface is locked until the program terminates. Changing mods or files in general while a program is running can create problematic situations like a game seeing a mix of the old and new files. Locking the user interface prevents accidental changes and acts as a visual cue that a program is still running.
+
+Mod Organizer can be unlocked at any time by clicking the _Unlock_ button on the overlay.
+
+<p align="center"><img src="https://user-images.githubusercontent.com/14251494/71561202-7147e780-2a41-11ea-9be4-356602af6637.png"></p>
+
+There is one exception to this option: if a plugin launches a program, the user interface will still be locked until the program is closed even if this option is unchecked. The rationale is that plugins will typically require the output of the program they launch before they can continue. In this case, the lock overlay will display a different message:
+
+<p align="center"><img src="https://user-images.githubusercontent.com/14251494/71561259-3c886000-2a42-11ea-9a21-96291d9b6e89.png"></p>
+
+Pressing _Unlock_ will allow the plugin to continue execution immediately, which might make it fail. A typical example is the "FNIS Checker" plugin, which starts FNIS if it detects that it should be run again. Since it requires FNIS to run to completion to determine if it was successful, unlocking the user interface will make the plugin fail.
+
+#### Enable parsing of Archives
+_Note that archive parsing is experimental: it can slow down Mod Organizer considerably and the files are not always handled correctly in some parts of the user interface, such as in conflict management._
+
+Archives are much like zip files and are stored in `.bsa` files. Mod Organizer will normally treat `.bsa` files like any other file, but enabling this option will make it behave as if all the files in the `.bsa` were extracted. In this case, both the `.bsa` file and the files it contains will be displayed in the user interface, such as in the Data tab.
+
+The SkyUI mod, for example, contains the file `SkyUI_SE.bsa`. If archive parsing is enabled, the files contained in the `.bsa` are also visible:
+
+<p align="center"><img src="https://user-images.githubusercontent.com/14251494/71561373-b66d1900-2a43-11ea-8766-77bbbbb6bae6.png"></p>
+
+Files that live in archives are in italic and show the name of the archive as part of the mod name. Some options are not available when right-clicking files from archives, such as _Open_ or _Hide_, because these files are not actually on the filesystem.
+
+#### Force-enable game files
+This setting is mostly broken and shouldn't be used.
+
+#### Display mods installed outside MO
+Mods that are installed directly in the game's folder, including official DLCs, are usually shown in the mod list as being either _Unmanaged_ or _DLC_. Their presence is merely informational since they cannot be controlled from Mod Organizer. Unchecking this option will hide them.
+
+#### Back-date BSAs
+todo
+
+#### Configure Executables Blacklist
+Mod Organizer will sometimes stay locked while waiting for unexpected programs to terminate, like `Chrome.exe` or `Spotify.exe`. Until this problem is fixed, programs that are unlikely to be started from Mod Organizer but are sometimes wrongly picked up by the lock overlay can be specified in this list.
+
+#### Reset Window Geometries
+Mod Organizer remembers the state of many different parts of the user interface, such as the position of splitters, the order of columns in lists or the size and position of dialog windows. These settings sometimes become corrupted, causing problems on the user interface, such as columns that cannot be resized or windows that appear off-screen. Clicking this button will clear all the customization done on the user interface and restart Mod Organizer in its default state.
