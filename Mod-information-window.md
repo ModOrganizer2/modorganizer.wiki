@@ -68,7 +68,7 @@ If a plugin is already in a subfolder when the mod information window is opened,
 
 The _Conflicts_ tab has two sub-tabs: _General_ and _Advanced_. Both are used to display conflicting files between the selected mod and other mods. Conflicts are not necessarily a problem, but they may indicate an incompatibility between two mods. When the same file is present in two or more mods, the _priority_ column of these mods in the main list determines which mod wins.
 
-All the conflict lists will show a menu when right-clicking files. For _Preview_, _Hide_ and _Unhide_, see [the filetree](#Filetree). The item _Goto_ will open a submenu with all the mods involved with the current items: mods that are being replaced, and mods that replace the current one. Clicking a mod in this menu will switch to it.
+All the conflict lists will show a menu when right-clicking files, see [the filetree](#Filetree) for most of the options available. In addition to those, _Goto_ will open a submenu with all the mods involved with the current items: mods that are being replaced, and mods that replace the current one. Clicking a mod in this menu will switch to it.
 
 ### General
 <a href="https://user-images.githubusercontent.com/14251494/60927345-95d3bb80-a277-11e9-9545-6e9e6ead5825.png"><img src="https://user-images.githubusercontent.com/14251494/60927345-95d3bb80-a277-11e9-9545-6e9e6ead5825.png" width="400" align="right"></a>
@@ -138,10 +138,24 @@ The _Notes_ tab allows for entering arbitrary notes for mods. The first field is
 ## Filetree
 <a href="https://user-images.githubusercontent.com/14251494/60930410-67f47400-a283-11e9-8ac3-bfd504712cb5.png"><img src="https://user-images.githubusercontent.com/14251494/60930410-67f47400-a283-11e9-8ac3-bfd504712cb5.png" width="400" align="right"></a>
 
-The file tree shows all the files that are inside the mod's folder in the form of a tree. Folders can be expanded to show the files they contain. Right-clicking an item will open a menu with several self-explanatory items, but also with three that may not be: _Preview_, _Hide_ and _Unhide_.
+The file tree shows all the files that are inside the mod's folder in the form of a tree. Folders can be expanded to show the files they contain. The _Open Mod in Explorer_ button at the top will open Windows Explorer and navigate to the root folder for this mod.
 
-The preview menu item will be enabled for files that are supported, such as images and text files. It will open a window with the content of that file.
+Right-clicking an item will open a menu with several self-explanatory items, but also with a few that may not be:
 
+#### _Execute_ and _Execute with VFS_
+These menu items are only available for executable files. _Execute_ will launch the program normally, as if it had been double-clicked in Windows Explorer, and so will not have access to mods. _Execute with VFS_ will launch the program "hooked", as if it had been launched with the _Run_ button on the main window, and will see any installed mods.
+
+Double-clicking an executable is equivalent to selecting _Execute_.
+
+#### _Open_ and _Open with VFS_
+These menu items are only available for non-executable files. _Open_ will open the file normally, as if it had been double-clicked in Windows Explorer. The program associated with the file will not run through Mod Organizer and so will not have access to mods.
+
+_Open with VFS_ will launch the program associated with the file "hooked", as if it had been launched with the _Run_ button on the main window, and will see any installed mods. This operation is more complicated for Mod Organizer, since it has to ask Windows for the associated program and its command line. If the file does not open correctly, the program should be added to the [[Executables window]] normally, launched with the _Run_ button and the file should be opened manually from within the program.
+
+Double-clicking a file is equivalent to selecting _Open_ or _Preview_, depending on whether previewing is available for this file and the [[Open previews on double-click|Settings-window#open-previews-on-double-click]] option is selected.
+
+#### Preview
+The Preview menu item will be enabled for files that are supported, such as images and text files. It will open a window with the content of that file.
+
+#### Hide and Unhide
 _Hiding_ a file simply means adding a `.mohidden` suffix to the filename and _unhiding_ removes that suffix. For example, hiding a file named `bucket01.dds` would rename it to `bucket01.dds.mohidden`. Unhiding that file would rename it back to `bucket01.dds`. This relies on the fact that games will look for files with very specific names and adding `.mohidden` makes it unlikely they will be found. That file would then be "hidden" from the game.
-
-The _Open Mod in Explorer_ button at the top will open Windows Explorer and navigate to the root folder for this mod.
