@@ -1,5 +1,13 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer v2.2.2 - RC4
+- Fixed a few problems with tutorials not displaying correctly
+- Fixed oversight that caused manual installs to fail
+- Fix for error when double-clicking the data directory
+- Fix tutorial hanging if the window is opened with the target tab already open
+- Fixes error when selecting unmanaged mods with translated strings
+- Fixed longstanding issue where modlist content tooltips did not translate
+
 ### Mod Organizer v2.2.2 - RC3
 - Fixed double-clicking directories opening Explorer in the data tab
 - Fixed weird looking preview image button in the mod info image tab
