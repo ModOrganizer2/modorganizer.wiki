@@ -6,14 +6,17 @@ If a game is started from Windows Explorer, or through a shortcut created by the
 
 The Executables window can be opened by selecting `<Edit...>` from the list of executables. The window that opens allow for adding, removing and modifying the executables that are shown in the list.
 
-<a href="https://user-images.githubusercontent.com/14251494/60932348-92e2c600-a28b-11e9-85af-fb062ba8dbd4.png"><img src="https://user-images.githubusercontent.com/14251494/60932348-92e2c600-a28b-11e9-85af-fb062ba8dbd4.png" width="400"></a>
+<a href="https://user-images.githubusercontent.com/14251494/71559152-c3304380-2a28-11ea-9f49-eedab5ba8245.png"><img src="https://user-images.githubusercontent.com/14251494/71559152-c3304380-2a28-11ea-9f49-eedab5ba8245.png" width="400"></a>
 
 ## The executables list
 On the left is the list of existing executables. Clicking an executable will load its information on the right side of the window, where it can be modified.
 
 At the top are several buttons:
 
- - The _plus_ button adds a new executable to the list.
+ - The _plus_ button opens a submenu:
+    - _Add from file..._ adds a new entry to the list from the selected executable;
+    - _Add empty_ adds an empty entry to the list;
+    - _Clone selected_ creates a copy of the executable that's currently selected in the list.
  - The _minus_ button removes the currently selected executable from the list. It does not delete the file from the hard drive.
  - The _up_ and _down_ arrows move the currently selected executable in the list. The order of the executables is only used when creating a shortcut for executables on the toolbar and in the _Run_ menu.
  - The _broom_ button is used to re-add the [default executables](#default-executables).
@@ -55,6 +58,9 @@ This is mostly for OBSE. It's way to force an executable to load specific `.dll`
 When a shortcut to an executable is created on the desktop or the start menu, it does not point directly to the binary. Instead, the shortcut will start `ModOrganizer.exe` and give it the name of the executable to run so the virtual file system is active when the program runs.
 
 Because the shortcut actually points to `ModOrganizer.exe` instead of the actual program, it will use Mod Organizer's icon. Checking this box will change the shortcut to use the program's icon instead of Mod Organizer's. This is a purely visual change.
+
+### Hide in user interface
+This will hide the executable from drop-down list in the main window or the toolbar if it was pinned. It will stay visible in the Executables window. This is mostly useful to hide a [default executable](#default-executables) from the user interface, since they cannot be deleted permanently.
 
 ### Profile specific settings
 Both _Create Files in Mod instead of Overwrite_ and _Force Load Libraries_ are profile-specific settings. When changing to a different profile, these settings may need to be changed again.
