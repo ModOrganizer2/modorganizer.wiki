@@ -123,3 +123,15 @@ Mod Organizer has an internal cache when it accesses web pages, much like a regu
 
 #### Servers
 This is mostly useful for premium users. Anytime a file is downloaded, a list of servers where files can be downloaded from is provided from Nexus. These servers will appear in the list of _Known Servers_ and can be moved to the _Preferred Servers_ list in any order. When downloading files, the preferred servers will be used first.
+
+
+## Steam
+<a href="https://user-images.githubusercontent.com/14251494/71560819-6fc7f080-2a3c-11ea-8f23-23a0feadd39c.png"><img src="https://user-images.githubusercontent.com/14251494/71560819-6fc7f080-2a3c-11ea-8f23-23a0feadd39c.png" width="400" align="right"></a>
+
+Mod Organizer can start Steam automatically when it detects that the game requires it. It will use the username and password provided here when starting Steam. A few things to note:
+
+- Steam itself has a way of remembering credentials, which should probably be used instead by leaving these entries blank.
+- Entering the credentials in Mod Organizer can interfere with 2FA (two-factor authentication).
+- The username and password are passed in plaintext in the command line when starting Steam and so will be visible in Task Manager or other tools.
+
+In general, this feature shouldn't be used at all.
