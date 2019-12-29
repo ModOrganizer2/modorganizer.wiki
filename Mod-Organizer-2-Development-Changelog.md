@@ -1,5 +1,9 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer v2.2.2 - RC6
+- Manually unlocking the UI will now refresh MO
+- Fixed "Connect to Nexus" button staying as "Cancel" in case of errors
+
 ### Mod Organizer v2.2.2 - RC5
 Locking:
 - Fixed MO not staying locked for all processes when quitting
