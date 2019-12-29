@@ -1,5 +1,12 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer v2.2.2 - RC2
+
+- Double-clicking on an executable in the Data, Conflicts or Filetree tabs will now always run unhooked. A new context menu item "Execute with VFS" is available.
+- Changed the default behaviour of double-clicking on a non-executable file to open a preview instead of running the associated program.
+- Alternate row colours for the Saves and Data lists.
+- Resetting geometries should now default to a larger window and better column widths in the mod list.
+
 ### Mod Organizer v2.2.2 - RC1
 General UI changes:
 * Added a toggle in the settings to hide the confirmation when switching instances
