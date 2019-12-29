@@ -1,0 +1,1 @@
+The Settings window allows for changing settings related to Mod Organizer or the current instance. Settings are saved per-instance.
