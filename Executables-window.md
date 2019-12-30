@@ -39,7 +39,7 @@ The path to the executable to run.
 The folder set as "current" when running the executable. Also called "working directory".
 
 ### Arguments
-Options to pass to the program when started. Some programs require arguments to function correctly. For example, DynDOLOD needs the `-sse` to work with Skyrim Special Edition.
+Options to pass to the program when started. Some programs require arguments to function correctly. For example, DynDOLOD needs `-sse` to work with Skyrim Special Edition.
 
 ### Overwrite Steam AppID
 Steam games need to know their ID on Steam when they're launched. The game plugin will typically have it set properly (for example, Skyrim Special edition is 489830), but it can be overridden here if there's a problem.
