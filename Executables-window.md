@@ -52,12 +52,12 @@ Some executables will save files to the hard drive when they're run. If they wer
 ### Force Load Libraries
 <a href="https://user-images.githubusercontent.com/14251494/60933667-4ac6a200-a291-11e9-96ef-dc52acf912ec.png"><img src="https://user-images.githubusercontent.com/14251494/60933667-4ac6a200-a291-11e9-96ef-dc52acf912ec.png" width="400" align="right"></a>
 
-This is mostly for OBSE. It's way to force an executable to load specific `.dll` files on startup. Once the option is checked, clicking _Configure Libraries_ will open a new window where DLLs can be selected and injected into the given process.
+This is mostly for OBSE. It's a way to force an executable to load specific `.dll` files on startup. Once the option is checked, clicking _Configure Libraries_ will open a new window where DLLs can be selected and injected into the given process.
 
 ### Use Application's Icon for shortcuts
 When a shortcut to an executable is created on the desktop or the start menu, it does not point directly to the binary. Instead, the shortcut will start `ModOrganizer.exe` and give it the name of the executable to run so the virtual file system is active when the program runs.
 
-Because the shortcut actually points to `ModOrganizer.exe` instead of the actual program, it will use Mod Organizer's icon. Checking this box will change the shortcut to use the program's icon instead of Mod Organizer's. This is a purely visual change.
+Because the shortcut points to `ModOrganizer.exe` instead of the actual program, it will use Mod Organizer's icon. Checking this box will change the shortcut to use the program's icon instead of Mod Organizer's. This is a purely visual change.
 
 ### Hide in user interface
 This will hide the executable from drop-down list in the main window or the toolbar if it was pinned. It will stay visible in the Executables window. This is mostly useful to hide a [default executable](#default-executables) from the user interface, since they cannot be deleted permanently.
