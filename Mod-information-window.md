@@ -114,7 +114,7 @@ The ID associated with this mod is shown in the top-left. It can be changed at a
 
 Next to the ID is the _Source Game_. It should normally be the same game as the one being currently managed by Mod Organizer. The source game is purely for display purposes: if it does not match the currently managed game, a green icon <img src="https://user-images.githubusercontent.com/14251494/60929659-3f1eaf80-a280-11e9-8b97-282ba8051225.png"> will be shown in the mod list. This usually indicates that a mod for a different game was installed, such as installing a _Skyrim_ mod in a _Skyrim Special Edition_ instance. If Mod Organizer did not detect the source game properly, it can be changed manually here.
 
-The mod's _version_ is displayed last on that row. Mod Organizer tries its best to figure out the version of a mod based on the filename of the downloaded archive. It is mostly to check for updates, by comparing the current version from what is available on Nexus. If the version was detected incorrectly, it can be changed manually here.
+The mod's _version_ is displayed last on that row. Mod Organizer tries its best to figure out the version of a mod based on the filename of the downloaded archive. It is mostly used to check for updates, by comparing the current version with what is available on Nexus. If the version was detected incorrectly, it can be changed manually here.
 
 There is a row of buttons just below these values. _Refresh_ will refresh the webpage currently loaded in the integrated browser, if any. This webpage is cached by Mod Organizer, but will update automatically once the cache expires. Pressing this button will force a refresh of the page. _Open in Browser_ will open that webpage in the default browser.
 
