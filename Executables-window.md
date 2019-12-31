@@ -6,13 +6,13 @@ If a game is started from Windows Explorer, or through a shortcut created by the
 
 The Executables window can be opened by selecting `<Edit...>` from the list of executables. The window that opens allow for adding, removing and modifying the executables that are shown in the list.
 
-<a href="https://user-images.githubusercontent.com/14251494/71559152-c3304380-2a28-11ea-9f49-eedab5ba8245.png"><img src="https://user-images.githubusercontent.com/14251494/71559152-c3304380-2a28-11ea-9f49-eedab5ba8245.png" width="400"></a>
-
 ## Table of contents
  - [The executables list](#the-executables-list)
  - [Executable settings](#executable-settings)
 
 ## The executables list
+<a href="https://user-images.githubusercontent.com/14251494/71559152-c3304380-2a28-11ea-9f49-eedab5ba8245.png"><img src="https://user-images.githubusercontent.com/14251494/71559152-c3304380-2a28-11ea-9f49-eedab5ba8245.png" width="400" align="right"></a>
+
 On the left is the list of existing executables. Clicking an executable will load its information on the right side of the window, where it can be modified.
 
 At the top are several buttons:
