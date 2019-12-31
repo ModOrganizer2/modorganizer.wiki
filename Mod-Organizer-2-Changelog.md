@@ -56,7 +56,6 @@
 * Improved FNIS integration plugin by adding "Reset FNIS Settings" menu option.
 * Improved NCC installer by adding a manual install button.
 * Improved script extender plugin checker by adding human-readable error messages.
-* TODO: QuestionBoxMemory changes
 * Improved checking INI files for read-only state by giving users a choice on how to proceed and to optionally remember the choice.
 * Improved logging all over the place to be simpler for user and more informative for developers.
 * Improved display of dates in the mod version field by using the system date format.
