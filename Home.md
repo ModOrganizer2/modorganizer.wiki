@@ -9,7 +9,7 @@
  - [[The settings window|settings-window]]
 
 ### Changes
- - [[What's new|What is new]]
+ - [[What's new]]
  - [[Changelog|Mod-Organizer-2-Changelog]]
  - [[Development Changelog|Mod-Organizer-2-Development-Changelog]]
 
