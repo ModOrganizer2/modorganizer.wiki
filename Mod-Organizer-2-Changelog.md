@@ -85,7 +85,6 @@
 * Added placeholder text to notification dialog.
 * Added source game column to downloads list.
 * About dialog:
-  * Moved isanae from developers to lead developers.
   * Added Xahtax as German translator.
   * Added reedts as a supporter.
 * Edit Executables dialog:
@@ -102,7 +101,7 @@
 * Settings dialog:
   * Visual overhaul of the General tab.
   * Added additional Qt default styles to the General tab.
-  * Added the ability to browse for a style to the General tab.
+  * Added an "Explore..." button to open the MO stylesheets folder in Explorer.
   * Added "Show confirmation when changing instance" option to the General tab.
   * Added "always center dialogs" option to the General tab.
   * Added "check for updates" option to the General tab.
@@ -113,7 +112,7 @@
   * Updated to install Visual C++ 2015-2019 Redistributables if needed.
   * Condensed game support plugins down to a single component to help prevent installation issues.
 * Style changes:
-  * Minor updates to all to support changes to MO.
+  * Minor updates to all to support changes to program.
   * **dark.qss**: Applied style to QListView widgets.
   * **vs15 Dark.qss and others**: Fixed display of tristate checkboxes (e.g., a folder in the manual install window that only has some files selected)
   * **Paper Automata**: Updated from v2.0 to v2.2.
@@ -136,7 +135,7 @@
 * Fixed some issues with the tutorials.
 * Fixed issue when right-clicking a download and the index is invalid.
 * Fixed issue where a "cache" and/or "qtwebengine" instance was shown in the instance manager.
-* Fixed crash in mod list due to notifyChange recurrence.
+* Fixed crash when changing the category of mods while filters were selected.
 * Fixed "failed to receive data from secondary instance" when opening MO, including downloading mods.
 
 ### USVFS
