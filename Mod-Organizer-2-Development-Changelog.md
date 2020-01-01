@@ -1,5 +1,9 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer v2.2.2 - RC7
+- Fix crash when canceling BSA packer dialog
+- Update lootcli (sort button) to use the 0.15 masterlist and related changes
+
 ### Mod Organizer v2.2.2 - RC6
 - Manually unlocking the UI will now refresh MO
 - Fixed "Connect to Nexus" button staying as "Cancel" in case of errors
