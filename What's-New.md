@@ -24,14 +24,14 @@ Some improvements for the file lists in the Data tab as well as the Conflicts an
 * In the right-click menu, there's a new "Open/Execute with VFS" entry, which will start the program through Mod Organizer so it can recognize installed mods.
 * Items can be double-clicked. The behaviour depends on whether the file is executable or not and on the "Open previews on double-click" option in the General tab of the Settings window.
 
+## Full Texture preview support
+The new DDS preview plugin by AnyOldName3 supports all texture types and formats used by the supported Bethesda games, including problematic formats such as DX10 DDS textures. The plugin also provides some useful info regarding the previewed file, such as pixel size, and allows changing background color and pattern to better preview transparent textures.
+
+## BSA archives creation
+New plugin by PurpleFez under the Tools menu to Pack files and folders into BSA and BA2. This plugin is disabled by default and can be enabled in the plugins settings tab.
+
 ## Lock overlay
 The "MO is locked" dialog that covered the main window while running a program has been replaced with an overlay, which allows for moving and resizing the main window. It should also be more responsive and unlock faster when programs terminate.
-
-## Plugins
-* Added the "BSA Packer" plugin by PurpleFez to the tools menu. This is a convenient way to package the assets of a mod into BSA/BA2 archives.
-* Added preview support for .ini files, .json files, .log files, and .cfg files.
-* Added the DDS images preview plugin by AnyOldName3.
-* Added the Form 43 plugin checker by AnyOldName3 to Skyrim SE, which shows notifications when a Skyrim LE plugin is detected.
 
 ## Quality of life
 <a href="https://user-images.githubusercontent.com/14251494/71812721-f20c7200-3045-11ea-9db3-e6d6f818f3fc.png"><img src="https://user-images.githubusercontent.com/14251494/71812721-f20c7200-3045-11ea-9db3-e6d6f818f3fc.png" width="300" align="right"></a>
