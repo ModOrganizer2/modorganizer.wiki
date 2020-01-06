@@ -5,7 +5,7 @@
 # Mod Organizer v2.2.2
 _See also the [[detailed changelog|Mod-Organizer-2-Changelog#v222]] for an exhaustive list of changes, or the [list of development builds](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog/ab163fb77191b4bb4c912de0ec5d172044532a2a) that led to this release._
 
-## Sort report
+## Better Loot integration
 <a href="https://user-images.githubusercontent.com/14251494/71812566-7e6a6500-3045-11ea-83f7-a53ed324cc12.png"><img src="https://user-images.githubusercontent.com/14251494/71812566-7e6a6500-3045-11ea-83f7-a53ed324cc12.png" width="300" align="right"></a>
 
 The "Sort" button now opens a full report, similar to what LOOT itself shows. It also contains a detailed log at the bottom, which can be used to diagnose problems. The verbosity of the log is controlled by a new option in the Diagnostics tab of the Settings window. Some of the information from LOOT is also included in the Plugins tab as icons and tooltips, such as missing patches or incompatibilities.
