@@ -133,6 +133,7 @@
   * **Paper Light**: Updated from v5.0 to v5.3.
   * **Paper Mono**: Added v2.1.
   * **1809 Dark Mode**: Added v1.3.
+  * **Dracula**: Fixed issue when scrolling the images tab in the mod information dialog.
 
 ### Bug Fixes
 
