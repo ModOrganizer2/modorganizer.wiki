@@ -25,10 +25,10 @@ Some improvements for the file lists in the Data tab as well as the Conflicts an
 * Items can be double-clicked. The behaviour depends on whether the file is executable or not and on the "Open previews on double-click" option in the General tab of the Settings window.
 
 ## Full texture preview support
-The new DDS preview plugin by AnyOldName3 supports all texture types and formats used by the supported Bethesda games, including problematic formats such as DX10 DDS textures. The plugin also provides some useful info regarding the previewed file, such as pixel size, and allows changing background color and pattern to better preview transparent textures.
+The new DDS preview plugin by AnyOldName3 supports all texture types and formats used by the supported Bethesda games, including problematic formats such as DX10 DDS textures. The plugin also provides some useful information regarding the previewed file (such as pixel size) and allows for changing the background color and pattern to better preview transparent textures.
 
 ## BSA archives creation
-New plugin by PurpleFez under the Tools menu to Pack files and folders into BSA and BA2. This plugin is disabled by default and can be enabled in the plugins settings tab.
+New plugin by PurpleFez under the Tools menu to pack files and folders into BSA and BA2. This plugin is disabled by default and can be enabled in the Plugins tab of the Settings window.
 
 ## Lock overlay
 The "MO is locked" dialog that covered the main window while running a program has been replaced with an overlay, which allows for moving and resizing the main window. It should also be more responsive and unlock faster when programs terminate.
