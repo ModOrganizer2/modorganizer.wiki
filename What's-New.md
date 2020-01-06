@@ -8,7 +8,7 @@ _See also the [[detailed changelog|Mod-Organizer-2-Changelog#v222]] for an exhau
 ## Better Loot integration
 <a href="https://user-images.githubusercontent.com/14251494/71812566-7e6a6500-3045-11ea-83f7-a53ed324cc12.png"><img src="https://user-images.githubusercontent.com/14251494/71812566-7e6a6500-3045-11ea-83f7-a53ed324cc12.png" width="300" align="right"></a>
 
-The "Sort" button now opens a full report, similar to what LOOT itself shows. It also contains a detailed log at the bottom, which can be used to diagnose problems. The verbosity of the log is controlled by a new option in the Diagnostics tab of the Settings window. Some of the information from LOOT is also included in the Plugins tab as icons and tooltips, such as missing patches or incompatibilities.
+The "Sort" button now opens a full report, similar to what LOOT itself shows. It also contains a detailed log at the bottom, which can be used to diagnose problems. The verbosity of the log is controlled by a new option in the Diagnostics tab of the Settings window. Some of the information from LOOT is also included in the Plugins tab as new icons and tooltips, such as missing patches, incompatibilities or need for cleaning.
 
 <br clear="right">
 
