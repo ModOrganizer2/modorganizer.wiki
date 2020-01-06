@@ -43,7 +43,7 @@ The "MO is locked" dialog that covered the main window while running a program h
 * In the Edit Executables window, new programs can now be added by browsing to the file directly or by cloning an existing entry.
 * Added two options in the General tab of the Settings window: "Show confirmation when changing instance" and "Always center dialogs".
 * The "Cache" and "QtWebEngine" entries in the instance manager are now hidden.
-* Added a check for Form 43 plugins Skyrim SE which were not correctly ported from Oldrim (by AnyOldName3).
+* Added the Form 43 checker plugin for Skyrim SE by AnyOldName3, which shows notifications when a Skyrim LE plugin is detected.
 
 ## Bug Fixes
 * Fixed a variety of problems with creating and compiling scripts with the Creation Kit as well as some less common errors with the virtual filesystem.
