@@ -5,6 +5,8 @@
 
 The "Sort" button now opens a full report, similar to what LOOT itself shows. It also contains a detailed log at the bottom, which can be used to diagnose problems. The verbosity of the log is controlled by a new option in the Diagnostics tab of the Settings window. Some of the information from LOOT is also included in the Plugins tab as icons and tooltips, such as missing patches or incompatibilities.
 
+<br clear="right">
+
 ## Lock overlay
 The "MO is locked" dialog that covered the main window while running a program has been replaced with an overlay, which allows for moving and resizing the main window. It should also be more responsive and unlock faster when programs terminate.
 
