@@ -3,6 +3,7 @@
  - [v2.2.1](#mod-organizer-v221)
 
 # Mod Organizer v2.2.2
+_See also the [[detailed changelog|Mod-Organizer-2-Changelog#v222]] for an exhaustive list of changes, or the [list of development builds](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog/ab163fb77191b4bb4c912de0ec5d172044532a2a) that led to this release._
 
 ## Sort report
 <a href="https://user-images.githubusercontent.com/14251494/71812566-7e6a6500-3045-11ea-83f7-a53ed324cc12.png"><img src="https://user-images.githubusercontent.com/14251494/71812566-7e6a6500-3045-11ea-83f7-a53ed324cc12.png" width="300" align="right"></a>
