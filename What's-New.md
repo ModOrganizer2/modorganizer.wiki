@@ -12,18 +12,18 @@ The "Sort" button now opens a full report, similar to what LOOT itself shows. It
 
 <br clear="right">
 
-## Lock overlay
-The "MO is locked" dialog that covered the main window while running a program has been replaced with an overlay, which allows for moving and resizing the main window. It should also be more responsive and unlock faster when programs terminate.
+## Filters
+<a href="https://user-images.githubusercontent.com/14251494/71812689-dacd8480-3045-11ea-936a-9ca879551459.png"><img src="https://user-images.githubusercontent.com/14251494/71812689-dacd8480-3045-11ea-936a-9ca879551459.png" width="200" align="right"></a>
+
+Every filter now has three states: not included, included, and inverted (shown as "Not"). Clicking a filter cycles through these states. Separators can also be set to always be visible or hidden as well as filtered normally (old behaviour). Added "Tracked on Nexus", "Has valid game data" and "Has Nexus ID". The Filters panel can be opened by clicking the "Filters" button at the bottom left of the mod list.
 
 ## File lists
 Some improvements for the file lists in the Data tab as well as the Conflicts and Filetree tabs in the mod information window:
 * In the right-click menu, there's a new "Open/Execute with VFS" entry, which will start the program through Mod Organizer so it can recognize installed mods.
 * Items can be double-clicked. The behaviour depends on whether the file is executable or not and on the "Open previews on double-click" option in the General tab of the Settings window.
 
-## Filters
-<a href="https://user-images.githubusercontent.com/14251494/71812689-dacd8480-3045-11ea-936a-9ca879551459.png"><img src="https://user-images.githubusercontent.com/14251494/71812689-dacd8480-3045-11ea-936a-9ca879551459.png" width="200" align="right"></a>
-
-Every filter now has three states: not included, included, and inverted (shown as "Not"). Clicking a filter cycles through these states. Separators can also be set to always be visible or hidden as well as filtered normally (old behaviour). Added "Tracked on Nexus", "Has valid game data" and "Has Nexus ID". The Filters panel can be opened by clicking the "Filters" button at the bottom left of the mod list.
+## Lock overlay
+The "MO is locked" dialog that covered the main window while running a program has been replaced with an overlay, which allows for moving and resizing the main window. It should also be more responsive and unlock faster when programs terminate.
 
 ## Plugins
 * Added the "BSA Packer" plugin by PurpleFez to the tools menu. This is a convenient way to package the assets of a mod into BSA/BA2 archives.
