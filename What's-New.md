@@ -24,7 +24,7 @@ Some improvements for the file lists in the Data tab as well as the Conflicts an
 * In the right-click menu, there's a new "Open/Execute with VFS" entry, which will start the program through Mod Organizer so it can recognize installed mods.
 * Items can be double-clicked. The behaviour depends on whether the file is executable or not and on the "Open previews on double-click" option in the General tab of the Settings window.
 
-## Full Texture preview support
+## Full texture preview support
 The new DDS preview plugin by AnyOldName3 supports all texture types and formats used by the supported Bethesda games, including problematic formats such as DX10 DDS textures. The plugin also provides some useful info regarding the previewed file, such as pixel size, and allows changing background color and pattern to better preview transparent textures.
 
 ## BSA archives creation
