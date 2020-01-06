@@ -11,7 +11,7 @@
   * Can access a more detailed and plain-text version with the details expander.
 * Added preview support for .ini files, .json files, .log files, and .cfg files.
 * Added DDS preview plugin by AnyOldName3.
-  * Supports all texture formats used by the supported games.
+  * Supports *all* texture formats used by the supported games (including DX10 DDS).
   * Includes useful information on the previewed file like internal format and pixel size.
   * Can set a custom color as background for viewing transparent textures that aren't easy to see on a traditional checkerboard background.
 * Added portable instance lock.
