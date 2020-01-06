@@ -1,6 +1,6 @@
 # Table of contents
  - [v2.2.2](#mod-organizer-v222)
- - [v2.2.1](mod-organizer-v221)
+ - [v2.2.1](#mod-organizer-v221)
 
 # Mod Organizer v2.2.2
 
