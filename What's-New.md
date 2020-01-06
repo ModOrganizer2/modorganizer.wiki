@@ -17,6 +17,8 @@ The "Sort" button now opens a full report, similar to what LOOT itself shows. It
 
 Every filter now has three states: not included, included, and inverted (shown as "Not"). Clicking a filter cycles through these states. Separators can also be set to always be visible or hidden as well as filtered normally (old behaviour). Added "Tracked on Nexus", "Has valid game data" and "Has Nexus ID". The Filters panel can be opened by clicking the "Filters" button at the bottom left of the mod list.
 
+<br clear="right">
+
 ## File lists
 Some improvements for the file lists in the Data tab as well as the Conflicts and Filetree tabs in the mod information window:
 * In the right-click menu, there's a new "Open/Execute with VFS" entry, which will start the program through Mod Organizer so it can recognize installed mods.
