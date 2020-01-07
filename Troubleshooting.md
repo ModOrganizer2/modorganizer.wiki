@@ -15,6 +15,12 @@ Before assuming this is a problem with MO2 please make sure to:
 
 ## List of possible issues
 
+<details><summary>Form 43 warning</summary><p>
+<list>
+  <li><a href=#form-43>Upgrade your plugin files using the Creation Kit</a></li>
+</list>
+</p></details><br>
+
 <details><summary>Failed to start process (the parameter is incorrect [87])</summary><p>
 <list>
   <li><a href=#user-content-solution-exe-options>Check the options for the executable</a></li>
@@ -58,6 +64,17 @@ Before assuming this is a problem with MO2 please make sure to:
 </p></details><br>
 
 ## List of possible solutions
+
+<details><summary>Form 43 warning</summary><p><a id=form-43><p></a>
+The form 43 warning typically involves Skyrim LE plugins that were ported to a Skyrim SE install. The latest version of plugin files that was released on LE was 43, while SE has a newer version 44. Often, the game is able to load older records and so this may not be an issue, however it is typically ideal to upgrade the plugin files to the latest version.
+
+To do so, you will need to install the Skyrim SE Creation Kit. [Instructions are here.](https://www.creationkit.com/index.php?title=Category:Getting_Started) This will need to be added to Mod Organizer 2 as an executable. It can typically be auto-detected, to restarting MO2 may be all that you need to do.
+
+Launch the CK via MO2. Once the GUI has finished loading, you will need to use the 'Open' dialog to select the plugin that you wish to upgrade. Right click the plugin and select it as the 'primary' plugin and make sure the box has an X. Once this is done, hit OK to load the plugin into the CK. This process can take quite some time, and there may be a lot of warnings. You can usually just ignore these.
+
+The CK will generally automatically upgrade the form version simply by resaving the plugin, however you often need trigger the CK to flag the plugin as being changed first. The easiest way to do this is to find a record stored in the plugin file, typically marked by an asterisk (*). You can add a letter to a record name, change it back, and it will then be marked as having a change. Simple save the plugin and the form should now be updated to version 44. 
+
+</p></details><br>
 
 <details><summary>Disable anti-malware and anti-virus programs</summary><p><a id=solution-anti-malware></a>
 USVFS hooks into the programs you run through MO2.  To many anti-malware programs, this can look like a nefarious action.  Many of these program will interfere with MO2 or USVFS with absolutely no indication to the user.  Adding exclusions or exceptions to the entire MO2 installation folder, not just the executable, may allow MO2 and USVFS to work correctly.  Some particularly stubborn programs seem to not respect exclusions and may need to be completely uninstalled.
