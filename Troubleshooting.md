@@ -65,7 +65,7 @@ Before assuming this is a problem with MO2 please make sure to:
 
 ## List of possible solutions
 
-<details><summary>Form 43 warning</summary><p><a id=form-43><p></a>
+<details><summary>Form 43 warning</summary><p><a id=form-43></a>
 The form 43 warning typically involves Skyrim LE plugins that were ported to a Skyrim SE install. The latest version of plugin files that was released on LE was 43, while SE has a newer version 44. Often, the game is able to load older records and so this may not be an issue, however it is typically ideal to upgrade the plugin files to the latest version.
 
 To do so, you will need to install the Skyrim SE Creation Kit. [Instructions are here.](https://www.creationkit.com/index.php?title=Category:Getting_Started) This will need to be added to Mod Organizer 2 as an executable. It can typically be auto-detected, to restarting MO2 may be all that you need to do.
