@@ -17,7 +17,7 @@ Before assuming this is a problem with MO2 please make sure to:
 
 <details><summary>Form 43 warning</summary><p>
 <list>
-  <li><a href=#form-43>Upgrade your plugin files using the Creation Kit</a></li>
+  <li><a href=#user-content-form-43>Upgrade your plugin files using the Creation Kit</a></li>
 </list>
 </p></details><br>
 
