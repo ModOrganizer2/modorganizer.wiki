@@ -1,5 +1,11 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer v2.2.2.1 (in progress)
+- Fix BSA packer for Skyrim SE
+- Update Form 43 notification description to be more descriptive
+- Add "enabled" setting to Form 43 notification plugin
+- Fix the local save path setting being deleted when it shouldn't be (mostly affects Enderal)
+
 ### Mod Organizer v2.2.2 - RC7
 - Fix crash when canceling BSA packer dialog
 - Update lootcli (sort button) to use the 0.15 masterlist and related changes
