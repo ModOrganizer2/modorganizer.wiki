@@ -4,6 +4,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 - Fixed BSA packer for Skyrim SE
 - Fixed the local save path setting being deleted when it shouldn't be (mostly affects Enderal)
 - Fixed nested categories (e.g., "Armor > Power Armor") doing weird things in the filter list
+- Fixed display of timestamps in log for larger fonts
 - Updated Form 43 notification description to be more informative about the problem and the solution
 - Added "enabled" setting to Form 43 notification plugin
 
