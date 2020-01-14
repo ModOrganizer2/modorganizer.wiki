@@ -1,4 +1,5 @@
 ## Table of contents
+ - [v2.2.2.1](#v2221)
  - [v2.2.2](#v222)
  - [v2.2.1](#v221)
  - [v2.2.0](#v220)
@@ -10,6 +11,20 @@
  - [v2.1.1](#v211)
  - [v2.1.0.1](#v2101)
  - [v2.1.0](#v210)
+
+## v2.2.2.1
+
+* Fixed BSA packer for Skyrim SE
+* Disabled BSA packer for Fallout 4 (has more to fix later on)
+* Fixed BSA packer deciding to hide parts of the MO install at times
+* Fixed the local save path setting being deleted when it shouldn't be (mostly affects Enderal)
+* Fixed nested categories (e.g., "Armor > Power Armor") doing weird things in the filter list
+* Fixed display of timestamps in log for larger fonts
+* Fixed querying info on downloads when multiple mods have the same MD5
+* Fixed downloading files that the Nexus says have a blank filename
+* Updated Form 43 notification description to be more informative about the problem and the solution
+* Updated querying info to not ask which game the download is for when there's only one game choice
+* Added "enabled" setting to Form 43 notification plugin
 
 ## v2.2.2
 
