@@ -17,7 +17,7 @@ The General tab has options for the user interface and updates.
 ### User Interface
 
 #### Language
-Changes the language displayed by Mod Organizer and some tools such the LOOT reports.
+Changes the language displayed by Mod Organizer and some tools such as the LOOT reports.
 
 #### Style
 Changes the visual theme. The _Explore..._ button opens the folder that contains the style files in Windows Explorer.
