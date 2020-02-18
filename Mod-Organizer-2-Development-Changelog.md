@@ -1,5 +1,19 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer 2.3.0 Alpha Build 6
+**The performance update:**
+- Starting MO should be much faster through various optimizations, mostly by eliminating duplicate or unnecessary refreshing like the list of downloads. It also turns out the splash screen took about a second just to show it. (AL)
+- Refreshing files should now be much faster. Refreshing is done on startup, F5 and when clicking the Refresh button on the Data tab. It uses multiple threads and a faster way to retrieve the list of files in folders from Windows.
+
+Regex in filters:
+- Regular expressions in filter boxes for the Data, Conflicts, Images and Text/INI tabs. We're in the process of moving all the other filter boxes to the new one.
+- Right-click the filter box to enable it. The setting is global.
+
+Other stuff:
+- The mod info window will remember the last opened tab.
+- Stopped notifying for updates for optional and miscellaneous files when only the main mod is updated.
+- Don't overwrite custom URLS when reinstalling a mod.
+
 ### Mod Organizer 2.3.0 Alpha Build 5
 - Shift+double-click on mods will open nexus site or custom url (AL)
 - Added `.cfg` (moved from INIs tab), `.json`, `.log` files to text files tab (AL)
