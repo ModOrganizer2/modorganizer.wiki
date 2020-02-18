@@ -10,9 +10,9 @@ Regex in filters:
 - Right-click the filter box to enable it. The setting is global.
 
 Other stuff:
-- The mod info window will remember the last opened tab.
-- Stopped notifying for updates for optional and miscellaneous files when only the main mod is updated.
-- Don't overwrite custom URLS when reinstalling a mod.
+- The mod info window will remember the last opened tab. (AL)
+- Stopped notifying for updates for optional and miscellaneous files when only the main mod is updated. (AL)
+- Don't overwrite custom URLS when reinstalling a mod. (AL)
 
 ### Mod Organizer 2.3.0 Alpha Build 5
 - Shift+double-click on mods will open nexus site or custom url (AL)
