@@ -13,6 +13,7 @@ Other stuff:
 - The mod info window will remember the last opened tab. (AL)
 - Stopped notifying for updates for optional and miscellaneous files when only the main mod is updated. (AL)
 - Don't overwrite custom URLS when reinstalling a mod. (AL)
+- Customizable columns for plugins and data tabs.
 
 ### Mod Organizer 2.3.0 Alpha Build 5
 - Shift+double-click on mods will open nexus site or custom url (AL)
