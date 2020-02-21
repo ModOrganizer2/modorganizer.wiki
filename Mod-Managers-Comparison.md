@@ -116,19 +116,20 @@ There are many mod managers around these days and it's may be a bit difficult to
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="MO2">
-				Different conflict flags on modlist for different cases,
+				Different conflict flags on modlist for different conflict types,
 				Highlighting of conflicted mods on selection,
 				Listing of conflicted files for each mod.
-				Advanced listing with search sorting etc.
+				Advanced per-mod conflict views with alternatives, sorting, search etc.
 			</td>
 			<td id="MO1">
-				Different conflict flags on modlist for different cases,
+				Different conflict flags on modlist for different conflict types,
 				Highlighting of conflicted mods on selection,
 				Listing of conflicted files for each mod,
 			</td>
 			<td id="Vortex">
-				<div class="cmp-yes" />
-				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
+				Single flag on modlist for all types of conflicts,
+				Only an active-relationship icon once conflict has been resolved though a rule,
+				Avanced per-mod filtree of file conflicts with alternatives from other mods. 
 			</td>
 			<td id="NMM">
 				No visualization of conflicts as there can't be, just one time popup during mod installation to either overwrite or keep old files.
