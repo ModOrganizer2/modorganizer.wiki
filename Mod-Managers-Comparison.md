@@ -116,20 +116,24 @@ There are many mod managers around these days and it's may be a bit difficult to
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="MO2">
-				Different conflict flags on modlist for different conflict types,
-				Highlighting of conflicted mods on selection,
-				Listing of conflicted files for each mod.
-				Advanced per-mod conflict views with alternatives, sorting, search etc.
+        		Different conflict flags on modlist for different conflict types (winning/loosing/both).
+				Highlighting of mods that have conflict with the currently selected mod.
+				Listing of loosing, winning and non-conflicted files for each mod.
+				Ability to preview and cycle alternatives of textures and other file types.
+				Advanced per-mod conflict views with alternatives, sorting, search, etc.
 			</td>
 			<td id="MO1">
-				Different conflict flags on modlist for different conflict types,
-				Highlighting of conflicted mods on selection,
-				Listing of conflicted files for each mod,
+				Different conflict flags on modlist for different conflict types (winning/loosing/both).
+				Highlighting of mods that have conflict with the currently selected mod.
+				Listing of loosing, winning and non-conflicted files for each mod.
+				Ability to preview and cycle alternatives of textures and other file types.
 			</td>
 			<td id="Vortex">
-				Single flag on modlist for all types of conflicts,
-				Only an active-relationship icon once conflict has been resolved through a rule,
-				Avanced per-mod filtree of file conflicts with alternatives from other mods. 
+				Single generic flag on modlist for all conflicts types.
+				Only an "active-rule" icon once conflict has been resolved through a rule.
+				Popup when installing mod with conflicts.
+                Simple conflict resulution window (rules) with tooltip of conflicted files.
+				Avanced per-mod file tree structure of conflicts with alternatives from other mods.
 			</td>
 			<td id="NMM">
 				No visualization of conflicts as there can't be, just one time popup during mod installation to either overwrite or keep old files.
@@ -150,8 +154,8 @@ There are many mod managers around these days and it's may be a bit difficult to
 				Per file resolution through <b>hiding</b> of files (renaming with .mohidden).
 			</td>
 			<td id="Vortex">
-				Through definition of order rules between mods, which can be created through drag & drop of the relationship icon.
-				Per file resolution through advanced conflict view (this can be different on different profiles)
+				Through definition of order <b>rules</b> between mods, which can be created through drag & drop of the relationship icon.
+				Per file resolution through advanced conflict view (this can be different per-profile)
 			</td>
 			<td id="NMM">
 				One time popup during installation to decide whther to keep or overwrite other mods files.
@@ -483,15 +487,27 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 		</tr>
 		<tr>
-			<td class="feature-name">New files handling (overwrite)</td>
+			<td class="feature-name">New files handling (overwrite) and file changes</td>
 			<td id="KMM">
 				All new files end up in profile specific Overwrite.
+				All changes to existing virtual files are transparently executed on the correct mod files.
 			</td>
-			<td id="MO2.MO1" colspan="2">
+			<td id="MO2">
 				All new files end up in overwrite folder.
+				Ability to Drag & Drop files to existing mod, create a new mod, delete the files, leave the files there.
+				Allows specifying a mod to use as overwrite for a particular program.
+				All changes to existing virtual files are transparently executed on the correct mod files.
+			</td>
+			<td id="MO1">
+				All new files end up in overwrite folder.
+				Ability to Drag & Drop files to existing mod, create a new mod, delete the files, leave the files there.
+				Changes to existing virtual files can sometimes lead to deleted mod files and new files in Overwrite.
 			</td>
 			<td id="Vortex">
-				Manual detection of new files in game folder and popup to ask user how they wish to deal with them, keep there or remove them.
+				No handling of completely new files, those end up in the game folder.
+				File changes without deletion are executed transparently on mod files.
+				Deleted/recreated files don't automatically reflect on mod files.
+				A popup for deleted/recreated files will ask user whether to use mod version or game version.
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
