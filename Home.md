@@ -2,7 +2,7 @@
  - [[Supported Games|Game-Support]]
  - [[Troubleshooting]]
  - [[Running OBSE with MO2|Running-Oblivion-OBSE-with-MO2]]
- - [[Mod Manager Comparison|Mod Manager Comparison]]
+ - [[Mod Managers Comparison|Mod Managers Comparison]]
 
 ### User interface
  - [[The mod information window|mod-information-window]]
