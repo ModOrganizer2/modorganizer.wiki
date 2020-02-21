@@ -128,7 +128,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="Vortex">
 				Single flag on modlist for all types of conflicts,
-				Only an active-relationship icon once conflict has been resolved though a rule,
+				Only an active-relationship icon once conflict has been resolved through a rule,
 				Avanced per-mod filtree of file conflicts with alternatives from other mods. 
 			</td>
 			<td id="NMM">
@@ -143,11 +143,11 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="MO2">
 				Using mod <b>priority</b> that can be changed by <b>drag & dropping</b> mods in a specific order.<br>
-				Per file resolution though <b>hiding</b> of files (renaming with .mohidden).
+				Per file resolution through <b>hiding</b> of files (renaming with .mohidden).
 			</td>
 			<td id="MO1">
 				Using mod <b>priority</b> that can be changed by <b>drag & dropping</b> mods in a specific order.<br>
-				Per file resolution though <b>hiding</b> of files (renaming with .mohidden).
+				Per file resolution through <b>hiding</b> of files (renaming with .mohidden).
 			</td>
 			<td id="Vortex">
 				Through definition of order rules between mods, which can be created through drag & drop of the relationship icon.
@@ -190,11 +190,11 @@ There are many mod managers around these days and it's may be a bit difficult to
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="MO2">
-				Only experimental WIP conflict visualization of archives though BSA specific conflict flags. BSA order is decided by plugin order like normal.
+				Only experimental WIP conflict visualization of archives through BSA specific conflict flags. BSA order is decided by plugin order like normal.
 			</td>
 			<td id="MO1">
 				Change of how the game handles BSAs to allow BSA files to be loaded without plugins, in a different order, and allow BSA contents to overwrite loose files.
-				Order is decided though mod priority and conflicts are shown as part of the normal loose assets conflicts.
+				Order is decided through mod priority and conflicts are shown as part of the normal loose assets conflicts.
 				Cons: some mods and programs relayed on the previous game behavior.
 			</td>
 			<td id="Vortex">
@@ -252,7 +252,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 			<td id="MO2">
-				One click sort, detailed loot report, visualization of loot info on pluginlist though flags and tooltips.
+				One click sort, detailed loot report, visualization of loot info on pluginlist through flags and tooltips.
 			</td>
 			<td id="MO1">
 				One click sort, detailed loot report. (! severely outdated version of integrated Loot)
@@ -503,7 +503,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 			<td id="KMM">
 				Manager runtime.
 			<td id="MO2.MO1" colspan="2">
-				Only present for programs started though the manager and their child applications.
+				Only present for programs started through the manager and their child applications.
 			</td>
 			<td id="Vortex">
 				For hardlinks, move, and symlinks it persists until purged.
@@ -519,7 +519,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 				Using any file explorer (when VFS is enabled) or with dedicated Data tab.
 			</td>
 			<td id="MO2">
-				Through dedicated Data tab, or running Explorer++ and similar programs though Mo2.
+				Through dedicated Data tab, or running Explorer++ and similar programs through Mo2.
 			</td>
 			<td id="MO1">
 				Through dedicated Data tab.
