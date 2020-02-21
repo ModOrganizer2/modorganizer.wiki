@@ -58,15 +58,18 @@ There are many mod managers around these days and it's may be a bit difficult to
 				 Nexus Mod Manager, MO1, MO2.
 			<td id="MO2">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="MO1">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="Vortex">
 				MO2, MO1, NMM.
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 		</tr>
 		<tr>
@@ -88,24 +91,29 @@ There are many mod managers around these days and it's may be a bit difficult to
 			<td class="feature-name">Assets conflict management</td>
 			<td id="KMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="MO2">
-				<div class="cmp-yes" /> 
-			</td>
+				<div class="cmp-yes" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			<td id="MO1">
 				<div class="cmp-yes" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 			<td id="Vortex">
 				<div class="cmp-yes" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 		</tr>
 		<tr>
 			<td class="feature-name">Conflict visualization</td>
 			<td id="KMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="MO2">
 				Different conflict flags on modlist for different cases,
@@ -120,6 +128,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="Vortex">
 				<div class="cmp-yes" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 			<td id="NMM">
 				No visualization of conflicts as there can't be, just one time popup during mod installation to either overwrite or keep old files.
@@ -151,6 +160,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 			<td class="feature-name">Game archives (BSA) management</td>
 			<td id="KMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="MO2">
 				Extraction, 
@@ -165,15 +175,18 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="Vortex">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 		</tr>
 		<tr>
 			<td class="feature-name">Game archives (BSA) Conflicts</td>
 			<td id="KMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="MO2">
 				Only experimental WIP conflict visualization of archives though BSA specific conflict flags. BSA order is decided by plugin order like normal.
@@ -185,9 +198,11 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="Vortex">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 		</tr>
 		<tr>
@@ -197,6 +212,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 		</tr>
 		<tr>
@@ -212,6 +228,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 		</tr>
 		<tr>
@@ -231,6 +248,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 			<td class="feature-name">Integrated LOOT support</td>
 			<td id="KMM">
 				<div class="cmp-yes" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 			<td id="MO2">
 				One click sort, detailed loot report, visualization of loot info on pluginlist though flags and tooltips.
@@ -253,12 +271,14 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 		</tr>
 		<tr>
 			<td class="feature-name">Backup features</td>
 			<td id="KMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="MO2">
 				Modlist loadorder,
@@ -275,24 +295,30 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 		</tr>
 		<tr>
 			<td class="feature-name">Program list</td>
 			<td id="KMM">
 				<div class="cmp-yes" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 			<td id="MO2">
 				<div class="cmp-yes" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 			<td id="MO1">
 				<div class="cmp-yes" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 			<td id="Vortex">
 				<div class="cmp-yes" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 		</tr>
 		<tr>
@@ -302,15 +328,19 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="MO2">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="MO1">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="Vortex">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 		</tr>
 		<tr>
@@ -432,18 +462,23 @@ There are many mod managers around these days and it's may be a bit difficult to
 			<td class="feature-name">Game root directory virtualization</td>
 			<td id="KMM">
 				<div class="cmp-yes" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 			<td id="MO2">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="MO1">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="Vortex">
 				<div class="cmp-yes" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 		</tr>
 		<tr>
@@ -459,6 +494,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 		</tr>
 		<tr>
@@ -550,36 +586,46 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="KMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="MO2">
 				<div class="cmp-yes" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 			<td id="MO1">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="Vortex">
 				<div class="cmp-yes" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 			<td id="NMM">
 				<div class="cmp-yes" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 		</tr>
 		<tr>
 			<td class="feature-name" align="left">Integrated download manager</td>
 			<td id="KMM">
 				<div class="cmp-yes" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 			<td id="MO2">
 				<div class="cmp-yes" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 			<td id="MO1">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="Vortex">
 				<div class="cmp-yes" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 			<td id="NMM">
 				<div class="cmp-yes" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 		</tr>
 		<tr>
@@ -604,6 +650,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 			<td class="feature-name">Problem detection</td>
 			<td id="KMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="MO2">
 				Plugins with missing masters,
@@ -631,7 +678,8 @@ There are many mod managers around these days and it's may be a bit difficult to
 		<tr>
 			<td class="feature-name">GUI customization</td>
 			<td id="KMM">
-				<div class="cmp-no" /> 
+				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/> 
 			</td>
 			<td id="MO2">
 				Comes with 15+ built in styles, more available on Nexus.
@@ -647,7 +695,8 @@ There are many mod managers around these days and it's may be a bit difficult to
 				Change colors and fonts via a setting menu.
 			</td>
 			<td id="NMM">
-				<div class="cmp-no" />?
+				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>?
 			</td>
 		</tr>
 		<tr>
@@ -668,6 +717,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 		</tr>
 		<tr>
@@ -737,6 +787,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 			<td class="feature-name">Game files preview</td>
 			<td id="KMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="MO2">
 				.DDS Textures complete preview support.
@@ -749,9 +800,11 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="Vortex">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 		</tr>
 		<tr class="tooltip">
@@ -802,7 +855,8 @@ There are many mod managers around these days and it's may be a bit difficult to
 		<tr>
 			<td class="feature-name">Extensions</td>
 			<td id="KMM">
-				<div class="cmp-no"/>
+				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="MO2.MO1" colspan="2">
 				Bundled with some extensions, additional are available at <b>NexusMods</b> and <b>GitHub</b>.
@@ -814,6 +868,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 		</tr>
 	</tbody>
