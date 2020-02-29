@@ -8,7 +8,6 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 - Added colored checkbox icons to modlist filters.
 - Improved general spacing and alignments of ui in base style.
 - Moved the "Manual" mod install button away from the normal install button.
-- Moved the "Manual" mod install button away from the normal install button.
 
 **Other changes**
 - Added small delay before filtering data tab to improve typing responsiveness.
