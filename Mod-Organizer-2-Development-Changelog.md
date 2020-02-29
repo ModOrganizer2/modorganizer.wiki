@@ -6,16 +6,16 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 - Added icons for all log levels.
 - Made all Mo2 lists alternating row color.
 - Added colored checkbox icons to modlist filters.
+- Moved right pane filters back to bottom.
 - Improved general spacing and alignments of ui in base style.
 - Moved the "Manual" mod install button away from the normal install button.
+- Fixed context menu and comboboxes lagging due to bad qt animation.
 
 **Other changes**
 - Added small delay before filtering data tab to improve typing responsiveness.
 - Added option to some filters to keep the current selection in view.
 - Improved nexus description handling with incorrect BBCode.
 - Removed annoying flashing window during Mo2 startup.
-- Moved right pane filters back to bottom.
-- Fixed context menu and comboboxes lagging due to bad qt animation.
 
 ### Mod Organizer 2.3.0 Alpha Build 6
 **The performance update:**
