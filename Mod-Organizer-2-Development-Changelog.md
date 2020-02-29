@@ -8,14 +8,13 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 - Added colored checkbox icons to modlist filters.
 - Improved general spacing and alignments of ui in base style.
 - Moved the "Manual" mod install button away from the normal install button.
+- Moved the "Manual" mod install button away from the normal install button.
 
 **Other changes**
 - Added small delay before filtering data tab to improve typing responsiveness.
 - Added option to some filters to keep the current selection in view.
 - Improved nexus description handling with incorrect BBCode.
 - Removed annoying flashing window during Mo2 startup.
-
-
 - Moved right pane filters back to bottom.
 - Fixed context menu and comboboxes lagging due to bad qt animation.
 
