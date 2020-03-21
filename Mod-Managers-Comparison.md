@@ -49,7 +49,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 				Supports over 90 games including TES and Fallout games.
 			</td>
 			<td id="NMM">
-				Supports many games including TES and Fallout games.
+				Supports many games including TES and Fallout games (don't works for Fallout New Vegas and Fallout 3).
 			</td>
 		</tr>
 		<tr>
