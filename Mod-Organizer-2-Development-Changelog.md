@@ -1,5 +1,31 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer 2.3.0 Alpha Build 9
+New stuff:
+  - You can now open the log folder by using the context menu of the log panel (right click).
+  - Each game now checks the "data" folder of mods in a game-specific way.
+    - This applies for both the "valid" flag in the mod list and the installers. 
+
+Fixes:
+  - Fix issue where plugins from mods in junction folder were not being activated properly.
+  - BSA Packer: Fix issue where a user would always have the name of the mod be the name of the created archive.
+
+Performance:
+  - Dramatically increased refresh performance with high number of mods and folders.
+
+### Mod Organizer 2.3.0 Alpha Build 8
+New stuff:
+  - The loot sort report dialog can now be resized.
+  - The "Notes" of each Mod row can now be colored (right click on notes column or from info dialog Notes tab).
+
+Fixes:
+  - Some pictures that were not properly displayed in the FOMOD installer should now be displayed correctly.
+
+Others:
+  - The mod installers have received a huge refactor to later allow support for other games.
+  - Updated a bunch of dependencies to latest version.
+
+
 ### Mod Organizer 2.3.0 Alpha Build 7
 **UI improvements**
 - Allowed loglist to be shrinked further.
