@@ -13,6 +13,12 @@ Fixes:
 Performance:
   - Dramatically increased refresh performance with high number of mods and folders.
 
+For plugin creators:
+  - Improved the python interface to make it equivalent to the C++ one.
+  - Python plugins can now be installed in their own separate folders.
+  - Stubs are now available for the python interface (https://github.com/ModOrganizer2/mo2-pystubs-generation).
+  - Fix an issue where MO2 would crash if a game plugin did not implement the GamePlugins feature.
+
 ### Mod Organizer 2.3.0 Alpha Build 8
 New stuff:
   - The loot sort report dialog can now be resized.
