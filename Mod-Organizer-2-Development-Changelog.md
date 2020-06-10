@@ -8,7 +8,7 @@ Changes:
 
 Performance:
 - Improved mod installer performance for partial extractions.
-  - Note: Windows Defender has been found to drastically slow down extraction performance (4s -> 24s). Try excluding the modorganizer.exe process and measuring. Other antiviruses could do the same.
+  - Note: Disabling Windows Defender has been found to drastically improve extraction performance (e.g. 24s -> 4s, 4min20s -> 30s). Try excluding the modorganizer.exe process and measuring. Other antiviruses could be doing the same.
 - Improved performance of the Form43 checker.
 - Made all Problems Checks operate asynchronously on a different thread to improve startup and refresh performance on big setups.
 - Improved ui responsiveness and performance when starting executables or during extraction.
