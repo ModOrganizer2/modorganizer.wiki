@@ -1,5 +1,30 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer 2.3.0 Alpha Build 10
+Changes:
+- New native C# FOMOD installer that replaces the NMM based one by default, please test extensively.
+- New "Contains Optional Plugins" filter for modlist.
+- Contents flags and filters are now defined per game.
+
+Performance:
+- Improved mod installer performance for partial extractions.
+  - Note: Windows Defender has been found to drastically slow down extraction performance, try excluding the Mo2 folder and measuring.
+- Improved performance of the Form43 checker.
+- Made all Problems Checks operate asynchronously on a different thread to improve startup and refresh performance on big setups.
+- Improved ui responsiveness and performance when starting executables or during extraction.
+
+Fixes:
+- Fixed abnormal use of Nexus API calls for mod update check. Consecutive update checks on the same modlist should now only take one request.
+- Archive extraction:
+  - Progression during archive extraction should be more faithful to the actual extraction progress.
+  - Fixed a bug with progress dialog flashing very quickly on and off during extraction.
+- Fixed modlist randomly scrolling to wrong location in some cases (like after editing categories).
+- Fixed a very rare issue in the DDS preview plugin not working.
+- Improved error handling for python preview plugins.
+- Fixed game version detection for SkyrimSE.
+- Fixed detection of some FOMOD installers for the external NCC installer.
+- "Plugins" and "Archives" tab are now hidden if a game does not provide appropriate features.
+
 ### Mod Organizer 2.3.0 Alpha Build 9
 New stuff:
   - You can now open the log folder by using the context menu of the log panel (right click).
