@@ -19,7 +19,7 @@ Fixes:
   - Progression during archive extraction should be more faithful to the actual extraction progress.
   - Fixed a bug with progress dialog flashing very quickly on and off during extraction.
 - Fixed modlist randomly scrolling to wrong location in some cases (like after editing categories).
-- Fixed a very rare issue in the DDS preview plugin not working.
+- Fixed a very rare issue that could prevent the DDS preview from working correctly.
 - Improved error handling for python preview plugins.
 - Fixed game version detection for SkyrimSE.
 - Fixed detection of some FOMOD installers for the external NCC installer.
