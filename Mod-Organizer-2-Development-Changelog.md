@@ -1,5 +1,15 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer 2.3.0 Alpha Build 11
+
+Fixed regressions in alpha10:
+
+- Fix crashes during extraction.
+- Fix (potential) crashes when closing MO2 on Windows 7.
+- Some FOMOD C# installer fixes.
+- Fix refresh issues with tabs on the right panel.
+- Proper display of python errors during plugin initialization.
+
 ### Mod Organizer 2.3.0 Alpha Build 10
 Changes:
 - New native C# FOMOD installer that replaces the NMM based one by default, please test extensively.
