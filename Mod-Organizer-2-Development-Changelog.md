@@ -1,5 +1,10 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### Mod Organizer 2.3.0 RC 1
+- .toml files are available in the Text Files tab of mod info window
+- Fixed long delays when searching in the data tab
+
+
 ### Mod Organizer 2.3.0 Alpha Build 11
 
 Fixed regressions in alpha10:
