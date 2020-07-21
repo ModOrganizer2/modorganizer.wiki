@@ -1,11 +1,22 @@
-_See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
+_See [2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
-### Mod Organizer 2.3.0 RC 1
+### 2.3.0 RC 2
+Data tab:
+  - Tentative fix for crashes
+  - Some performance improvements for search, faster sorting by file type
+
+More stuff:
+  - New Turkish translation (thanks Nyks45!)
+  - Shift+double-click (open Nexus/custom URL in browser) and Ctrl+double-click (open in explorer) will only open one item instead of the full selection
+  - Fixed incorrect sorting after hiding an item in the conflicts tab
+  - Added confirmation dialog when sorting plugins
+
+### 2.3.0 RC 1
 - .toml files are available in the Text Files tab of mod info window
 - Fixed long delays when searching in the data tab
 
 
-### Mod Organizer 2.3.0 Alpha Build 11
+### 2.3.0 Alpha Build 11
 
 Fixed regressions in alpha10:
 
@@ -15,7 +26,7 @@ Fixed regressions in alpha10:
 - Fix refresh issues with tabs on the right panel.
 - Proper display of python errors during plugin initialization.
 
-### Mod Organizer 2.3.0 Alpha Build 10
+### 2.3.0 Alpha Build 10
 Changes:
 - New native C# FOMOD installer that replaces the NMM based one by default, please test extensively.
 - New "Contains Optional Plugins" filter for modlist.
@@ -40,7 +51,7 @@ Fixes:
 - Fixed detection of some FOMOD installers for the external NCC installer.
 - "Plugins" and "Archives" tab are now hidden if a game does not provide appropriate features.
 
-### Mod Organizer 2.3.0 Alpha Build 9
+### 2.3.0 Alpha Build 9
 New stuff:
   - You can now open the log folder by using the context menu of the log panel (right click).
   - Each game now checks the "data" folder of mods in a game-specific way.
@@ -59,7 +70,7 @@ For plugin creators:
   - Stubs are now available for the python interface (https://github.com/ModOrganizer2/mo2-pystubs-generation).
   - Fix an issue where MO2 would crash if a game plugin did not implement the GamePlugins feature.
 
-### Mod Organizer 2.3.0 Alpha Build 8
+### 2.3.0 Alpha Build 8
 New stuff:
   - The loot sort report dialog can now be resized.
   - The "Notes" of each Mod row can now be colored (right click on notes column or from info dialog Notes tab).
@@ -72,7 +83,7 @@ Others:
   - Updated a bunch of dependencies to latest version.
 
 
-### Mod Organizer 2.3.0 Alpha Build 7
+### 2.3.0 Alpha Build 7
 **UI improvements**
 - Allowed loglist to be shrinked further.
 - Added icons for all log levels.
@@ -89,7 +100,7 @@ Others:
 - Improved nexus description handling with incorrect BBCode.
 - Removed annoying flashing window during Mo2 startup.
 
-### Mod Organizer 2.3.0 Alpha Build 6
+### 2.3.0 Alpha Build 6
 **The performance update:**
 - Starting MO should be much faster through various optimizations, mostly by eliminating duplicate or unnecessary refreshing like the list of downloads. It also turns out the splash screen took about a second just to show it. (AL)
 - Refreshing files should now be much faster. Refreshing is done on startup, F5 and when clicking the Refresh button on the Data tab. It uses multiple threads and a faster way to retrieve the list of files in folders from Windows.
@@ -104,7 +115,7 @@ Other stuff:
 - Don't overwrite custom URLS when reinstalling a mod. (AL)
 - Customizable columns for plugins and data tabs.
 
-### Mod Organizer 2.3.0 Alpha Build 5
+### 2.3.0 Alpha Build 5
 - Shift+double-click on mods will open nexus site or custom url (AL)
 - Added `.cfg` (moved from INIs tab), `.json`, `.log` files to text files tab (AL)
 
@@ -119,7 +130,7 @@ New Data tab:
     - If there are multiple origins, shows separate shell menus for each with warnings if some files are not present in all origins
     - Files must be in the same directory
 
-### Mod Organizer 2.3.0 Alpha Build 4
+### 2.3.0 Alpha Build 4
 - Added new BSA contents Preview:
 -  - You can double click on BSA or BA2 archives in the data tab or filetree to see the files that are contained as well as some meta info on the archive itself.
 - Added some of the regular modlist context menu options to mod Backups (thanks @LeMagicien!)
@@ -128,17 +139,17 @@ New Data tab:
 - Fix CSV primary category export not working in some cases (thanks mdavis199!)
 - Fixed file structure not being remembered when drag and dropping files from overwrite to a mod
 
-### Mod Organizer 2.3.0 Alpha Build 3
+### 2.3.0 Alpha Build 3
 - Fixed context menu not working in normal conflicts tab.
 - Fixed BSA Packer plugin issues on FO4
 - Added new context menu option to "Restore All Hidden Files" of a mod to the modlist.
 - New context menu option also works with multiple selection.
 
-### Mod Organizer 2.3.0 Alpha Build 2
+### 2.3.0 Alpha Build 2
 - Made hidden files check also consider .mohidden folders
 - Added new text filters to the Conflicts tab, to search for files.
 
-### Mod Organizer 2.3.0 Alpha Build 1
+### 2.3.0 Alpha Build 1
 - Updated a bunch of dependencies
 - Added flag for mods containing hidden files (.mohidden).
 - Added filter for mods with hidden files.
