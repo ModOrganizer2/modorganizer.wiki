@@ -2,18 +2,21 @@ _See [2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organi
 
 ### 2.3.0 RC 2
 Data tab:
-  - Tentative fix for crashes
-  - Some performance improvements for search, faster sorting by file type
+  - Tentative fix for crashes.
+  - Some performance improvements for search, faster sorting by file type.
 
 More stuff:
-  - New Turkish translation (thanks Nyks45!)
-  - Shift+double-click (open Nexus/custom URL in browser) and Ctrl+double-click (open in explorer) will only open one item instead of the full selection
-  - Fixed incorrect sorting after hiding an item in the conflicts tab
-  - Added confirmation dialog when sorting plugins
+  - New Turkish translation (thanks Nyks45!).
+  - Shift+double-click (open Nexus/custom URL in browser) and Ctrl+double-click (open in explorer) will only open one item instead of the full selection.
+  - Fixed incorrect sorting after hiding an item in the conflicts tab.
+  - Added confirmation dialog when sorting plugins.
+
+Fixes:
+  - Fix crashes when forcing libraries with Python game plugins.
 
 ### 2.3.0 RC 1
-- .toml files are available in the Text Files tab of mod info window
-- Fixed long delays when searching in the data tab
+- `.toml` files are available in the Text Files tab of mod info window.
+- Fixed long delays when searching in the data tab.
 
 
 ### 2.3.0 Alpha Build 11
