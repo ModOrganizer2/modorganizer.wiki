@@ -1,60 +1,68 @@
+**Important:** The Python section below is out-of-date for latest MO2 (2.3). If you intend to write a plugin, please come to the Discord server: https://discord.gg/cYwdcxj
+
 ## Writing Mod Organizer Plugins
-****
 
 Plugins are a way to extend Mod Organizers functionality.
 You can write plugins in either C++ or Python, theoretically with either being as powerful as the other.
 However, there's a possibility that a bug may stop a Python plugin working, and in such cases, the bug should be reported so a fix can be implemented.
-Creating a new plugin from scratch, especially as a user instead of a regular Mod Organizer developer, should be easier and faster in Python as there's no build system to set up.
+Creating a new plugin from scratch, especially as a user instead of a regular Mod Organizer developer, should be easier and faster in Python as there is no build system to set up.
 Python plugins should also keep working across all future Mod Organizer versions using the same API without modification, but C++ plugins may need recompiling.
 
 ### General
 
 Plugins are passive, that is: they react to events emitted by the core application or extend an existing functionality (like adding support for additional types of installers).
-Plugins should integrate with Mod Organizers concepts. While you could write an ini editor that works with the global ini files instead of the profile specific ones, what would be the point?
+Plugins should integrate with Mod Organizers concepts. While you could write an INI editor that works with the global INI files instead of the profile specific ones, what would be the point?
 
 ### Technical Documentation
 
 You will find more high-level information about the plugin interface (including what you can do with it) as well as a few samples in this document.
-As you write actual plugins you will need api documentation.
-This documentation exists in the form of fairly well documented (if I may say so myself) C\+\+ header files in the **uibase** project.
-The python API is exactly identical (except protected methods and attributes have an underscore (`_`) prepended to their name and anywhere else explicitly noted) with the same classes and functions.
+As you write actual plugins you will need API documentation.
+This documentation exists in the form of fairly well documented (if I may say so myself) C\+\+ header files in the [`uibase` project](https://github.com/ModOrganizer2/modorganizer-uibase).
+
+The python API is mostly identical to the C\+\+ one, except that protected methods and attributes have an underscore (`_`) prepended to their name with the same classes and functions.
 Also (with one unfortunate exception) the interface name and the file name are always identical.
 
 #### Python specific
 
-Don't be intimidated if you don't know C\+\+ and want to write a python plugin, almost everything is the same except for data types:
-- All Qt data types are translated to their PyQt5 equivalent (except QString and QList)
-- QString becomes a regular python string, QList (and its derivatives, such as QStringList and QVariantList) is a regular list on the python side. 
-- Custom types (including enums) are exposed as python classes
-- Standard C++ types are exposed as standard python types (all integer types become int, bool remains bool, ...)
+Do not be intimidated if you do not know C\+\+ and want to write a python plugin. Almost everything is the same except for data types:
+- All Qt data types are translated to their `PyQt5` equivalent, except `QString`, `QList` and `QVariant`:
+    - `QString` becomes regular python `str`s, `QList` (and its derivatives, such as QStringList and QVariantList) regular python `list`s, and `QVariant` are dynamically converted to the corresponding Python type (e.g., a `QVariant` holding a `bool` value is converted to a `bool` in python).
+- Custom types (including `enum`s) are exposed as python classes.
+- Standard C++ types are exposed as standard python types (all integer types become `int`, `bool` remains `bool`, ...).
 
-If in doubt about function arguments you receive, use python introspection to figure out what you get. With return you may have to be a bit more careful because the error message the core application reports regarding bad python plugins aren't always great.
+If in doubt about function arguments you receive, use python introspection to figure out what you get. 
+With return you may have to be a bit more careful because the error message the core application reports regarding bad python plugins aren't always great.
 
-MO2 uses cpython 3.x as an interpreter.
+The [Python stubs](https://mypy.readthedocs.io/en/stable/stubs.html) for the `mobase` package are available at https://github.com/ModOrganizer2/pystubs-generation.
 
-Btw.: The mo interface module (called mobase) is already imported in the context. Everything else you should import yourself.
+MO2 uses CPython 3.x as an interpreter.
 
 ### Types of plugins
 
-Depending on where/how the plugin integrates with MO you need to write a different type of plugin.
-In code this means you need to implement a different interface.
-As I mentioned above, plugins are passive. The plugin type decides how/when MO makes requests to/invokes your plugin. All plugins however gain access to MOs own plugin interface so all plugins get to make the same requests to MO.
+Depending on where/how the plugin integrates with MO you need to write a different type of plugin, 
+in practice this means you need to implement a different interface.
+As mentioned above, plugins are passive: the plugin type decides how/when MO makes requests to/invokes your plugin. 
+All plugins however gain access to MOs own plugin interface so all plugins get to make the same requests to MO.
 
 #### Installers
-**Interface:** iplugininstaller.h, iplugininstallersimple.h, iplugininstallercomplex.h  
+
+**Interface:** `iplugininstaller.h`, `iplugininstallersimple.h`, `iplugininstallercomplex.h`
 **Examples:** installer_bain, installer_bundle, installer_fomod, installer_ncc, installer_quick, installer_manual
 
 An installer is invoked when the user tries to install a mod, either by double clicking in the download view or through the "Install Mod..." button or "Reinstall mod" from the mod lists context menu.
-There are actually two ways to write an installer, *simple* or *complex*. With *simple* installers, MO does the unpacking of the file but this works only with standard archive formats and only in C++. *Complex* installers are more flexible but a bit more work.
+There are actually two ways to write an installer, *simple* or *complex*:
+- With *simple* installers, MO does the unpacking of the file but this works only with standard archive formats. The plugin can then select the files and folders that requires extraction, and where to extract them.
+- *Complex* installers are more flexible but require a bit more work.
 
 #### Previewer
 
-**Interface:** ipluginpreview.h  
+**Interface:** `ipluginpreview.h`
 **Examples:** preview_base
 
-These plugins add support for previewing files in the data pane. Right now all image formats supported by qt are implemented (including dds) but no audio files and no 3d mesh formats.
+These plugins add support for previewing files in the data pane. Right now all image formats supported by Qt are implemented (including `.dds`) but no audio files and no 3d mesh formats.
 
 #### Mod Page
+
 *WIP*
 
 **Interface:** ipluginmodpage.h  
@@ -64,6 +72,7 @@ Mod Page plugins implement interfaces to modding communities where mods can be d
 This interface is not finished and some of the bits that are don't actually get used. The goal is that the whole Nexus integration can be implemented through this interface and can then be removed from the core application. This is a task for the distant future, unless someone wants to volunteer.
 
 #### Game
+
 *WIP*
 
 **Interface:** iplugingame.h  
@@ -328,6 +337,8 @@ As you see you don't actually need to specify any meta data for the plugin and t
 #### Minimal (Python)
 
 ```python
+import mobase  # This is optional but very useful for autocompletion / typing in your IDE.
+
 from PyQt5.QtCore import QCoreApplication
 from PyQt5.QtGui import QIcon
 from PyQt5.QtWidgets import QMessageBox
@@ -335,7 +346,6 @@ from PyQt5.QtWidgets import QMessageBox
 class HelloWorld(mobase.IPluginTool):
     def __init__(self):
         super(HelloWorld, self).__init__()
-        self.__parentWidget = None
 
     def init(self, organizer):
         return True
@@ -347,10 +357,10 @@ class HelloWorld(mobase.IPluginTool):
         return "Tannin"
 
     def description(self):
-        return self.__tr("Gives a friendly greeting")
+        return self._tr("Gives a friendly greeting")
 
     def version(self):
-        return mobase.VersionInfo(1, 0, 0, mobase.ReleaseType.final)
+        return mobase.VersionInfo(1, 0, 0, mobase.ReleaseType.FINAL)
 
     def isActive(self):
         return True
@@ -359,35 +369,31 @@ class HelloWorld(mobase.IPluginTool):
         return []
 
     def displayName(self):
-        return self.__tr("Hello World")
+        return self._tr("Hello World")
 
     def tooltip(self):
-        return self.__tr("Gives a friendly greeting")
+        return self._tr("Gives a friendly greeting")
 
     def icon(self):
         return QIcon()
 
-    def setParentWidget(self, widget):
-        self.__parentWidget = widget
-
     def display(self):
-        QMessageBox.information(self.__parentWidget, self.__tr("Hello"), self.__tr("Hello World"))
+        QMessageBox.information(self._parentWidget(), self._tr("Hello"), self._tr("Hello World"))
 
-    def __tr(self, str):
+    def _tr(self, str):
         return QCoreApplication.translate("HelloWorld", str)
 
 def createPlugin():
-        return HelloWorld()
+    return HelloWorld()
 ```
 
-You will notice that the code is largely the same as in C\+\+: you create a class that inherits from IPluginTool, then implement its functions. The comments from the C\+\+ code apply all the same.
+You will notice that the code is largely the same as in C\+\+: you create a class that inherits from `IPluginTool`, then implement its functions. The comments from the C\+\+ code apply all the same.
 The main things to notice:
-- the python needs none of the Qt plugin boiler plate code
-- Otoh we declare our own __tr function. This is because the C++ class inheritance (IPluginTool inherits from QObject and thus has a tr function) is not carried over into python. This may be fixed in the future. Note that the string used as the first argument to `QCoreApplication.translate` must match the class name.
-- enums are named slightly differently in python
-- Unlike the C++ variant, you need to implement setParentWidget. The code will always be the same: Just store the pointer for later use.
-- Almost all MO functions which normally return a QString will return a python string object. MO functions which receive a QString can accept either string or a bytes.
+- The Python plugin needs none of the Qt plugin boiler plate code.
+- Otoh we declare our own `_tr` function. This is because the C++ class inheritance (IPluginTool inherits from QObject and thus has a tr function) is not carried over into python. This may be fixed in the future. Note that the string used as the first argument to `QCoreApplication.translate` must match the class name.
+- `enum`s are named slightly differently in python.
+- Almost all MO functions which normally return a `QString` will return a Python string object. MO functions which receive a `QString` can accept either `str` or a `bytes`.
 - As python has no equivalent to C\+\+'s `protected` keyword, applicable functions have an underscore (`_`) prepended to their names.
-- Plugin extension interfaces should be treated exactly like regular plugin interfaces. A python plugin can implement as many plugin interfaces as it wants (including combinations impossible in C\+\+, but that doesn't mean it's necessarily something you should do). Due to a bug/oversight in Boost, though, when doing this, make sure to manually call the `__init__` methods of all base classes, as `super(ClassName, self).__init__` isn't necessarily enough.
-- Do implement ALL functions from the plugin interface. Failing to do so will potentially crash MO. Thankfully, you'll get a descriptive error message specifying which function was missing before the crash, though.
-- You need to provide a factory function called "createPlugin", with the shown signature.
+- Plugin extension interfaces should be treated exactly like regular plugin interfaces. A python plugin can implement as many plugin interfaces as it wants (including combinations impossible in C\+\+, but that does not mean it's necessarily something you should do). Due to a bug/oversight in Boost, though, when doing this, make sure to manually call the `__init__` methods of all base classes, as `super(ClassName, self).__init__` is not necessarily enough.
+- Do implement ALL functions from the plugin interface. Failing to do so will potentially crash MO. Thankfully, you will get a descriptive error message specifying which function was missing before the crash, though.
+- You need to provide a factory function called `createPlugin`, with the shown signature.
