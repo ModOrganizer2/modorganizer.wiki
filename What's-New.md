@@ -1,6 +1,36 @@
 # Table of contents
+ - [v2.3.0](#mod-organizer-v230)
  - [v2.2.2](#mod-organizer-v222)
  - [v2.2.1](#mod-organizer-v221)
+
+# Mod Organizer v2.3.0
+_See also the [[detailed changelog|Mod-Organizer-2-Changelog#v230]] for an exhaustive list of changes, or the [list of development builds](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog/d1e0ff02b517afc67bfc9624f2c05722a8c407be) that led to this release._
+
+## Performance
+- A lot of effort has been put into improving performance of MO2, especially startup, mod installation and general refresh (after a program is run or after pressing F5/Data tab "Refresh"). The speedup should be immediately evident for any sizable setup.
+
+## Data tab
+<a href="https://user-images.githubusercontent.com/14251494/88743225-2050bc80-d112-11ea-862a-dc365b81dc4a.png"><img src="https://user-images.githubusercontent.com/14251494/88743225-2050bc80-d112-11ea-862a-dc365b81dc4a.png" width="300" align="right"></a>
+- New columns: file type, size and date.
+- Supports sorting, searching, icons and tooltips.
+- Shell menu on shift-right-click.
+
+## Quality of life
+- Search boxes in the General conflicts tab.
+- Hidden files: New icon and filter for mods containing hidden files, new "Restore Hidden Files" context menu option.
+- Shift-double-clicking on mods will open the custom URL if one exists or the Nexus page for this mod.
+- Columns in the Plugins and Data tabs can now be turned on and off.
+- Added a confirmation dialog when clicking the Sort button in the Plugins tab
+
+## Plugins
+<a href="https://user-images.githubusercontent.com/14251494/88743316-5db54a00-d112-11ea-9b46-ab7eb51cb274.png"><img src="https://user-images.githubusercontent.com/14251494/88743316-5db54a00-d112-11ea-9b46-ab7eb51cb274.png" width="300" align="right"></a>
+- New BSA preview plugin: BSA files can be previewed by right-clicking and selecting "Preview".
+- New C# FOMOD installer that replaces the NMM one by default.
+
+## Fixes
+- Hiding an item in the Conflicts tab will no longer sort the list randomly.
+- Stopped notifying for updates for optional and miscellaneous files when only the main mod is updated.
+
 
 # Mod Organizer v2.2.2
 _See also the [[detailed changelog|Mod-Organizer-2-Changelog#v222]] for an exhaustive list of changes, or the [list of development builds](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog/ab163fb77191b4bb4c912de0ec5d172044532a2a) that led to this release._
