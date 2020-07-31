@@ -70,7 +70,7 @@
   - They may now define if a mod looks valid (for installation and modlist check).
   - They can also define mod contents icons and filters.
   - MO will no longer crash when GamePlugins (pluginList) feature isn't implemented.
-  - A [generic game plugin example is available](https://github.com/holt59/modorganizer-basic_games). Visit the MO2 discord for more information.
+  - A [generic game plugin example is available](https://github.com/ModOrganizer2/modorganizer-basic_games). Visit the MO2 discord for more information.
   - Many thanks to Holt59 for a major rework of the various game plugins.
 - Python plugins can now be installed in their own separate folders.
 - Stubs are now available for the python interface (https://github.com/ModOrganizer2/mo2-pystubs-generation).
