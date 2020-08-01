@@ -18,7 +18,7 @@
 - Fixed rare crash when some profile files were not formatted properly
 - Fixed warning with files without extensions in the Data tab
 - Fixed core dumps sometimes not being created when Mod Organizer crashes
-
+- Updated translations
 
 ## v2.3.0
 
