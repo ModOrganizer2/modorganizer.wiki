@@ -1,4 +1,5 @@
 ## Table of contents
+ - [v2.3.1](#v231)
  - [v2.3.0](#v230)
  - [v2.2.2.1](#v2221)
  - [v2.2.2](#v222)
@@ -12,6 +13,12 @@
  - [v2.1.1](#v211)
  - [v2.1.0.1](#v2101)
  - [v2.1.0](#v210)
+
+## v2.3.1
+- Fixed rare crash when some profile files were not formatted properly
+- Fixed warning with files without extensions in the Data tab
+- Fixed core dumps sometimes not being created when Mod Organizer crashes
+
 
 ## v2.3.0
 
