@@ -19,3 +19,17 @@ Description of the various parts (note that the parameters are specific to `GetF
 | `res=10` | Return value of underlying call to `GetFileAttributesW()`; in this case, attribute bits. |
 | `originalError=0` | Result of `GetLastError()` immediately after the call. |
 | `fixedError=0` | Same as `originalError` but with some errors remapped (`ERROR_PATH_NOT_FOUND` -> `ERROR_FILE_NOT_FOUND`, etc.) |
+
+
+## Delay
+MO can keep the process suspended for some time after starting it. This is useful for attaching a debugger or resetting procmon. It's a hidden setting in the INI:
+
+```
+[Settings]
+spawn_delay = X   # in seconds
+```
+
+
+## Process monitor
+[Download from sysinternals](https://docs.microsoft.com/en-us/sysinternals/downloads/procmon). Add a filter for the target process and make sure "Show File System Activity" is toggled in the toolbar. This will show every filesystem call and can be used the complement the logs.
+
