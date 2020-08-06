@@ -33,3 +33,13 @@ spawn_delay = X   # in seconds
 ## Process monitor
 [Download from sysinternals](https://docs.microsoft.com/en-us/sysinternals/downloads/procmon). Add a filter for the target process and make sure "Show File System Activity" is toggled in the toolbar. This will show every filesystem call and can be used the complement the logs.
 
+
+## Debugger
+An instance of Visual Studio that has the usvfs solution opened can attach to any process that was spawned directly or indirectly by MO. [Adding a delay](#delay) makes this much easier.
+
+- Debug/Attach to Process...
+- Double-click on the target process in the list
+
+After that, breakpoints can be added, the process can be paused, etc.
+
+When debugging processes that spawn children, the [Child Process Debugging Power Tool](https://marketplace.visualstudio.com/items?itemName=vsdbgplat.MicrosoftChildProcessDebuggingPowerTool) extension can be used. It treats all the children as one large process in terms of debugging, so breakpoints will be hit by any of them.
