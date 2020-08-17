@@ -1,5 +1,22 @@
 _See [2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### 2.3.2 RC2
+- usvfs 0.4.4.8: Fixed skse 2.0.19 not creating cosaves with profile-specific saves
+- Fixed endless creation of coredumps when Mod Organizer crashes
+
+### 2.3.2 RC1
+Installer:
+  - Stopped deleting the plugins and stylesheets folders
+  - Added Windows Defender exclusions
+  - Removed redundant Nexus links association, it's done by Mod Organizer on startup
+
+Fixes:
+  - Plugins would sometimes be deactivated, along with errors like "invalid plugin priority" or "Plugin not found"
+  - Skyrim VR would always report that the file structure "does not look valid" when installing mods
+  - Installing mods from split archives would hang
+
+Note that 2.4 probably [won't provide an archive version at all any more](https://github.com/ModOrganizer2/modorganizer/issues/1191).
+
 ### 2.3.0 RC 2
 Data tab:
   - Tentative fix for crashes.
