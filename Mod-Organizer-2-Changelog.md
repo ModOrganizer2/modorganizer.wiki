@@ -1,4 +1,5 @@
 ## Table of contents
+ - [v2.3.2](#v232)
  - [v2.3.1](#v231)
  - [v2.3.0](#v230)
  - [v2.2.2.1](#v2221)
@@ -13,6 +14,24 @@
  - [v2.1.1](#v211)
  - [v2.1.0.1](#v2101)
  - [v2.1.0](#v210)
+
+## v2.3.2
+### Installer
+- Exclusions are automatically added to Windows Defender for:
+  - Mod Organizer's installation folder
+  - `ModOrganizer.exe`, `usvfs_proxy_x86.exe`, `usvfs_proxy_x64.exe` and `nxmhandler.exe`
+  - The default instance folder `C:\Users\username\AppData\Local\ModOrganizer`
+- The `plugins` and `stylesheets` folders won't be deleted any more when updating
+
+### Fixes
+- Plugins would sometimes be deactivated, along with errors like "invalid plugin priority" or "Plugin not found"
+- Skyrim VR would always report that the file structure "does not look valid" when installing mods
+- Installing mods from split archives would hang
+- Fixed endless creation of coredumps when Mod Organizer crashes
+
+### usvfs
+- 0.4.4.8: Fixed SKSE 2.0.19 not creating cosaves with profile-specific saves
+
 
 ## v2.3.1
 - Fixed rare crash when some profile files were not formatted properly
