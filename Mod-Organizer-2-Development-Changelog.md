@@ -1,5 +1,24 @@
 _See [2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### 2.4.0alpha1
+- Fomod installer: ignore some missing folder warnings (unofficial NMM standard).
+- Added "Open meta file" right-click option to Downloads tab (Thanks erri120).
+- Made Mo2 update dialog show changelogs from all the releases, not just the last one.
+- Made Ini Editor CTRL+F search wrap around the document instead of failing if cursor is after the match.
+- Fixed some Mo2 metadata getting lost when reinstalling a mod.
+- Fixed executables crashing if they were installed in paths starting with the mods folder, but not actually in it: (C:\MO2\mods tools\bleh.exe).
+- Correctly mark downloads of replaced mods as uninstalled (archives of updated mods will now show up as uninstalled).
+- No longer mark downloads as uninstalled when removing a backup.
+- Improved mod conflicts tab labels and tooltips.
+- Ask whether BSA archives should be deleted after extraction during mod installation.
+
+Plugin interface:
+- Added missing onPluginStateChanged().
+- Fixed onPluginMoved().
+- Added a bulk-version of ModList::setActive(). 
+- Added IPluginList::setPriority(). 
+
+
 ### 2.3.2 RC2
 - usvfs 0.4.4.8: Fixed skse 2.0.19 not creating cosaves with profile-specific saves
 - Fixed endless creation of coredumps when Mod Organizer crashes
