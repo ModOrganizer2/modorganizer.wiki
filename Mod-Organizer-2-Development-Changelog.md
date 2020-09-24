@@ -4,6 +4,7 @@ _See [2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organi
 - Fix an issue where saves would not be displayed properly when INI files where present with non profile-specific saves for non-Bethesda games.
 - Profile-specific game saves cannot be enabled anymore if the game plugin does not support them.
 - Allow users to choose which mod to install when multiple mods are bundled together in a single archive.
+- Allow users to install mods from Nexus SSE in a MO2 instance for Skyrim or Enderal.
 - [wip] Fix an issue where the installation file was not set properly in `meta.ini` when using bundled archives.
 - [wip] Re-installing a BAIN mod will now select the previously chosen options by default when possible.
 
