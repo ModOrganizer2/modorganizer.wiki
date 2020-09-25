@@ -5,8 +5,8 @@ _See [2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organi
 - Profile-specific game saves cannot be enabled anymore if the game plugin does not support them.
 - Allow users to choose which mod to install when multiple mods are bundled together in a single archive.
 - Add a setting to allow installation of mods from Nexus SSE in MO2 instances for Skyrim or Enderal (disabled by default).
-- [wip] Fix an issue where the installation file was not set properly in `meta.ini` when using bundled archives.
-- [wip] Re-installing a BAIN mod will now select the previously chosen options by default when possible.
+- Fix an issue where the installation file was not set properly in `meta.ini` when using bundled archives.
+- Re-installing a BAIN mod will now select the previously chosen options by default when possible.
 
 Plugin interface:
 - Plugins can now access most of the information in the `meta.ini` of mods.
