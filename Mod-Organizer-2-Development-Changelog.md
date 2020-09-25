@@ -1,6 +1,6 @@
 _See [2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
-### 2.4.0alpha2
+### 2.4.0alpha2 [WIP]
 - Fix an issue where saves would not be displayed properly when INI files where present with non profile-specific saves for non-Bethesda games.
 - Profile-specific game saves cannot be enabled anymore if the game plugin does not support them.
 - Allow users to choose which mod to install when multiple mods are bundled together in a single archive.
