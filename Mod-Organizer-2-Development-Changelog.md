@@ -12,6 +12,8 @@ Plugin interface:
 - Plugins can now access most of the information in the `meta.ini` of mods.
 - Plugins can now store settings per-mod.
 - Add new pre- and post- installation callbacks to installer plugins.
+- [wip] `onPluginStateChanged` now accepts a list of plugins instead of a single plugin.
+- [wip] Add missing calls to the `onPluginStateChanged` callbacks.
 
 ### 2.4.0alpha1
 - Fomod installer: ignore some missing folder warnings (unofficial NMM standard).
