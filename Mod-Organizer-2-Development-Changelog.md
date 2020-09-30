@@ -4,13 +4,13 @@ _See [2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organi
 - Cancelled installation are not considered failures anymore.
 - Fix an issue when checking for updates for all mods at once.
 - Fix an issue where saves would not be displayed properly when INI files where present with non profile-specific saves for non-Bethesda games.
-- Fix an issue where saves would not be displayed for games that have a non-flat saves directory.
+- [wip] Fix an issue where saves would not be displayed for games that have a non-flat saves directory.
 - Profile-specific game saves cannot be enabled anymore if the game plugin does not support them.
 - Allow users to choose which mod to install when multiple mods are bundled together in a single archive.
 - Add a setting to allow installation of mods from Nexus SSE in MO2 instances for Skyrim or Enderal (disabled by default).
 - Fix an issue where the installation file was not set properly in `meta.ini` when using bundled archives.
 - Re-installing a BAIN mod will now select the previously chosen options by default when possible.
-- The "Plugins" tab of MO2 Settings has been improved.
+- [wip] The "Plugins" tab of MO2 Settings has been improved.
 
 Plugin interface:
 - Plugins can now access most of the information in the `meta.ini` of mods.
