@@ -2,7 +2,7 @@ _See [2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organi
 
 ### 2.4.0alpha2
 - Cancelled installation are not considered failures anymore.
-- Fix an issue when checking for updates for all mods at once.
+- Fix an issue of the bulk update check for mods with invalid game sources, improved result logging.
 - Allow users to choose which mod to install when multiple mods are bundled together in a single archive.
 - Add a setting to allow installation of mods from Nexus SSE in MO2 instances for Skyrim or Enderal (disabled by default).
 - Fix an issue where the installation file was not set properly in `meta.ini` when using bundled archives.
