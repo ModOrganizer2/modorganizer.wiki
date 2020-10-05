@@ -1,6 +1,6 @@
 _See [2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
-### 2.4.0alpha2 [WIP]
+### 2.4.0alpha2
 - Cancelled installation are not considered failures anymore.
 - Fix an issue when checking for updates for all mods at once.
 - Allow users to choose which mod to install when multiple mods are bundled together in a single archive.
