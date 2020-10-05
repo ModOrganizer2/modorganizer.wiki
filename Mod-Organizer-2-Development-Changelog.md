@@ -8,12 +8,25 @@ _See [2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organi
 - Fix an issue where the installation file was not set properly in `meta.ini` when using bundled archives.
 - Re-installing a BAIN mod will now select the previously chosen options by default when possible.
 - The "Plugins" tab of MO2 Settings has been improved.
-
+- Fixed rare case of MO2 skipping mod files during refresh for conflict detection.
 
 Games support improvements:
 - Fix an issue where saves would not be displayed properly when INI files where present with non profile-specific saves for non-Bethesda games.
 - Fix an issue where saves would not be displayed for games that have a non-flat saves directory.
 - Profile-specific game saves cannot be enabled anymore if the game plugin does not support them.
+
+Dependencies updates:
+- libLoot 0.15.2 -> 0.16.1
+- Qt 5.14.2 -> 5.15.0
+- Boost 1.73.0 -> 1.74.0
+- fmt 6.2.0 -> 7.0.3
+- icu 66 -> 67
+- nasm 2.14.02 -> 2.15.05
+- nuget 4.9.3 -> 5.7.0
+- openssl 1.1.1g -> 1.1.1h
+- pyqt 5.14.2 -> 5.15.1
+- sip 5.2.0 -> 5.4.0
+- spdlog 1.5.0 -> 1.8.0
 
 Plugin interface:
 - Plugins can now access most of the information in the `meta.ini` of mods.
