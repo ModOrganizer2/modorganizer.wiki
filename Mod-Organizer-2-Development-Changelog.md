@@ -1,5 +1,18 @@
 _See [2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### 2.4.0alpha3
+Fixes:
+- Fix bsa packer "Archive is not on writing mode" error when packing.
+- Fix archive conflicts not updating during refresh (NOTE! This is still bugged, two consecutive refreshes are necessary to ensure correct information).
+- Fix advanced conflicts tab not respecting correct archive conflicts ordering.
+- Fix conflicts tabs sorting being case sensitive.
+- Fomod installer: use first option when incorrect archives have multiple options with same priority.
+
+Improvements:
+- Add counter tooltips to general conflicts tab, with advanced information. 
+- Improve simple archive detection (when archive contains Data + images).
+- Recognize Nemesis_Engine as valid mod content.
+
 ### 2.4.0alpha2
 - Cancelled installation are not considered failures anymore.
 - Fix an issue of the bulk update check for mods with invalid game sources, improved result logging.
