@@ -43,5 +43,16 @@ On the left is the list of all the instances, including the portable instance if
 
 There are two buttons below these fields:
 
-- _Open INI_: Instances store their settings in an INI file. This file should not normally be edited by hand. Clicking this button will open the INI file in the systen's default text editor.
+- _Open INI_: Instances store their settings in an INI file. This file should not normally be edited by hand. Clicking this button will open the INI file in the system's default text editor.
 - _Delete instance..._: Opens a window that allows for deleting the instance. The active instance cannot be deleted.
+
+### Deleting an instance
+To delete an instance, select it in the instance manager window and click _Delete instance..._. This will open a window that lists the files and folders that are related to this instance and can be deleted. If the location of the various folders have been customized, they will be shown in this list.
+
+<a href="https://user-images.githubusercontent.com/14251494/98456090-1eea5380-2147-11eb-9c18-f381cb03139c.png"><img src="https://user-images.githubusercontent.com/14251494/98456090-1eea5380-2147-11eb-9c18-f381cb03139c.png" width="400"></a>
+
+Some files or folders cannot be unchecked from the list because they must be deleted to remove them from Mod Organizer:
+- For a global instance, the folder in `AppData` will always be deleted.
+- For a portable instance, `ModOrganizer.ini` will always be deleted.
+
+Other folders and files can be unchecked to keep them. This can be useful if multiple instances share the same folders.
