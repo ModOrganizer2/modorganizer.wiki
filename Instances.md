@@ -46,6 +46,8 @@ There are two buttons below these fields:
 - _Open INI_: Instances store their settings in an INI file. This file should not normally be edited by hand. Clicking this button will open the INI file in the system's default text editor.
 - _Delete instance..._: Opens a window that allows for deleting the instance. The active instance cannot be deleted.
 
+Clicking "Switch to this instance" at the bottom of the window will restart Mod Organizer with the selected instance. Items can also be double-clicked in the list.
+
 ### Deleting an instance
 To delete an instance, select it in the instance manager window and click _Delete instance..._. This will open a window that lists the files and folders that are related to this instance and can be deleted. If the location of the various folders have been customized, they will be shown in this list.
 
