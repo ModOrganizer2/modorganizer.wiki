@@ -13,7 +13,7 @@ Improvements:
   * `-i <instanceName>`: overrides the instance to open.
   * `-p <profileName>`: overrides the profile to open.
   * `--multiple`: allows multiple MO2 processes to run at the same time. 
-  * WARNING! `--multiple` is unsupported and can create all sorts of weird problems. To minimize these:
+  * Warning! `--multiple` is unsupported and can create all sorts of weird problems. To minimize these:
     * 1) never have multiple MO processes running that manage the same game instance;
     * 2) if an executable is launched from an MO process, only this process may launch executables until all processes are terminated.
 - Add counter tooltips to general conflicts tab, with advanced information. 
