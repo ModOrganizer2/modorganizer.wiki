@@ -1,5 +1,6 @@
 ### Documentation
  - [[Supported Games|Game-Support]]
+ - [[Instances]]
  - [[Troubleshooting]]
  - [[Running OBSE with MO2|Running-Oblivion-OBSE-with-MO2]]
  - [[Mod Managers Comparison|Mod Managers Comparison]]
