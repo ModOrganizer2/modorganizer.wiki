@@ -31,6 +31,18 @@ Fixes:
 - Fomod installer: use first option when incorrect archives have multiple options with same priority.
 
 
+Plugin interface:
+- Plugin can now access the underlying data structure of a mod using `fileTree()`.
+- Improve handling of inactive plugins:
+  - `onInstallationStart` and `onInstallationEnd` is not called anymore on inactive installers.
+  - Registered callbacks will not be triggered for inactive plugins.
+  - Inactive preview plugins will not be used for previews.
+- Some methods from `IOrganizer` have been moved to `IModList`: 
+  - `allModsByProfilePriority` (previously `modsSortedByProfilePriority`), `getMod`, `removeMod`, `onModInstalled`.
+  - New callback `IModList::onModRemoved()`.
+- `IOrganizer::refreshModList()` is now `IOrganizer::refresh()` and is a complete refresh (equivalent to F5).
+- Add profile-related callbacks to `IOrganizer`: `onProfileCreated`, `onProfileRenamed` and `onProfileRemoved`.
+
 
 ### 2.4.0alpha2
 - Cancelled installation are not considered failures anymore.
