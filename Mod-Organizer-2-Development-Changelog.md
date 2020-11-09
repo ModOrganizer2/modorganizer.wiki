@@ -37,6 +37,7 @@ Plugin interface:
   - `onInstallationStart` and `onInstallationEnd` is not called anymore on inactive installers.
   - Registered callbacks will not be triggered for inactive plugins.
   - Inactive preview plugins will not be used for previews.
+- `IInstallationManager::setUrl` has been removed, use `IModInterface::setUrl` in `onInstallationEnd`.
 - Some methods from `IOrganizer` have been moved to `IModList`: 
   - `allModsByProfilePriority` (previously `modsSortedByProfilePriority`), `getMod`, `removeMod`, `onModInstalled`.
   - New callback `IModList::onModRemoved()`.
