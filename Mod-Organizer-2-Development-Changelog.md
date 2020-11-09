@@ -6,24 +6,26 @@ Improvements:
 - Comes with buttons to explore the paths of an instance and opening the modorganizer.ini file.
 - Instance deletion will now support deleting customized instance paths such as base directory/mods/downloads etc.
 - Users can now select which paths to keep or delete.
-- Instance creation now comes with a new wizard like setup to choose the game, define paths and optionally log into nexus.
+- Instance creation comes with a new wizard like setup to choose the game, define paths and optionally log into nexus.
 - Overhaul Mo2 command line with new commands and options(backwards compatible with current stuff):
   * `exe <executableName>`: launches a MO2 configured executable.
   * `crashdump`: replaces the old `--crashdump`.
   * `-i <instanceName>`: overrides the instance to open.
   * `-p <profileName>`: overrides the profile to open.
-  * `--multiple`: allows multiple MO2 processes to run at the same time. 
+  * `--multiple`: allow running a new MO2 process even if other MO2 processes are already running.  
   * Warning! `--multiple` is unsupported and can create all sorts of weird problems. To minimize these:
     * 1) never have multiple MO processes running that manage the same game instance;
     * 2) if an executable is launched from an MO process, only this process may launch executables until all processes are terminated;
     * 3) it is recommended to close _all_ MO processes as soon as multiple processes become unnecessary.
-- Add counter tooltips to general conflicts tab, with advanced information. 
+- Add counter tooltips to general conflicts tab with more info such as total amounts of files, archive/loose and percentages.
+- Remember currently open tab in left panel.
 - Improve simple archive detection (when archive contains Data + images).
 - Recognize Nemesis_Engine as valid mod content.
+- Moved some files and folders to declutter the MO2 install directory.
 
 Fixes:
 - Fix bsa packer "Archive is not on writing mode" error when packing.
-- Fix archive conflicts not updating during refresh (NOTE! This is still bugged, two consecutive refreshes are necessary to ensure correct information).
+- Fix archive conflicts not updating during refresh (NOTE! This is still bugged, two consecutive refreshes are required to properly update archive conflicts).
 - Fix advanced conflicts tab not respecting correct archive conflicts ordering.
 - Fix conflicts tabs sorting being case sensitive.
 - Fomod installer: use first option when incorrect archives have multiple options with same priority.
