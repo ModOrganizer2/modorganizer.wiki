@@ -15,7 +15,8 @@ Improvements:
   * `--multiple`: allows multiple MO2 processes to run at the same time. 
   * Warning! `--multiple` is unsupported and can create all sorts of weird problems. To minimize these:
     * 1) never have multiple MO processes running that manage the same game instance;
-    * 2) if an executable is launched from an MO process, only this process may launch executables until all processes are terminated.
+    * 2) if an executable is launched from an MO process, only this process may launch executables until all processes are terminated;
+    * 3) it is recommended to close _all_ MO processes as soon as multiple processes become unnecessary.
 - Add counter tooltips to general conflicts tab, with advanced information. 
 - Improve simple archive detection (when archive contains Data + images).
 - Recognize Nemesis_Engine as valid mod content.
