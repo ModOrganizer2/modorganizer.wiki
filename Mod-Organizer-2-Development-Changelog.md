@@ -18,7 +18,7 @@ Improvements:
     * 2) if an executable is launched from an MO process, only this process may launch executables until all processes are terminated;
     * 3) it is recommended to close _all_ MO processes as soon as multiple processes become unnecessary.
 - Add counter tooltips to general conflicts tab with more info such as total amounts of files, archive/loose and percentages.
-- Remember currently open tab in left panel.
+- Remember currently open tab in right panel.
 - Improve simple archive detection (when archive contains Data + images).
 - Recognize Nemesis_Engine as valid mod content.
 - Moved some files and folders to declutter the MO2 install directory.
