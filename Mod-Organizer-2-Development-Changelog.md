@@ -20,7 +20,6 @@ Improvements:
 - Remember currently open tab in right panel.
 - Improve simple archive detection (when archive contains Data + images).
 - Recognize Nemesis_Engine as valid mod content.
-- Moved some files and folders to declutter the MO2 install directory.
 
 Fixes:
 - Fix bsa packer "Archive is not on writing mode" error when packing.
