@@ -22,6 +22,22 @@ Improvements:
 - Recognize Nemesis_Engine as valid mod content.
 - Moved the registry key from `HKCU/Software/Tannin` to `HKCU/Software/Mod Organizer Team`.
 
+New game support:
+- Mod Organizer now comes with support for a couple of new games:
+  - Darkest Dungeon
+  - Dark Messiah of Might & Magic
+  - Dark Souls
+  - Dungeon Siege II
+  - Mirror's Edge
+  - Mount & Blade II: Bannerlord
+  - STALKER Anomaly
+  - Stardew Valley
+  - The Binding of Isaac: Rebirth
+  - The Witcher 3: Wild Hunt
+  - Zeus and Poseidon
+- Support for these games is still preliminary. Some parts of the user interface might show elements that are unused by the game.
+- Many thanks to Holt59 for his hard work on the infrastructure to support these non-Bethesda games, as well as erri120, EzioTheDeadPoet, Qudix and Syer10 for creating plugins for some of the games.
+
 Fixes:
 - Fix bsa packer "Archive is not on writing mode" error when packing.
 - Fix archive conflicts not updating during refresh (NOTE! This is still bugged, two consecutive refreshes are required to properly update archive conflicts).
