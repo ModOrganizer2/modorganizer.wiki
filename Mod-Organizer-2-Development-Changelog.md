@@ -27,7 +27,7 @@ Fixes:
 - Fix advanced conflicts tab not respecting correct archive conflicts ordering.
 - Fix conflicts tabs sorting being case sensitive.
 - Fomod installer: use first option when incorrect archives have multiple options with same priority.
-
+- Moved the registry key from `HKCU/Software/Tannin` to `HKCU/Software/Mod Organizer Team`.
 
 Plugin interface:
 - Plugin can now access the underlying data structure of a mod using `fileTree()`.
