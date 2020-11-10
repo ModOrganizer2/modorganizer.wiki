@@ -8,7 +8,6 @@ Improvements:
 - Users can now select which paths to keep or delete.
 - Instance creation comes with a new wizard like setup to choose the game, define paths and optionally log into nexus.
 - Overhaul Mo2 command line with new commands and options(backwards compatible with current stuff):
-  * `exe <executableName>`: launches a MO2 configured executable.
   * `crashdump`: replaces the old `--crashdump`.
   * `-i <instanceName>`: overrides the instance to open.
   * `-p <profileName>`: overrides the profile to open.
