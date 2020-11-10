@@ -20,6 +20,7 @@ Improvements:
 - Remember currently open tab in right panel.
 - Improve simple archive detection (when archive contains Data + images).
 - Recognize Nemesis_Engine as valid mod content.
+- Moved the registry key from `HKCU/Software/Tannin` to `HKCU/Software/Mod Organizer Team`.
 
 Fixes:
 - Fix bsa packer "Archive is not on writing mode" error when packing.
@@ -27,7 +28,6 @@ Fixes:
 - Fix advanced conflicts tab not respecting correct archive conflicts ordering.
 - Fix conflicts tabs sorting being case sensitive.
 - Fomod installer: use first option when incorrect archives have multiple options with same priority.
-- Moved the registry key from `HKCU/Software/Tannin` to `HKCU/Software/Mod Organizer Team`.
 
 Plugin interface:
 - Plugin can now access the underlying data structure of a mod using `fileTree()`.
