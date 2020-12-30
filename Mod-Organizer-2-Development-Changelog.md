@@ -1,5 +1,16 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+### 2.4.0alpha4
+
+Usvfs:
+
+Improvements:
+
+Fixes:
+
+
+New game support:
+
 ### 2.4.0alpha3
 Improvements:
 - Add a completely new instance management dialog to switch/create/rename/delete instances.
