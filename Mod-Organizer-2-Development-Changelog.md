@@ -37,6 +37,10 @@ Fixes:
 
 New game support:
 
+MO2 API changes (for MO2 extension dev):
+- added `modInfo::isSeparator()`, `isBackup()` etc
+- added refresh option to `waitForApplicatio()`
+- changed the way saves are listed by game plugins.
 
 ### 2.4.0alpha3
 Improvements:
