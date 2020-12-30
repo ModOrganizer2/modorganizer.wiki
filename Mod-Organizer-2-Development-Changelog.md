@@ -4,34 +4,33 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 Usvfs:
 - Moderate performance optimizations for "Preparing VFS"
-- Fixed Explorer++ generating empty /Device folders in overwrite
+- Fixed Explorer++ generating empty `Device` folders in overwrite
 - Fixed a rare crash when a hooked process tried to terminate a child process
 - Fixed a rare crash (found with NifSkope) when trying to move to a larger shared memory instance
-- Fixed an improbable bug when hooking multiple processes and reallocating shared memory multiple times
+- Fixed multiple processes sometimes having a different view of the virtual filesystem
 
 
 Improvements:
 - Added support for installing OMOD format mods (thanks to AnyOldName3!)
 - Added support for installing BAIN Wizard mods (thanks to Holt59!)
 - Added Refresh button to toolbar and menu
-- Greatly improved performance of the Downloads Tab
-- Improved Downloads Tab search (regex support, multiple fields etc)
+- Greatly improved performance of the Downloads Tab when refreshing
+- Searching downloads now checks all the columns, added regex support
 - Improved normal BAIN mods package detection (ignore screenshots, docs etc.)
-- Added "Select" button in Profile Dialog
-- Automatically switch to new profile when creating a profile
-- Added Saves Tab Del key shortcut support for deleting saves
-- Added "open in explorer" option to Saves Tab right-click menu
+- Added "Select" button in Profile dialog and double-click on profiles in the list
+- Added delete key shortcut in the Saves tab
+- Added "Open in Explorer" option to Saves tab right-click menu
 - Added toggle for Nexus mod tracking integration
 - Added option for using custom browser to open links
-- Made "Create file in mod:" executable setting a writable filed with autocompletion.  
+- The "Create file in mod" list is now searchable by typing in the box
 - Improved blue conflict icons (thanks to BlueAmulet!)
 - Added new Morrowind Style by Trosski
-- Some improved logging and diagnostics
+- More logging and diagnostics
 
 Fixes:
-- Fixes for Offline mode: skip nexus login, update check on mod install, loot masterlist etc
-- Fixed multi-selection mark converted/ignore missing data crashing mo2 or not working correctly with a filtered modlist
-- Don't allow renaming the active profile in Profile Dialog
+- Fixes for offline mode: skip nexus login, update check on mod install, sort plugins, etc.
+- Fixed multi-selection mark converted/ignore missing data crashing or not working correctly with a filtered modlist
+- Show a warning when attempting to rename the active profile in Profile dialog
 - Update mod count when creating/restoring backups
 - Properly ignore .log1 .log2... files in overwrite if ignore logs is used
 
