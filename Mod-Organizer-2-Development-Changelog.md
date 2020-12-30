@@ -26,6 +26,8 @@ Improvements:
 - Improved blue conflict icons (thanks to BlueAmulet!)
 - Added new Morrowind Style by Trosski
 - More logging and diagnostics
+- Warn users before disabling plugins that are required by other plugins. 
+- Disable activating plugin that cannot be used with the current game.
 
 Fixes:
 - Fixes for offline mode: skip nexus login, update check on mod install, sort plugins, etc.
@@ -35,11 +37,16 @@ Fixes:
 - Properly ignore .log1 .log2... files in overwrite if ignore logs is used
 
 New game support:
+- Kingdom Come Deliverance (Silencer7111)
+- No Man's Sky (EzioTheDeadPoet)
+- Fix the default executable and the game detection for non-Steam/GOG version of Darkest Dungeon.
+- Added GOG ID to Dungeon Siege II.
 
 MO2 API changes (for MO2 extension dev):
 - added `modInfo::isSeparator()`, `isBackup()` etc
 - added refresh option to `waitForApplicatio()`
 - changed the way saves are listed by game plugins.
+- added functions to define for requirements between plugins
 
 ### 2.4.0alpha3
 Improvements:
