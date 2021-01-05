@@ -32,9 +32,15 @@ Improvements:
 Fixes:
 - Fixes for offline mode: skip nexus login, update check on mod install, sort plugins, etc.
 - Fixed multi-selection mark converted/ignore missing data crashing or not working correctly with a filtered modlist
+- Fixed Executables shortcuts not getting hooked correctly when MO2 locking is disabled 
+- Improved stability when installing large mods (3DNPCS)
 - Show a warning when attempting to rename the active profile in Profile dialog
+- Don't refresh Modlist when opening Profiles dialog
 - Update mod count when creating/restoring backups
 - Properly ignore .log1 .log2... files in overwrite if ignore logs is used
+- Updated Qt to 5.15.2: 
+- Fixed a crash on startup with some particular windows locale settings
+- Potentially fixed Network issues when using VPN or similar things
 
 New game support:
 - Kingdom Come Deliverance (Silencer7111)
