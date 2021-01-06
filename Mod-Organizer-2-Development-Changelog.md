@@ -1,6 +1,6 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
-### 2.4.0alpha5
+## 2.4.0alpha5
 
 ### Collapsible separators
 
@@ -40,7 +40,7 @@ Drag&Drop improvements for the mod list:
 - Ctrl+C on the mod list or the plugin list will now copy the names of the selected mods/plugins.
 
 
-### 2.4.0alpha4
+## 2.4.0alpha4
 
 Usvfs:
 - Moderate performance optimizations for "Preparing VFS"
@@ -94,7 +94,7 @@ MO2 API changes (for MO2 extension dev):
 - changed the way saves are listed by game plugins.
 - added functions to define for requirements between plugins
 
-### 2.4.0alpha3
+## 2.4.0alpha3
 Improvements:
 - Add a completely new instance management dialog to switch/create/rename/delete instances.
 - Comes with buttons to explore the paths of an instance and opening the modorganizer.ini file.
@@ -153,7 +153,7 @@ Plugin interface:
 - Add profile-related callbacks to `IOrganizer`: `onProfileCreated`, `onProfileRenamed` and `onProfileRemoved`.
 
 
-### 2.4.0alpha2
+## 2.4.0alpha2
 - Cancelled installation are not considered failures anymore.
 - Fix an issue of the bulk update check for mods with invalid game sources, improved result logging.
 - Allow users to choose which mod to install when multiple mods are bundled together in a single archive.
@@ -188,7 +188,7 @@ Plugin interface:
 - `onPluginStateChanged` now accepts a list of plugins instead of a single plugin.
 - Add missing calls to the `onPluginStateChanged` callbacks.
 
-### 2.4.0alpha1
+## 2.4.0alpha1
 - Fomod installer: ignore some missing folder warnings (unofficial NMM standard).
 - Added "Open meta file" right-click option to Downloads tab (Thanks erri120).
 - Made Mo2 update dialog show changelogs from all the releases, not just the last one.
