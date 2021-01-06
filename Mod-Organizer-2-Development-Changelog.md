@@ -39,6 +39,8 @@ Drag&Drop improvements for the mod list:
   - The previous/next mod action should be fixed for category/nexus grouping.
 - Ctrl+C on the mod list or the plugin list will now copy the names of the selected mods/plugins.
 
+### Fixes
+- Running a shortcut to a program when UI locking is disabled should make the mods available correctly ([#1342](https://github.com/ModOrganizer2/modorganizer/pull/1342))
 
 ## 2.4.0alpha4
 
