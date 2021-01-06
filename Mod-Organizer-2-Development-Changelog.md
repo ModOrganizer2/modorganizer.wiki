@@ -2,7 +2,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 ### 2.4.0alpha5
 
-# Collapsible separators
+### Collapsible separators
 
 New feature: collapsible separators!
 
