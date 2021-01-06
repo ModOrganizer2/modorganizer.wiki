@@ -20,7 +20,7 @@ New feature: collapsible separators!
 	- This can be disabled in the settings.
 - When using collapsible separators, the 'Filter Separators' box in the filter list is disabled.
 
-## Drag&Drop
+### Drag&Drop
 
 Drag&Drop improvements for the mod list:
 
@@ -32,7 +32,7 @@ Drag&Drop improvements for the mod list:
   - You can now drag&drop external **archives** to the mod list to install a mod at a specific priority from an external file (only if the file is supported by MO2).
   - You can now drag&drop external **folder** to the mod list to copy them.
 
-## Minor
+### Minor
 
 - Shift+Enter on the mod list will now expand or collapse the current item or its parent when possible (with collapsible separators or in group by).
 - Page Up/Page Down can be used to go to next or previous mod in the information dialog.
