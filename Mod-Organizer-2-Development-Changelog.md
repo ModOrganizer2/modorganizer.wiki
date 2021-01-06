@@ -4,6 +4,8 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 ### Collapsible separators
 
+Huge thanks to Holt59 for implementing everything here! 
+
 New feature: collapsible separators!
 
 - Enabled by default when sorting by **ascending priority**.
