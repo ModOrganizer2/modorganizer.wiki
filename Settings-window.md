@@ -12,15 +12,21 @@ The Settings window allows for changing settings related to Mod Organizer or the
 ## General
 <a href="https://user-images.githubusercontent.com/2393288/104176446-8b175b00-5407-11eb-9830-eb2c57592cc7.PNG"><img src="https://user-images.githubusercontent.com/2393288/104176446-8b175b00-5407-11eb-9830-eb2c57592cc7.PNG" width="400" align="right"></a>
 
-The General tab has options for the user interface and updates.
-
-### User Interface
+The General tab has general options for Mod Organizer.
 
 #### Language
 Changes the language displayed by Mod Organizer and some tools such as the LOOT reports.
 
 #### Style
 Changes the visual theme. The _Explore..._ button opens the folder that contains the style files in Windows Explorer.
+
+### Updates
+
+#### Check for updates
+When enabled, Mod Organizer will check on [[the Github releases page|https://github.com/ModOrganizer2/modorganizer/releases ]] for updates on startup. 
+
+#### Install Pre-releases (Betas)
+When enabled, Mod Organizer will update to pre-release versions when available. Pre-release versions (also known as "release candidates") are typically released a few weeks before the official version to get feedback and bug reports from users.
 
 #### Always center dialogs
 Mod Organizer will remember the size and position of most dialog windows it opens, such as the [[mod information window]]. However, when moving the main window to a different monitor, dialog windows will stay on the previous monitor because they remember their last position. Checking this option makes sure the dialog windows are always centered on top of the main window.
@@ -42,6 +48,34 @@ Many dialog windows have a "Remember my choice" checkbox, such as when launching
 #### Configure Mod Categories
 Opens the list of available categories where their names or IDs can be changed. Changing IDs is not recommended. This window can also be opened by clicking on the _Edit..._ button in the Filters list on the main window.
 
+<br clear="right">
+
+## User Interface
+
+<a href="https://user-images.githubusercontent.com/2393288/104176515-a7b39300-5407-11eb-9e75-ef1051cf53d2.PNG"><img src="https://user-images.githubusercontent.com/2393288/104176515-a7b39300-5407-11eb-9e75-ef1051cf53d2.PNG" width="400" align="right"></a>
+
+The User Interface tab contains options to customize Mod Organizer.
+
+### Mod List
+
+#### Show mod list separator colors on the scrollbar
+When enabled, the scrollbar in the mod list (if available) will draw marks at the position of colored separators.
+
+#### Display mods installed outside MO
+Mods that are installed directly in the game's folder, including official DLCs, are usually shown in the mod list as being either _Unmanaged_ or _DLC_. Their presence is merely informational since they cannot be controlled from Mod Organizer. Unchecking this option will hide them.
+
+#### Remember selected filters after restarting MO
+When enabled, MO will remember the state of the filters from the filter list when restarting.
+
+#### Collapsible Separators
+Makes separators collapsible in the mod list when sorting by ascending priority. This is useful if you have a lots of separators and want to navigate the mod list more easily.
+
+##### Show conflicts and plugins on separators and from separators
+When enabled, collapsed separators are highlighted using markers from the mods they contain. For instance, if you select a plugin in the plugin list and the mod containing that plugin is hidden in a collapsed separator, the separator will be highlighted. Also highlights plugins and conflicting mods from mods inside a selected collapsed separator.
+
+##### Profile-specific collapse states for separators
+When enabled, the state of separators will be saved differently in each profile. 
+
 ### Download List
 
 #### Show Meta Information
@@ -50,30 +84,13 @@ The "Name" column in the download list normally shows the filename on disk of th
 #### Compact List
 Reduces the height of the items in the list so that more are visible.
 
-### Updates
-
-#### Check for updates
-When enabled, Mod Organizer will check on [[the Github releases page|https://github.com/ModOrganizer2/modorganizer/releases ]] for updates on startup. 
-
-#### Install Pre-releases (Betas)
-When enabled, Mod Organizer will update to pre-release versions when available. Pre-release versions (also known as "release candidates") are typically released a few weeks before the official version to get feedback and bug reports from users.
-
 ### Colors
 This controls the various colors used in the mod list on the main window. For example, if mod `A` is being overwritten by mod `B`, selecting mod `A` will change the color of mod `B` in the list to red whereas selecting mod `B` will change the color of mod `A` to green. These colors can be changed here by double-clicking on the various entries.
 
 The columns next to the color name contain useful visual cues as to how the color interacts with text or icons in the mod list.
 
-#### Show mod list separator colors on the scrollbar
-When enabled, the scrollbar in the mod list (if available) will draw marks at the same position as colored items. This makes it easier to navigate to conflicting mods, for example.
-
 #### Reset Colors
 This button will reset all the colors to their default values.
-
-<br clear="right">
-
-## User Interface
-
-<a href="https://user-images.githubusercontent.com/2393288/104176515-a7b39300-5407-11eb-9e75-ef1051cf53d2.PNG"><img src="https://user-images.githubusercontent.com/2393288/104176515-a7b39300-5407-11eb-9e75-ef1051cf53d2.PNG" width="400" align="right"></a>
 
 <br clear="right">
 
@@ -212,9 +229,6 @@ Files that live in archives are in italic and show the name of the archive as pa
 
 #### Force-enable game files
 This setting is mostly broken and shouldn't be used.
-
-#### Display mods installed outside MO
-Mods that are installed directly in the game's folder, including official DLCs, are usually shown in the mod list as being either _Unmanaged_ or _DLC_. Their presence is merely informational since they cannot be controlled from Mod Organizer. Unchecking this option will hide them.
 
 #### Back-date BSAs
 Some games will never load loose files if they are older than the game's `.bsa` files. This changes the last modified date of the `.bsa` files to a date far in the past, typically 1 January 2000.
