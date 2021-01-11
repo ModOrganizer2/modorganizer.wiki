@@ -10,7 +10,7 @@ The Settings window allows for changing settings related to Mod Organizer or the
  - [Diagnostics](#diagnostics)
 
 ## General
-<a href="https://user-images.githubusercontent.com/14251494/71559312-954bfe80-2a2a-11ea-9456-17e9bc7347d0.png"><img src="https://user-images.githubusercontent.com/14251494/71559312-954bfe80-2a2a-11ea-9456-17e9bc7347d0.png" width="400" align="right"></a>
+<a href="https://user-images.githubusercontent.com/2393288/104176446-8b175b00-5407-11eb-9830-eb2c57592cc7.PNG"><img src="https://user-images.githubusercontent.com/2393288/104176446-8b175b00-5407-11eb-9830-eb2c57592cc7.PNG" width="400" align="right"></a>
 
 The General tab has options for the user interface and updates.
 
@@ -71,8 +71,14 @@ This button will reset all the colors to their default values.
 
 <br clear="right">
 
+## User Interface
+
+<a href="https://user-images.githubusercontent.com/2393288/104176515-a7b39300-5407-11eb-9e75-ef1051cf53d2.PNG"><img src="https://user-images.githubusercontent.com/2393288/104176515-a7b39300-5407-11eb-9e75-ef1051cf53d2.PNG" width="400" align="right"></a>
+
+<br clear="right">
+
 ## Paths
-<a href="https://user-images.githubusercontent.com/14251494/71560119-c3820c00-2a33-11ea-850f-f3a6bb557683.png"><img src="https://user-images.githubusercontent.com/14251494/71560119-c3820c00-2a33-11ea-850f-f3a6bb557683.png" width="400" align="right"></a>
+<a href="https://user-images.githubusercontent.com/2393288/104176543-b5691880-5407-11eb-82bb-b3efb4cb085b.PNG"><img src="https://user-images.githubusercontent.com/2393288/104176543-b5691880-5407-11eb-82bb-b3efb4cb085b.PNG" width="400" align="right"></a>
 
 The _Paths_ tab configures the various paths for the current instance.
 
@@ -89,7 +95,7 @@ The last entry _Managed Game_ can be changed if the game has been reinstalled to
 <br clear="right">
 
 ## Nexus
-<a href="https://user-images.githubusercontent.com/14251494/71560345-c5010380-2a36-11ea-91ba-26da7b6b3c93.png"><img src="https://user-images.githubusercontent.com/14251494/71560345-c5010380-2a36-11ea-91ba-26da7b6b3c93.png" width="400" align="right"></a>
+<a href="https://user-images.githubusercontent.com/2393288/104176572-c2860780-5407-11eb-89f2-5d63e1240cb9.PNG"><img src="https://user-images.githubusercontent.com/2393288/104176572-c2860780-5407-11eb-89f2-5d63e1240cb9.PNG" width="400" align="right"></a>
 
 This tab configures the credentials for Nexus as well as some general network settings.
 
@@ -139,7 +145,7 @@ This is mostly useful for premium users. Anytime a file is downloaded, a list of
 <br clear="right">
 
 ## Steam
-<a href="https://user-images.githubusercontent.com/14251494/71560819-6fc7f080-2a3c-11ea-8f23-23a0feadd39c.png"><img src="https://user-images.githubusercontent.com/14251494/71560819-6fc7f080-2a3c-11ea-8f23-23a0feadd39c.png" width="400" align="right"></a>
+<a href="https://user-images.githubusercontent.com/2393288/104176598-cf0a6000-5407-11eb-8bf7-430b2efcb762.PNG"><img src="https://user-images.githubusercontent.com/2393288/104176598-cf0a6000-5407-11eb-8bf7-430b2efcb762.PNG" width="400" align="right"></a>
 
 Mod Organizer can start Steam automatically when it detects that the game requires it. It will use the username and password provided here when starting Steam. The username is stored in the instance's `ModOrganizer.ini`, but the password is in the Windows Credential Manager and can be seen by opening the Windows Start Menu, typing "credential" and selecting "Manage Windows Credentials". The key is stored under "Generic Credentials" with the name `ModOrganizer2_steam_password`.
 
@@ -154,7 +160,7 @@ In general, this feature shouldn't be used at all.
 <br clear="right">
 
 ## Plugins
-<a href="https://user-images.githubusercontent.com/14251494/71560973-195bb180-2a3e-11ea-92fe-8830c4f6aba1.png"><img src="https://user-images.githubusercontent.com/14251494/71560973-195bb180-2a3e-11ea-92fe-8830c4f6aba1.png" width="400" align="right"></a>
+<a href="https://user-images.githubusercontent.com/2393288/104176637-ddf11280-5407-11eb-8226-4a38ed90ac85.PNG"><img src="https://user-images.githubusercontent.com/2393288/104176637-ddf11280-5407-11eb-8226-4a38ed90ac85.PNG" width="400" align="right"></a>
 
 Mod Organizer comes with a variety of plugins installed in the `plugins/` folder. Every game that can be managed has its own plugin, but there are also various tools provided by plugins.
 
@@ -165,7 +171,7 @@ The _Blacklisted Plugins_ list at the bottom shows plugins that have been disabl
 <br clear="right">
 
 ## Workarounds
-<a href="https://user-images.githubusercontent.com/14251494/71561051-5bd1be00-2a3f-11ea-9114-d94ca0fc0d88.png"><img src="https://user-images.githubusercontent.com/14251494/71561051-5bd1be00-2a3f-11ea-9114-d94ca0fc0d88.png" width="400" align="right"></a>
+<a href="https://user-images.githubusercontent.com/2393288/104176675-ec3f2e80-5407-11eb-900e-e53ae45b51f2.PNG"><img src="https://user-images.githubusercontent.com/2393288/104176675-ec3f2e80-5407-11eb-900e-e53ae45b51f2.PNG" width="400" align="right"></a>
 
 This tab contains mostly advanced options and a few tools to fix problems.
 
@@ -222,7 +228,7 @@ Mod Organizer remembers the state of many different parts of the user interface,
 <br clear="right">
 
 ## Diagnostics
-<a href="https://user-images.githubusercontent.com/14251494/71561621-cc300d80-2a46-11ea-888a-fa2092c53a05.png"><img src="https://user-images.githubusercontent.com/14251494/71561621-cc300d80-2a46-11ea-888a-fa2092c53a05.png" width="400" align="right"></a>
+<a href="https://user-images.githubusercontent.com/2393288/104176359-6327f780-5407-11eb-97ba-bf0c9f8dbd89.PNG"><img src="https://user-images.githubusercontent.com/2393288/104176359-6327f780-5407-11eb-97ba-bf0c9f8dbd89.PNG" width="400" align="right"></a>
 
 #### Log Level
 Sets the verbosity of the messages in the Log list at the bottom of the main window, but also in the various log files generated by Mod Organizer and the virtual filesystem. This should normally be set to _Info_, but changing it to _Debug_ can help with diagnosing problems. When sending log files to developers, the level should be set to Debug first. Note that Debug logs can slow down Mod Organizer or programs launched from it considerably.
