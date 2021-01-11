@@ -2,6 +2,7 @@ The Settings window allows for changing settings related to Mod Organizer or the
 
 ## Table of contents
  - [General](#general)
+ - [User Interface](#user-interface)
  - [Paths](#paths)
  - [Nexus](#nexus)
  - [Steam](#steam)
@@ -27,6 +28,8 @@ When enabled, Mod Organizer will check on [[the Github releases page|https://git
 
 #### Install Pre-releases (Betas)
 When enabled, Mod Organizer will update to pre-release versions when available. Pre-release versions (also known as "release candidates") are typically released a few weeks before the official version to get feedback and bug reports from users.
+
+### Others
 
 #### Always center dialogs
 Mod Organizer will remember the size and position of most dialog windows it opens, such as the [[mod information window]]. However, when moving the main window to a different monitor, dialog windows will stay on the previous monitor because they remember their last position. Checking this option makes sure the dialog windows are always centered on top of the main window.
