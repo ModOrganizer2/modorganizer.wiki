@@ -74,7 +74,7 @@ Makes separators collapsible in the mod list when sorting by ascending priority.
 When enabled, collapsed separators are highlighted using markers from the mods they contain. For instance, if you select a plugin in the plugin list and the mod containing that plugin is hidden in a collapsed separator, the separator will be highlighted. Also highlights plugins and conflicting mods from mods inside a selected collapsed separator.
 
 ##### Profile-specific collapse states for separators
-When enabled, the state of separators will be saved differently in each profile. 
+When enabled, the state of separators will be saved separately for each profile. 
 
 ### Download List
 
