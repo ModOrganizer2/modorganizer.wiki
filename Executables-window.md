@@ -26,9 +26,11 @@ At the top are several buttons:
  - The _broom_ button is used to re-add the [default executables](#default-executables).
 
 ### Default executables
-Each game that is supported by Mod Organizer comes as a _plugin_. It is typically a `.dll` file in the `plugins` folder of Mod Organizer. These plugins know about the variety of executables that come with specific games. For example, the Skyrim Special Edition plugin knows about SKSE (`skse64_loader.exe`), the game executable (`SkyrimSE.exe`) and the game's launcher (`SkyrimSELauncher.exe`). All games also provide a shortcut to `Explorer++`, a program similar to Windows Explorer that can be used to browse the game's Data folder as seen from the game's perspective.
+Each game that is supported by Mod Organizer comes as a _plugin_. It is typically a `.dll` or `.py` file in the `plugins` folder of Mod Organizer. These plugins know about the variety of executables that come with specific games. For example, the Skyrim Special Edition plugin knows about SKSE (`skse64_loader.exe`), the game executable (`SkyrimSE.exe`) and the game's launcher (`SkyrimSELauncher.exe`). All games also provide a shortcut to `Explorer++`, a program similar to Windows Explorer that can be used to browse the game's Data folder as seen from the game's perspective.
 
-These executables are typically mandatory for running and managing the game correctly. If they ever get deleted from the list, or modified in a way that breaks them, the _broom_ button can be clicked to re-add all the default executables with their default settings. If there are currently executables in the list with the same name, they are renamed to move them out of the way.
+These executables are typically mandatory for running and managing the game correctly. If Mod Organizer sees that they are missing on startup, they will be recreated. Although this might be somewhat annoying, it allows game plugins to add new executables in the future and have them appear in the list automatically. These default executables can always be hidden by enabling the [_Hide in user interface_](#hide-in-user-interface) checkbox.
+
+However, the default executables can be modified freely as long as their name doesn't change. If these executables ever get modified in a way that breaks them, the _broom_ button can be clicked to re-add all the default executables with their default settings. If there are currently executables in the list with the same name, they are renamed to move them out of the way.
 
 ## Executable settings
 On the right is a series of settings for the selected executable.
