@@ -173,4 +173,6 @@ Some mods are not packaged in a way that Mod Organizer can install at all. For e
 
 This type of mod cannot be installed automatically by Mod Organizer. It must be installed manually, although it can still be managed by Mod Organizer. In this particular example, the mod could be first installed by selecting the main `Data Files` folder. Once the mod installed, its content can be opened in Windows Explorer (right-click the mod in the mod list, select _Open in Explorer_) and the content of the downloaded zip file manually extracted in the correct location.
 
+The window also supports creating folders on the fly by right-clicking any existing folder. Files and folders can be moved around the list freely, which allows for setting up the structure within the window, prior to installation. For more complex structures, it is recommended to use Windows Explorer and to manually extract files from the downloaded archive.
+
 There is no real general walkthrough for installing mods that are packaged this way. Each mod is different and must be unpackaged differently. Some mods will provide instructions in a text file inside the downloaded archive or on the website they come from, such as Nexus.
