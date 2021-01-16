@@ -141,4 +141,36 @@ If the game launches successfully in that state, block anything remotely related
 </p></details><br>
 
 <details><summary>Check for pending Windows updates</summary><p><a id=solution-windows-update></a>
-Another one where we're not quite sure why it matters.  May be related to the Windows event logging stuff. Install any updates you have pending.  
+Another one where we're not quite sure why it matters.  May be related to the Windows event logging stuff. Install any updates you have pending.</p></details><br>
+
+## The content of &lt;data&gt; does not look valid
+
+When installing a mod, Mod Organizer will try to find the folder that contains the data files for the game. Some mods are not packaged in a way that Mod Organizer can recognise automatically. In this case, a message will be shown that looks like "The content of &lt;data&gt; does not look valid". The message may be different for some games.
+
+<a href="https://user-images.githubusercontent.com/14251494/104821521-77566500-580a-11eb-9545-d8ceaacce8d1.png"><img src="https://user-images.githubusercontent.com/14251494/104821521-77566500-580a-11eb-9545-d8ceaacce8d1.png" width="400">
+
+When this happens, the folder that contains the data files must be located manually. Right-clicking this folder will show a menu that has "Set as &lt;data&gt; directory".
+
+<a href="https://user-images.githubusercontent.com/14251494/104821544-9fde5f00-580a-11eb-8b6f-c9765530bae9.png"><img src="https://user-images.githubusercontent.com/14251494/104821544-9fde5f00-580a-11eb-8b6f-c9765530bae9.png" width="400">
+
+Once the correct data folder has been selected, Mod Organizer will instead say that "The content of &lt;data&gt; looks valid."
+
+<a href="https://user-images.githubusercontent.com/14251494/104821556-b71d4c80-580a-11eb-87e0-9a0aff35e0b4.png"><img src="https://user-images.githubusercontent.com/14251494/104821556-b71d4c80-580a-11eb-87e0-9a0aff35e0b4.png" width="400">
+
+### Finding the correct folder
+
+The correct data folder will contain the files and/or folders that would be copied to game's data folder if the mod was installed manually. In the example below, the folder `Data Files` is the correct one because it contains a folder `Meshes`, which is a folder that is used by the game Morrowind.
+
+<a href="https://user-images.githubusercontent.com/14251494/104821568-cc927680-580a-11eb-9557-a1e59898933f.png"><img src="https://user-images.githubusercontent.com/14251494/104821568-cc927680-580a-11eb-9557-a1e59898933f.png" width="400">
+
+Other mods may have a data folder that is deeper in the hierarchy:
+
+<a href="https://user-images.githubusercontent.com/14251494/104821583-e9c74500-580a-11eb-92df-06bdbe7b0d37.png"><img src="https://user-images.githubusercontent.com/14251494/104821583-e9c74500-580a-11eb-92df-06bdbe7b0d37.png" width="400">
+
+Some mods are not packaged in a way that Mod Organizer can install at all. For example, some mods will provide one data folder, along with multiple secondary folders with alternate versions of data files. In the example below, the main data folder is indicated by an arrow, but there are also several other folders that contain their own data folder.
+
+<a href="https://user-images.githubusercontent.com/14251494/104821592-02cff600-580b-11eb-974d-70999c365819.png"><img src="https://user-images.githubusercontent.com/14251494/104821592-02cff600-580b-11eb-974d-70999c365819.png" width="400">
+
+This type of mod cannot be installed automatically by Mod Organizer. It must be installed manually, although it can still be managed by Mod Organizer. In this particular example, the mod could be first installed by selecting the main `Data Files` folder. Once the mod installed, its content can be opened in Windows Explorer (right-click the mod in the mod list, select _Open in Explorer_) and the content of the downloaded zip file manually extracted in the correct location.
+
+There is no real general walkthrough for installing mods that are packaged this way. Each mod is different and must be unpackaged differently. Some mods will provide instructions in a text file inside the downloaded archive or on the website they come from, such as Nexus.
