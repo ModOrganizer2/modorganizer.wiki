@@ -37,7 +37,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 - Fixed modlist shift selection weirdness caused by accidentally triggering an Edit operation while selecting.
 - Editing the priority of a plugin via the cell editor now properly writes the load order ([#522](https://github.com/ModOrganizer2/modorganizer/issues/522)).
 - Running executable using the command line should now properly update loadorder etc. after execution ([#1094](https://github.com/ModOrganizer2/modorganizer/issues/1094)).
-- Improve the robustness of the mod list regarding casing of mod names.
+- Fixed mods losing state if renamed to the same name but different casing from outside MO2
 - Fix various issues and errors related to pluginlist priority locking.
 - Fix issues with selection being lost after changing the priority of mods.
 - Fix improper highlighting for conflicts between archive and loose files.
