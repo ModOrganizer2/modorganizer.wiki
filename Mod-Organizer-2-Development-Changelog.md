@@ -25,7 +25,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
   - Pause / resume download: Space
 - When deleting a download, the filename is now displayed in the confirmation dialog ([#1345](https://github.com/ModOrganizer2/modorganizer/issues/1345)).
 - You can now select multiple lines in the log list and copy them using Ctrl+V.
-- Two new commands have been added to the command-line interface of MO2:
+- Three new commands have been added to the command-line interface of MO2:
   - `ModOrganizer.exe refresh` causes the currently running instance of MO2 to refresh.
   - `ModOrganizer.exe reload-plugin "A Plugin"` causes the currently running instance of MO2 to reload the MO2 plugin named "A Plugin".
   - `ModOrganizer.exe run "something"` runs a program, file or a configured executable.
