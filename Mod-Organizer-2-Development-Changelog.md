@@ -12,11 +12,11 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
   - Check for updates after a mod installation (enabled by default) ([#1039](https://github.com/ModOrganizer2/modorganizer/issues/1039)).
   - Disable/enable collapsible separator in ascending or descending priority order (both enabled by default).
   - Automatically hide downloads after installation (disabled by default).
-  - Remember active modlist filters after restarting MO
-  - Auto collapse items on hover during drag
-  - Profile specific separator collapsed state
-  - Show conflict colors on/from collapsed separators
-  - Which icons to show on collapsed separators
+  - Remember active modlist filters after restarting MO.
+  - Auto collapse items on hover during drag.
+  - Profile specific separator collapsed state.
+  - Show conflict colors on/from collapsed separators.
+  - Which icons to show on collapsed separators.
 - Add context menu entries to send selected mods before first or after last conflicting mods ([#697](https://github.com/ModOrganizer2/modorganizer/issues/697)).
 - The "Install mod" context menu entry will now install the mod above/below the selected mod when sorting by priority ([#1369](https://github.com/ModOrganizer2/modorganizer/issues/1369)).
 - Add keyboard navigation to the download list ([#924](https://github.com/ModOrganizer2/modorganizer/issues/924)):
@@ -38,12 +38,13 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 - Fixed modlist shift selection weirdness caused by accidentally triggering an Edit operation while selecting.
 - Editing the priority of a plugin via the cell editor now properly writes the load order ([#522](https://github.com/ModOrganizer2/modorganizer/issues/522)).
 - Running executable using the command line should now properly update loadorder etc. after execution ([#1094](https://github.com/ModOrganizer2/modorganizer/issues/1094)).
-- Fix mod name case handling to avoid issues when mod folders or modlist.txt are changed outside MO2
+- Fix mod name case handling to avoid issues when mod folders or modlist.txt are changed outside MO2.
 - Fix various issues and errors related to pluginlist priority locking.
 - Fix issues with selection being lost after changing the priority of mods.
 - Fix improper highlighting for conflicts between archive and loose files.
-- Allow preview on files with uppercase extensions (.DDS)
-- Fix drag & drop issues in the manual installer (folders not merging, drag&drop not enabled)
+- Allow preview on files with uppercase extensions (.DDS).
+- Fix drag & drop issues in the manual installer (folders not merging, drag&drop not enabled).
+- Fix changing priorities sometimes leaving gaps if mod backups exist.
 
 ### New game support:
 - Added "Dragon Age: Origins" support
