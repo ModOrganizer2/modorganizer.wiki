@@ -45,6 +45,10 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 - Allow preview on files with uppercase extensions (.DDS)
 - Fix drag & drop issues in the manual installer (folders not merging, drag&drop not enabled)
 
+### New game support:
+- Added "Dragon Age: Origins" support
+
+
 ## 2.4.0alpha5
 
 ### Collapsible separators
