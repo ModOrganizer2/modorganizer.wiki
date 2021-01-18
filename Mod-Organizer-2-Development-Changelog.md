@@ -34,11 +34,11 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 - Prevent MO2 from crashing when filtering category if a category is its own parent.
 - Fix an issue where MO2 would not properly set the path for games when the executable is in a sub-folder ([#1346](https://github.com/ModOrganizer2/modorganizer/issues/1346)).
 - Fix dropping of mods below/above collapsed separators.
-- The selection should not be lost after editing the name of a mod if the edit made no change.
-- Editing the priority of a plugin via the cell editor now properly write the load order ([#522](https://github.com/ModOrganizer2/modorganizer/issues/522)).
-- Running executable using the command line should now properly write the profile files after execution ([#1094](https://github.com/ModOrganizer2/modorganizer/issues/1094)).
+- Fixed modlist shift selection weirdness caused by accidentally triggering an Edit operation while selecting.
+- Editing the priority of a plugin via the cell editor now properly writes the load order ([#522](https://github.com/ModOrganizer2/modorganizer/issues/522)).
+- Running executable using the command line should now properly update loadorder etc. after execution ([#1094](https://github.com/ModOrganizer2/modorganizer/issues/1094)).
 - Improve the robustness of the mod list regarding casing of mod names.
-- Improve the robustness of the locked order mechanism.
+- Fix various issues and errors related to pluginlist priority locking.
 - Fix issues with selection being lost after changing the priority of mods.
 - Fix improper highlighting for conflicts between archive and loose files.
 
