@@ -2,7 +2,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 ## 2.4.0alpha6
 
-Improvements:
+### Improvements:
 - Collapsible separators:
   - Added collapsible separators when sorting by reverse priority.
   - Collapsed separators now display contents, flags and versions from the mods they contain.
@@ -25,7 +25,7 @@ Improvements:
   - `ModOrganizer.exe refresh` causes the currently running instance of MO2 to refresh.
   - `ModOrganizer.exe reload-plugin "A Plugin"` causes the currently running instance of MO2 to reload the plugin name "A Plugin".
 
-Fixes:
+### Fixes:
 - Prevent MO2 from crashing when filtering category if a category is its own parent.
 - Fix an issue where MO2 would not properly set the path for games when the executable is in a subfolder.
 - Fix dropping of mods below/above collapsed separators.
