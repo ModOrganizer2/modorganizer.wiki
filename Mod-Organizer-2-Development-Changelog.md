@@ -4,10 +4,10 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 Improvements:
 - Collapsible separators:
-  - Added collapsible separators in reverse priority order.
-  - Collapsed separators now display contents, flags and versions from the mods they contain
+  - Added collapsible separators when sorting by reverse priority.
+  - Collapsed separators now display contents, flags and versions from the mods they contain.
   - Alt+Click can now be used to select a separator with all the mods it contains.
-  - When a collapsed separators is selected, highlight conflicts and plugins as if all the mods in the separator are selected.
+  - When a collapsed separators is selected, highlight conflicts and plugins as if all the mods in the separator were selected.
 - A new "User Interface" tab has been added to the Settings dialog with multiple new settings:
   - Check for updates after a mod installation (enabled by default).
   - Disable/enable collapsible separator in ascending or descending priority order.
@@ -22,8 +22,8 @@ Improvements:
   - Install selected mod: Enter
   - Remove selected mod / cancel download: Del
   - Pause / resume download: Space
-- Add menu entry to send selected mods before first or after last conflicting mod.
-- The "Install mod" context menu will now install the mod above/below the selected mod when sorting by priority.
+- Add context menu entries to send selected mods before first or after last conflicting mods.
+- The "Install mod" context menu entry will now install the mod above/below the selected mod when sorting by priority.
 
 Fixes:
 - Prevent MO2 from crashing when filtering category if a category is its own parent.
@@ -35,6 +35,7 @@ Fixes:
 - Improve the robustness of the mod list regarding casing of mod names.
 - Improve the robustness of the locked order mechanism.
 - Fix issues with selection being lost after changing the priority of mods.
+- Fix improper highlighting for conflicts between archive and loose files.
 
 ## 2.4.0alpha5
 
