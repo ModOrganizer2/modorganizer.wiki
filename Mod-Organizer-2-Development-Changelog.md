@@ -14,7 +14,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
   - Automatically hide downloads after installation (disabled by default).
   - ...
 - Add context menu entries to send selected mods before first or after last conflicting mods ([#697](https://github.com/ModOrganizer2/modorganizer/issues/697)).
-- The "Install mod" context menu entry will now install the mod above/below the selected mod when sorting by priority.
+- The "Install mod" context menu entry will now install the mod above/below the selected mod when sorting by priority ([#1369](https://github.com/ModOrganizer2/modorganizer/issues/1369)).
 - Add keyboard navigation to the download list ([#924](https://github.com/ModOrganizer2/modorganizer/issues/924)):
   - Install selected mod: Enter
   - Remove selected mod / cancel download: Del
