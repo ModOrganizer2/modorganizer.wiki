@@ -12,7 +12,11 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
   - Check for updates after a mod installation (enabled by default) ([#1039](https://github.com/ModOrganizer2/modorganizer/issues/1039)).
   - Disable/enable collapsible separator in ascending or descending priority order (both enabled by default).
   - Automatically hide downloads after installation (disabled by default).
-  - ...
+  - Remember active modlist filters after restarting MO
+  - Auto collapse items on hover during drag
+  - Profile specific separator collapsed state
+  - Show conflict colors on/from collapsed separators
+  - Which icons to show on collapsed separators
 - Add context menu entries to send selected mods before first or after last conflicting mods ([#697](https://github.com/ModOrganizer2/modorganizer/issues/697)).
 - The "Install mod" context menu entry will now install the mod above/below the selected mod when sorting by priority ([#1369](https://github.com/ModOrganizer2/modorganizer/issues/1369)).
 - Add keyboard navigation to the download list ([#924](https://github.com/ModOrganizer2/modorganizer/issues/924)):
