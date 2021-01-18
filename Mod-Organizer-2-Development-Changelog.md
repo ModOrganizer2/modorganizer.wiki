@@ -27,7 +27,8 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 - You can now select multiple lines in the log list and copy them using Ctrl+V.
 - Two new commands have been added to the command-line interface of MO2:
   - `ModOrganizer.exe refresh` causes the currently running instance of MO2 to refresh.
-  - `ModOrganizer.exe reload-plugin "A Plugin"` causes the currently running instance of MO2 to reload the plugin name "A Plugin".
+  - `ModOrganizer.exe reload-plugin "A Plugin"` causes the currently running instance of MO2 to reload the MO2 plugin named "A Plugin".
+  - `ModOrganizer.exe run "something"` runs a program, file or a configured executable.
 
 ### Fixes:
 - Prevent MO2 from crashing when filtering category if a category is its own parent.
