@@ -8,22 +8,22 @@ Improvements:
   - Collapsed separators now display contents, flags and versions from the mods they contain.
   - Alt+Click can now be used to select a separator with all the mods it contains.
   - When a collapsed separators is selected, highlight conflicts and plugins as if all the mods in the separator were selected.
-- A new "User Interface" tab has been added to the Settings dialog with multiple new settings:
+- A new *User Interface* tab has been added to the Settings dialog with multiple new settings:
   - Check for updates after a mod installation (enabled by default).
-  - Disable/enable collapsible separator in ascending or descending priority order.
-  - Automatically hide downloads after installation.
+  - Disable/enable collapsible separator in ascending or descending priority order (both enabled by default).
+  - Automatically hide downloads after installation (disabled by default).
   - ...
-- Display the filename in the confirmation dialog when deleting a download.
-- Two new commands have been added to the command-line interface of MO2:
-  - `ModOrganizer.exe refresh` causes the currently running instance of MO2 to refresh.
-  - `ModOrganizer.exe reload-plugin "A Plugin"` causes the currently running instance of MO2 to reload the plugin name "A Plugin".
-- You can now select multiple lines in the log list and copy them using Ctrl+V.
+- Add context menu entries to send selected mods before first or after last conflicting mods.
+- The "Install mod" context menu entry will now install the mod above/below the selected mod when sorting by priority.
 - Add keyboard navigation to the download list:
   - Install selected mod: Enter
   - Remove selected mod / cancel download: Del
   - Pause / resume download: Space
-- Add context menu entries to send selected mods before first or after last conflicting mods.
-- The "Install mod" context menu entry will now install the mod above/below the selected mod when sorting by priority.
+- When deleting a download, the filename is now displayed in the confirmation dialog.
+- You can now select multiple lines in the log list and copy them using Ctrl+V.
+- Two new commands have been added to the command-line interface of MO2:
+  - `ModOrganizer.exe refresh` causes the currently running instance of MO2 to refresh.
+  - `ModOrganizer.exe reload-plugin "A Plugin"` causes the currently running instance of MO2 to reload the plugin name "A Plugin".
 
 Fixes:
 - Prevent MO2 from crashing when filtering category if a category is its own parent.
