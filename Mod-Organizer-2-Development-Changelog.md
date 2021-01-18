@@ -19,7 +19,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
   - Install selected mod: Enter
   - Remove selected mod / cancel download: Del
   - Pause / resume download: Space
-- When deleting a download, the filename is now displayed in the confirmation dialog.
+- When deleting a download, the filename is now displayed in the confirmation dialog ([#1345](https://github.com/ModOrganizer2/modorganizer/issues/1345)).
 - You can now select multiple lines in the log list and copy them using Ctrl+V.
 - Two new commands have been added to the command-line interface of MO2:
   - `ModOrganizer.exe refresh` causes the currently running instance of MO2 to refresh.
@@ -27,10 +27,10 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 ### Fixes:
 - Prevent MO2 from crashing when filtering category if a category is its own parent.
-- Fix an issue where MO2 would not properly set the path for games when the executable is in a subfolder.
+- Fix an issue where MO2 would not properly set the path for games when the executable is in a sub-folder ([#1346](https://github.com/ModOrganizer2/modorganizer/issues/1346)).
 - Fix dropping of mods below/above collapsed separators.
 - The selection should not be lost after editing the name of a mod if the edit made no change.
-- Editing the priority of a plugin via the cell editor now properly write the load order.
+- Editing the priority of a plugin via the cell editor now properly write the load order ([#522](https://github.com/ModOrganizer2/modorganizer/issues/522)).
 - Running executable using the command line should now properly write the profile files after execution.
 - Improve the robustness of the mod list regarding casing of mod names.
 - Improve the robustness of the locked order mechanism.
