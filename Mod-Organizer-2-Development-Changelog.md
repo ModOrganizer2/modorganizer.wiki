@@ -9,13 +9,13 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
   - Alt+Click can now be used to select a separator with all the mods it contains.
   - When a collapsed separators is selected, highlight conflicts and plugins as if all the mods in the separator were selected.
 - A new *User Interface* tab has been added to the Settings dialog with multiple new settings:
-  - Check for updates after a mod installation (enabled by default).
+  - Check for updates after a mod installation (enabled by default) ([#1039](https://github.com/ModOrganizer2/modorganizer/issues/1039)).
   - Disable/enable collapsible separator in ascending or descending priority order (both enabled by default).
   - Automatically hide downloads after installation (disabled by default).
   - ...
-- Add context menu entries to send selected mods before first or after last conflicting mods.
+- Add context menu entries to send selected mods before first or after last conflicting mods ([#697](https://github.com/ModOrganizer2/modorganizer/issues/697)).
 - The "Install mod" context menu entry will now install the mod above/below the selected mod when sorting by priority.
-- Add keyboard navigation to the download list:
+- Add keyboard navigation to the download list ([#924](https://github.com/ModOrganizer2/modorganizer/issues/924)):
   - Install selected mod: Enter
   - Remove selected mod / cancel download: Del
   - Pause / resume download: Space
@@ -31,7 +31,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 - Fix dropping of mods below/above collapsed separators.
 - The selection should not be lost after editing the name of a mod if the edit made no change.
 - Editing the priority of a plugin via the cell editor now properly write the load order ([#522](https://github.com/ModOrganizer2/modorganizer/issues/522)).
-- Running executable using the command line should now properly write the profile files after execution.
+- Running executable using the command line should now properly write the profile files after execution ([#1094](https://github.com/ModOrganizer2/modorganizer/issues/1094)).
 - Improve the robustness of the mod list regarding casing of mod names.
 - Improve the robustness of the locked order mechanism.
 - Fix issues with selection being lost after changing the priority of mods.
