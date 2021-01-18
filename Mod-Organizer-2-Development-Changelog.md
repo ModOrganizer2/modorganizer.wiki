@@ -32,6 +32,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 ### Fixes:
 - Prevent MO2 from crashing when filtering category if a category is its own parent.
+- Fix MO2 crash on empty/corrupted BSAs when archive parsing is enabled.
 - Fix an issue where MO2 would not properly set the path for games when the executable is in a sub-folder ([#1346](https://github.com/ModOrganizer2/modorganizer/issues/1346)).
 - Fix dropping of mods below/above collapsed separators.
 - Fixed modlist shift selection weirdness caused by accidentally triggering an Edit operation while selecting.
