@@ -24,11 +24,11 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
   - Remove selected mod / cancel download: Del
   - Pause / resume download: Space
 - When deleting a download, the filename is now displayed in the confirmation dialog ([#1345](https://github.com/ModOrganizer2/modorganizer/issues/1345)).
-- You can now select multiple lines in the log list and copy them using Ctrl+V.
+- You can now select multiple lines in the log list and copy them using Ctrl+C.
 - Three new commands have been added to the command-line interface of MO2:
   - `ModOrganizer.exe refresh` causes the currently running instance of MO2 to refresh.
   - `ModOrganizer.exe reload-plugin "A Plugin"` causes the currently running instance of MO2 to reload the MO2 plugin named "A Plugin".
-  - `ModOrganizer.exe run "something"` runs a program, file or a configured executable.
+  - `ModOrganizer.exe run` can run a program, file or a configured executable. See `run --help` for more information.
 
 ### Fixes:
 - Prevent MO2 from crashing when filtering category if a category is its own parent.
