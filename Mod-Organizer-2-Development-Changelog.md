@@ -1,5 +1,31 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+## 2.4.0alpha7
+
+### Improvements:
+
+- The settings have been re-organized:
+  - The download list settings have been moved back to the "General" tab.
+  - There is now a "Theme" tab where you can change MO2 global theme and colors.
+  - The "User Interface" tab has been renamed "Mod List".
+  - The "Steam" tab has been removed and its content moved to the "Workarounds" tab.
+  - Non Nexus-related settings have been moved from "Nexus" to "Workarounds".
+  - Old unused settings have been removed: hide unchecked plugins and load mechanism.
+- There is now a `--pick` option that forces MO2 to show the "Instance manager" dialog on startup.
+
+### Fixes
+
+- The "Forced Load Libraries" dialog should now be correctly populated on first use.
+- Changing the sort order when using collapsible separators will now properly refresh the mod list (a manual refresh was required before).
+- Fix an issue where separator names would be used when installing a mod instead of archive name.
+- The log list should now be correctly populated on startup.
+- The mod counter should now properly update when filtering.
+- Right-clicking on an empty space in the plugin list does not trigger an error anymore.
+- "Enable all"/"Enable selected" will not enable backups anymore.
+- Fix an issue where priority of new mods or dragged mod would be set improperly.
+
+
+
 ## 2.4.0alpha6
 
 ### Improvements:
