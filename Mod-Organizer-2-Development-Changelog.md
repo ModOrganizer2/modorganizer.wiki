@@ -13,6 +13,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
   - Old unused settings have been removed: hide unchecked plugins and load mechanism.
 - There is now a `--pick` option that forces MO2 to show the "Instance manager" dialog on startup.
 - The Data tab is now updated when mods are moved, removed or enabled.
+- Collapsible separators are now enabled by default when sorting by descending priority.
 
 ### Fixes
 
