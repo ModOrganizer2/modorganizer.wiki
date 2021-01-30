@@ -26,6 +26,9 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 - Fix an issue where priority of new mods or dragged mod would be set improperly.
 - Downloading mods from Nexus should not make MO2 the top-level application anymore.
 
+### usvfs 0.5.1
+
+- Symlinks/reparse points for directories should now work with Wine.
 
 
 ## 2.4.0alpha6
