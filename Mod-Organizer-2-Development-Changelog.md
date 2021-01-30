@@ -12,6 +12,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
   - Non Nexus-related settings have been moved from "Nexus" to "Workarounds".
   - Old unused settings have been removed: hide unchecked plugins and load mechanism.
 - There is now a `--pick` option that forces MO2 to show the "Instance manager" dialog on startup.
+- The Data tab is now updated when mods are moved, removed or enabled.
 
 ### Fixes
 
@@ -23,6 +24,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 - Right-clicking on an empty space in the plugin list does not trigger an error anymore.
 - "Enable all"/"Enable selected" will not enable backups anymore.
 - Fix an issue where priority of new mods or dragged mod would be set improperly.
+- Downloading mods from Nexus should not make MO2 the top-level application anymore.
 
 
 
