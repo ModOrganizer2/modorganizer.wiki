@@ -33,6 +33,18 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 - Symlinks/reparse points for directories should now work with Wine.
 
+### Dependencies updates:
+
+- Qt 5.15.0 -> 5.15.2 (already in last build)
+- boost 1.74.0 -> 1.75.0
+- fmt 7.0.3 -> 7.1.3
+- lz4 1.9.2 -> 1.9.3
+- openssl 1.1.1h -> 1.1.1i
+- pyqt 5.15.1 -> 5.15.2
+- sip 5.4.0 -> 5.5.0
+- python 3.8.6 -> 3.8.7
+- spdlog 1.8.0 -> 1.8.2
+
 
 ## 2.4.0alpha6
 
