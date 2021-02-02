@@ -26,6 +26,8 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 - "Enable all"/"Enable selected" will not enable backups anymore.
 - Fix an issue where priority of new mods or dragged mod would be set improperly.
 - Downloading mods from Nexus should not make MO2 the top-level application anymore.
+- The "Show meta information" settings for the download list should now work properly.
+- Fix an issue where plugins could get disabled after refresh if the case of the name did not match.
 
 ### usvfs 0.5.1
 
