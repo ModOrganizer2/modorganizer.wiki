@@ -107,7 +107,7 @@ When grouping by category and nexus ID, or when using collapsible separators, Mo
 #### Enable when sorting by ascending priority/descending priority
 Makes separators collapsible in the mod list when sorting by ascending/descending priority. This is useful if you have a lot of separators and want to navigate the mod list more easily.
 
-##### Show conflicts and plugins on/from separators
+#### Show conflicts and plugins on/from separators
 
 - When "on separators" is enabled, collapsed separators are highlighted using markers from the mods they contain. For instance, if you select a plugin in the plugin list and the mod containing that plugin is hidden in a collapsed separator, the separator will be highlighted. 
 - When "from separators" is enabled, selecting a collapsed separator will highlight plugins and conflicting mods from mods inside the separator.
@@ -115,7 +115,7 @@ Makes separators collapsible in the mod list when sorting by ascending/descendin
 #### Show icons on separators
 When a separator is collapsed, display icons from its mods on the separator itself. Each column can be enabled/disabled separately.
 
-##### Profile-specific collapse states for separators
+#### Profile-specific collapse states for separators
 When enabled, the state of separators will be saved separately for each profile. 
 
 <br clear="right">
