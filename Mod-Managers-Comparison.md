@@ -7,8 +7,9 @@ There are many mod managers around these days and it's may be a bit difficult to
 * **KMM** - Kortex Mod Manager.
 * **MO1** - [Mod Organizer 1](https://www.nexusmods.com/skyrim/mods/1334) (version 1.x).
 * **MO2** - [Mod Organizer 2](https://www.nexusmods.com/skyrimspecialedition/mods/6194) (version 2.x).
-* **NMM** - [Nexus Mod Manager](https://www.nexusmods.com/site/mods/4).
+* **NMM** - [Nexus Mod Manager](https://github.com/Nexus-Mods/Nexus-Mod-Manager/releases).
 * [**Vortex**](https://www.nexusmods.com/about/vortex) - a successor to **NMM** by Nexus Mods.
+* [**Wrye Bash**](https://github.com/wrye-bash/wrye-bash) - one of the oldest mod managers among them all.
 
 ## Features
 
@@ -21,55 +22,66 @@ There are many mod managers around these days and it's may be a bit difficult to
 			<th>MO1</th>
 			<th>Vortex</th>
 			<th>NMM</th>
+			<th>Wrye Bash</th>
 		</tr>
 		<tr>
 			<td class="feature-name">Supported games</td>
 			<td id="KMM">
-				TES games starting from Morrowind.
-				<br>
-				Fallout series starting from <b>Fallout 3</b> and <b>Sacred 2</b>.
+				<span tooltip="Morrowind, Oblivion, Skyrim (LE, SE, VR, Enderal)">TES series</span> starting from <b>Morrowind</b>.
+				<br/>
+				<span tooltip="Fallout 3, Fallout: New Vegas, Fallout 4 (VR)">Fallout series</span> starting from <b>Fallout 3</b>.
+				<br/>
+				<span tooltip="Non Bethesda game as an experiment"><b>Sacred 2</b></span>.
 			</td>
 			<td id="MO2">
 				<b>Morrowind,</b>
- 				<b>Oblivion,</b>
- 				<b>Fallout 3,</b>
- 				<b>Fallout NV,</b>
- 				<b>Tale of Two Wastelands (TTW),</b>
- 				<b>Skyrim,</b>
- 				<b>Skyrim SE,</b>
- 				<b>Skyrim VR,</b>
- 				<b>Fallout 4,</b>
- 				<b>Fallout 4 VR,</b>
- 				<b>Enderal (Steam Edition)</b>
+				<b>Oblivion,</b>
+				<b>Fallout 3,</b>
+				<b>Fallout NV,</b>
+				<b>Tale of Two Wastelands (TTW),</b>
+				<b>Skyrim,</b>
+				<b>Skyrim SE,</b>
+				<b>Skyrim VR,</b>
+				<b>Fallout 4,</b>
+				<b>Fallout 4 VR,</b>
+				<b>Enderal (Steam Edition)</b>
 			</td>
 			<td id="MO1">
 				<b>Oblivion, Skyrim, Fallout 3, Fallout: New Vegas</b>.
 			</td>
 			<td id="Vortex">
-				Supports over 90 games including TES and Fallout games.
+				Supports over 150 games including Cyberpunk 2077, the TES Series, and the Fallout serie.
 			</td>
 			<td id="NMM">
-				Supports many games including TES and Fallout games (don't works for Fallout New Vegas and Fallout 3).
+				Supports many games including Elder Scrolls (plus Enderal) and Fallout series.
+			</td>
+			<td id="WB">
+				Morrowind using <a href="https://github.com/Wrye-Code-Collection/Wrye-Mash/releases">Wrye Mash</a>.
+				<br/>
+				<a href="https://www.nexusmods.com/fallout3/mods/11336">Fallout 3</a>/<a href="https://www.nexusmods.com/newvegas/mods/35003">Fallout NV</a> Using Valda's Wrye Flash.
+				<br/>
+				Oblivion, Nehrim, Skyrim (LE, SE, VR), Enderal and Fallout 4 (Regular & VR) Using <a href="https://www.dropbox.com/sh/iazpayeexiyazeh/AAAbGeVHrlIksp2AFgI4w48Oa?dl=0">Wrye Bash</a>.
 			</td>
 		</tr>
 		<tr>
 			<td class="feature-name">Importing from other managers</td>
 			<td id="KMM">
-				 Nexus Mod Manager, MO1, MO2.
+				Nexus Mod Manager, MO1, MO2.
+			</td>
 			<td id="MO2">
 				<div class="cmp-no" />
-				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="MO1">
 				<div class="cmp-no" />
-				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="Vortex">
-				MO2, MO1, NMM.
+				MO1, MO2, NMM.
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
-				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
+			</td>
+			<td id="WB">
+				<div class="cmp-no" />
 			</td>
 		</tr>
 		<tr>
@@ -80,34 +92,56 @@ There are many mod managers around these days and it's may be a bit difficult to
 			<td id="MO1">
 				One instance for one MO installation, multiple profiles per instance.
 			</td>
-			<td id="Vortex">
+			<td id="Vortex.NMM" colspan="2">
 				Multiple profiles per game
 			</td>
-			<td id="NMM">
-				Multiple profiles per game.
+			<td id="WB">
+				<div class="cmp-no" />
 			</td>
 		</tr>
 		<tr>
 			<td class="feature-name">Assets conflict management</td>
 			<td id="KMM">
-				<div class="cmp-no" />
-				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
+				<div class="cmp-yes" />
 			</td>
 			<td id="MO2">
 				<div class="cmp-yes" />
-				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/> 
 			</td>
 			<td id="MO1">
 				<div class="cmp-yes" />
-				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 			<td id="Vortex">
 				<div class="cmp-yes" />
-				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
-				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
+			</td>
+			<td id="WB">
+				<div class="cmp-yes" />
+			</td>
+		</tr>
+		<tr>
+			<td class="feature-name">Conflict resolution</td>
+			<td id="KMM">
+				Using mod <b>priority</b> that can be changed by <b>drag & dropping</b> mods in a specific order<br>
+			</td>
+			<td id="MO2">
+				Using mod <b>priority</b> that can be changed by <b>drag & dropping</b> mods in a specific order.<br>
+				Per file resolution through <b>hiding</b> of files (renaming with .mohidden).
+			</td>
+			<td id="MO1">
+				Using mod <b>priority</b> that can be changed by <b>drag & dropping</b> mods in a specific order.<br>
+				Per file resolution through <b>hiding</b> of files (renaming with .mohidden).
+			</td>
+			<td id="Vortex">
+				Through definition of order <b>rules</b> between mods, which can be created through drag & drop of the relationship icon.
+				Per file resolution through advanced conflict view (this can be different per-profile)
+			</td>
+			<td id="NMM">
+				One time popup during installation to decide whether to keep or overwrite other mods files.
+			</td>
+			<td id="WB">
+				Using mod priority that can be changed by drag &amp; dropping mods in a specific order.
 			</td>
 		</tr>
 		<tr>
@@ -124,42 +158,66 @@ There are many mod managers around these days and it's may be a bit difficult to
 				Advanced per-mod conflict views with alternatives, sorting, search, etc.
 			</td>
 			<td id="MO1">
-				Different conflict flags on modlist for different conflict types (winning/losing/both).
-				Highlighting of mods that have conflict with the currently selected mod.
-				Listing of losing, winning and non-conflicted files for each mod.
-				Ability to preview and cycle alternatives of textures and other file types.
+				<ul>
+					<li>Different conflict flags on modlist for different conflict types (winning/losing/both).</li>
+					<li>Highlighting of mods that have conflict with the currently selected mod.</li>
+					<li>Listing of losing, winning and non-conflicted files for each mod.</li>
+					<li>Ability to preview and cycle alternatives of textures and other file types.</li>
+				</ul>
 			</td>
 			<td id="Vortex">
-				Single generic flag on modlist for all conflicts types.
-				Only an "active-rule" icon once conflict has been resolved through a rule.
-				Popup when installing mod with conflicts.
-                Simple conflict resulution window (rules) with tooltip of conflicted files.
-				Avanced per-mod file tree structure of conflicts with alternatives from other mods.
+				<ul>
+					<li>Single generic flag on modlist for all conflicts types.</li>
+					<li>Only an "active-rule" icon once conflict has been resolved through a rule.</li>
+					<li>Popup when installing mod with conflicts.</li>
+					<li>Simple conflict resolution window (rules) with tooltip of conflicted files. - searchable and filterable as of 1.4</li>
+					<li>Advanced per-mod file tree structure of conflicts with alternatives from other mods.</li>
+				</ul>
 			</td>
 			<td id="NMM">
 				No visualization of conflicts as there can't be, just one time popup during mod installation to either overwrite or keep old files.
 			</td>
+			<td id="WB">
+				<ul>
+					<li><a href="https://wrye-bash.github.io/docs/Wrye%20Bash%20General%20Readme.html#bain-symbols">Colored checkboxes</a> indicate conflict.</li>
+					<li>Tabs can be selected to see detailed list of conflicts for both loose files and BSA/BA2 files.</li>
+					<li>The mod archive or package name is shown.</li>
+				</ul>
+			</td>
 		</tr>
 		<tr>
-			<td class="feature-name">Conflict resolution</td>
+			<td class="feature-name">Game archives <span tooltip="Bethesda Softworks Archive" flow="right">(BSA)</span> management</td>
 			<td id="KMM">
-				Using mod <b>priority</b> that can be changed by <b>drag & dropping</b> mods in a specific order<br>
-				?
+				<div class="cmp-no" />
 			</td>
 			<td id="MO2">
-				Using mod <b>priority</b> that can be changed by <b>drag & dropping</b> mods in a specific order.<br>
-				Per file resolution through <b>hiding</b> of files (renaming with .mohidden).
+				<ul>
+					<li>Extraction</li>
+					<li>Creation</li>
+					<li>Content preview</li>
+					<li>Experimental conflict detection</li>
+				</ul>
 			</td>
 			<td id="MO1">
-				Using mod <b>priority</b> that can be changed by <b>drag & dropping</b> mods in a specific order.<br>
-				Per file resolution through <b>hiding</b> of files (renaming with .mohidden).
+				<ul>
+					<li>Extraction</li>
+					<li>Conflict detection</li>
+					<li>Loading without plugins</li>
+				</ul>
 			</td>
 			<td id="Vortex">
-				Through definition of order <b>rules</b> between mods, which can be created through drag & drop of the relationship icon.
-				Per file resolution through advanced conflict view (this can be different per-profile)
+				<ul>
+					<li>Archive version checking builtin as of 1.4</li>
+				</ul>
 			</td>
 			<td id="NMM">
-				One time popup during installation to decide whther to keep or overwrite other mods files.
+				<div class="cmp-no" />
+			</td>
+			<td id="WB">
+				<ul>
+					<li>Archive version checking</li>
+					<li>Conflict detection</li>
+				</ul>
 			</td>
 		</tr>
 		<tr>
@@ -210,6 +268,9 @@ There are many mod managers around these days and it's may be a bit difficult to
 				<div class="cmp-no" />
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
+			<td id="WB">
+				<div class="cmp-yes" />
+			</td>
 		</tr>
 		<tr>
 			<td class="feature-name">Saves management</td>
@@ -219,6 +280,53 @@ There are many mod managers around these days and it's may be a bit difficult to
 			<td id="NMM">
 				<div class="cmp-no" />
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
+			</td>
+			<td id="WB">
+				The <a href="https://wrye-bash.github.io/docs/Wrye%20Bash%20Advanced%20Readme.html#saves">Saves Tab</a> allows you to switch between different 'save profiles'.
+			</td>
+		</tr>
+		<tr>
+			<td class="feature-name">Change master name in header of save game from save game manager</td>
+			<td id="KMM">
+				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
+			</td>
+			<td id="MO2">
+				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
+			</td>
+			<td id="MO1">
+				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
+			</td>
+			<td id="Vortex">
+				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
+			</td>
+			<td id="NMM">
+				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
+			</td>
+			<td id="WB">
+				<div class="cmp-yes" />
+			</td>
+		</tr>
+		<tr>
+			<td class="feature-name">List plugins used in a save game</td>
+			<td id="KMM">
+				<div class="cmp-yes" />
+			</td>
+			<td id="MO2.MO1" colspan="2">
+				Through tooltip. Warning icon if current load order is missing files for them.
+			</td>
+			<td id="Vortex">
+				<div class="cmp-yes" />
+			</td>
+			<td id="NMM">
+				<div class="cmp-no" />
+			</td>
+			<td id="WB">
+				<div class="cmp-yes" />
 			</td>
 		</tr>
 		<tr>
@@ -236,6 +344,10 @@ There are many mod managers around these days and it's may be a bit difficult to
 				<div class="cmp-no" />
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
+			<td id="WB">
+				The <a href="https://wrye-bash.github.io/docs/Wrye%20Bash%20General%20Readme.html#ini">INI Edits Tab</a> allows applying and undoing 'INI Edits', small INI files that can be installed via BAIN and then applied to INIs.
+				Comes packaged with many default INI tweaks that have been tested and verified.
+			</td>
 		</tr>
 		<tr>
 			<td class="feature-name">Load order management scheme</td>
@@ -247,7 +359,51 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="NMM">
 				Drag and Drop for plugins.
-				Mods ..?
+				For mods it's the install order.
+			</td>
+			<td id="WB">
+				Drag and Drop for mods and plugins.
+				Allows locking load order to prevent external applications from making changes.
+			</td>
+		</tr>
+		<tr>
+			<td class="feature-name">Add or remove plugin flags from plugin list</td>
+			<td id="KMM">
+				<div class="cmp-no" />
+			</td>
+			<td id="MO2.MO1" colspan="2">
+				<div class="cmp-no" />
+			</td>
+			<td id="Vortex">
+				ESL flag.
+			</td>
+			<td id="NMM">
+				<div class="cmp-no" />
+			</td>
+			<td id="WB">
+				ESM and ESL flags.
+				Also generates correct ONAM data when adding/removing ESM flags.
+			</td>
+		</tr>
+		<tr>
+			<td class="feature-name">Change master name in header of plugin from plugin list</td>
+			<td id="KMM">
+				<div class="cmp-no" />
+			</td>
+			<td id="MO2">
+				<div class="cmp-no" />
+			</td>
+			<td id="MO1">
+				<div class="cmp-no" />
+			</td>
+			<td id="Vortex">
+				<div class="cmp-no" />
+			</td>
+			<td id="NMM">
+				<div class="cmp-no" />
+			</td>
+			<td id="WB">
+				<div class="cmp-yes" />
 			</td>
 		</tr>
 		<tr>
@@ -261,23 +417,25 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="MO1">
 				One click sort, detailed loot report. (! severely outdated version of integrated Loot)
-			</td>
-			<td id="Vortex">
-				drag & drop dependency icon for specific "load after" rules
-				full features native to loot
-				group management including:
-					adding groups
-					removing groups
-					changing a plugins groups
-					order of groups
-				loot defaults
-				automatic loot updates
-				plugin details visible by double clicking plugin
-				visualization of info through flags
+		
+			<td id="Vortex" class="text-left">
+				<ul>
+				<li>Drag & drop dependency icon for specific "load after" rules.</li>
+				<li>Full features native to LOOT.</li>
+				<li>Group management including:	adding and removing groups, changing a plugins groups, order of groups.</li>
+				<li>LOOT defaults</li>
+				<li>Automatic LOOT updates</li>
+				<li>Plugin details visible by double clicking plugin.</li>
+				<li>Visualization of info through flags.</li>
+				</ul>
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
+			</td>
+			<td id="WB">
+				Visualization of dirty plugins via underlining on the plugin list, automatic retrieval of LOOT's Bash Tag suggestions.
+				Allows you to export your applied tags for contribution to the LOOT masterlist.
 			</td>
 		</tr>
 		<tr>
@@ -286,14 +444,9 @@ There are many mod managers around these days and it's may be a bit difficult to
 				<div class="cmp-no" />
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
-			<td id="MO2">
-				Modlist loadorder,
-				Plugin loadorder,
-				Individual mod folder backup.
-			</td>
-			<td id="MO1">
-				Modlist loadorder,
-				Plugin loadorder,
+			<td id="MO2.MO1" colspan="2">
+				Modlist order,
+				Plugin order,
 				Individual mod folder backup.
 			</td>
 			<td id="Vortex">
@@ -301,8 +454,13 @@ There are many mod managers around these days and it's may be a bit difficult to
 				https://github.com/Garethp/Vortex-Modlist-Backup
 			</td>
 			<td id="NMM">
-				<div class="cmp-no" />
-				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
+				<ul>
+					<li>Import Export Load Order</li>
+					<li>Backup and Restore Mod Installation</li>
+				</ul>
+			</td>
+			<td id="WB">
+				<a href="https://wrye-bash.github.io/docs/Wrye%20Bash%20Advanced%20Readme.html#tools-settings">Backs up all the parts of Wrye Bash that can be changed by the user to a location of the user's choosing</a>.
 			</td>
 		</tr>
 		<tr>
@@ -324,8 +482,13 @@ There are many mod managers around these days and it's may be a bit difficult to
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
 			<td id="NMM">
-				<div class="cmp-no" />
-				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
+				<ul>
+					<li>No method to add custom launcher and you must choose from a predetermined list.</li>
+					<li>Program List varies depending on selected game mode.</li>
+				</ul>
+			</td>
+			<td id="WB">
+				<div class="cmp-yes" />
 			</td>
 		</tr>
 		<tr>
@@ -349,14 +512,65 @@ There are many mod managers around these days and it's may be a bit difficult to
 				<div class="cmp-no" />
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
+			<td id="WB">
+				Only BAIN wizards, and only via simple text editors.
+			</td>
 		</tr>
 		<tr>
 			<td class="feature-name">Supported mod package formats</td>
-			<td id="KMM">FOMod (XML), KMP.</td>
-			<td id="MO2.MO1" colspan="2">
-				FOMod (XML, C#), freeform<sup>1</sup>, simple<sup>2</sup>.
+			<td id="KMM">
+				FOMod (XML), KMP.
 			</td>
-			<td id="Vortex.NMM" colspan="2">FOMod (XML, C#), simple.</td>
+			<td id="MO2.MO1" colspan="2">
+				FOMod (XML, C#), BAIN Package, freeform<sup>1</sup>, simple<sup>2</sup>.
+			</td>
+			<td id="Vortex">
+				FOMod (XML, C#), simple<sup>2</sup>.
+			</td>
+			<td id="NMM">
+				FOMod (XML, C#), OMOD, simple<sup>2</sup>.
+			</td>
+			<td id="WB">
+				FOMod (XML), OMOD (by repackaging to BAIN), BAIN Wizard, BAIN Package, simple<sup>2</sup>.
+			</td>
+		</tr>
+		<tr>
+			<td class="feature-name">Event Logging</td>
+			<td id="kmm">
+				external logs
+			</td>
+			<td id="mo2.mo1" colspan="2">
+				logs viewable within program
+			</td>
+			<td id="Vortex">
+				external logging,
+				internal event viewer for order of recently install/enabled/disabled mods
+			</td>
+			<td id="NMM">
+				<div class="cmp-unknown" />
+			</td>
+			<td id="WB">
+				External logs
+			</td>
+		</tr>
+		<tr>
+			<td class="feature-name">Mod Merging</td>
+			<td id="KMM">
+				<div class="cmp-no" />
+			</td>
+			<td id="mo2.mo1" colspan="2">
+				Merge "mods" (assets) from the same mod page during install
+			</td>
+			<td id="Vortex">
+				merge "mods" (assets) from the same mod page during install and any mods after install
+				merge plugins via extension
+			</td>
+			<td id="NMM">
+				<div class="cmp-no" />
+			</td>
+			<td id="WB">
+				merge overwrite-only plugins for certain games during patch creation
+			</td>
 		</tr>
 		<tr>
 			<td class="feature-name">Virtualization scheme</td>
@@ -372,15 +586,19 @@ There are many mod managers around these days and it's may be a bit difficult to
 			<td id="Vortex">
 				Hardlinks by default,
 				Symlinks or move deployment as an option on specific games,
-				<b>USVFS</b> as an experimental extension (no overwrite support for now).
+				<b>USVFS</b> as an experimental extension (no new file support for now).
 			</td>
 			<td id="NMM">
-				Symlinks
+				Symbolic links (symlinks).
+			</td>
+			<td id="WB">
+				No virtualization, files are installed in the Data folder.
 			</td>
 		</tr>
 		<tr>
 			<td class="feature-name">Virtualization Pros and Cons</td>
 			<td id="KMM">
+					   
 				<ul><b>Pros:</b>
 					<li class="li-pro">Game folder remains clean all the time as exclusively hooked programs see the mods.</li>
     				<li class="li-pro">Zero overhead when installing/enabling mods or switching profiles.</li>
@@ -388,6 +606,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 					<li class="li-pro">Can link mods across different drives.</li>
 					<li class="li-pro">Allows top-level virtualization.</li>
 				</ul>
+					   
 				<ul><b>Cons:</b>
 					<li class="li-con">Slower than alternatives.</li>
 					<li class="li-con">Requires target folder to be empty.</li>
@@ -397,6 +616,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 				</ul>
 			</td>
 			<td id="MO2">
+					   
 				<ul><b>Pros:</b>
 					<li class="li-pro">Supports 64bit programs.</li>
     				<li class="li-pro">Game folder remains clean all the time as exclusively hooked programs see the mods.</li>
@@ -405,6 +625,7 @@ There are many mod managers around these days and it's may be a bit difficult to
     				<li class="li-pro">Sources and target can be linked across different drives.</li>
 					<li class="li-pro">Intercepts creation of new files in overwrite, keeping game folder clean</li>
 				</ul>
+					   
 				<ul><b>Cons:</b>
 					<li class="li-con">Can be less intuitive to users since only the programs can see the mods.</li>
 					<li class="li-con">Can often be flagged by antiviruses.</li>
@@ -417,6 +638,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 				</ul>
 			</td>
 			<td id="MO1">
+					   
 				<ul><b>Pros:</b>
     				<li class="li-pro">Game folder remains clean all the time as exclusively hooked programs see the mods.</li>
     				<li class="li-pro">Zero overhead when installing/enabling mods or switching profiles.</li>
@@ -424,6 +646,7 @@ There are many mod managers around these days and it's may be a bit difficult to
     				<li class="li-pro">Sources and target can be linked across different drives.</li>
 					<li class="li-pro">Intercepts creation of new files in overwrite, keeping game folder clean</li>
 				</ul>
+					   
 				<ul><b>Cons:</b>
 					<li class="li-con">Can't be used for 64 bit programs.</li>
 					<li class="li-con">Can be less intuitive to users since only the programs can see the mods.</li>
@@ -437,12 +660,14 @@ There are many mod managers around these days and it's may be a bit difficult to
 				</ul>
 			</td>
 			<td id="Vortex">
+					   
 				<ul><b>Pros:</b>
 					<li class="li-pro">Remains even when the program is not running</li>
-					<li class="li-pro">Faster than alternatives because NTFS</li>
+					<li class="li-pro">Faster than alternatives because NTFS handles hardlinks directly instead of indirectly when using KxVFS or USVFS</li>
 					<li class="li-pro">Deployment only necessary when adding/removing mods "set and forget"</li>
 					<li class="li-pro">Windows updates shouldn't break it.</li>
 				</ul>
+					   
 				<ul><b>Cons:</b>
 					<li class="li-con">Improper removal of mod will cause mods to remain</li>
 					<li class="li-con">"Dirty" data folder</li>
@@ -455,14 +680,32 @@ There are many mod managers around these days and it's may be a bit difficult to
 				</ul>
 			</td>
 			<td id="NMM">
+					   
 				<ul><b>Pros:</b>
 					<li class="li-pro">Can link across partitions.</li>
 					<li class="li-pro">Mostly same as Hardlinks (assuming good implementation)</li>
 				</ul>
+					   
 				<ul><b>Cons:</b>
 					<li class="li-con">Requires Admin Rights to create Symlinks.</li>
 					<li class="li-con">Can leave the game folder with mess in case stuff goes wrong</li>
 					<li class="li-con">Mostly the same cons as Hardlinks</li>
+				</ul>
+			</td>
+			<td id="WB">
+				<ul>
+					<b>Pros:</b>
+					<li class="li-pro">Does not add complexity and potential failure points with virtualization, hardlinks, or symbolic links and uses a simple and reliable file copy.</li>
+					<li class="li-pro">100% Reliable with 0% chance for issues installing files into the Data folder. No problems with leftover/broken links and other inconsistencies, just normal files (that are all kept track of).</li>
+					<li class="li-pro">Allows you to have your Game and downloaded mods on different drives.</li>
+				</ul>
+				<ul>
+					<b>Cons:</b>
+					<li class="li-con">Depending on the amount and size of files copying files to the Data folder may take a reasonable amount of time to an extended amount of time.</li>
+					<li class="li-con">Installing 3 GB mods like Interesting NPCs can take a very extended amount of time.</li>
+					<li class="li-con">Changing order, enabling/disabling mods, clearing to vanilla, requires file transfers to update Data tab contents (user decides when to apply changes so multiple ones can be applied in one step).</li>
+					<li class="li-con">Requires full write/read access to target folder</li>
+					<li class="li-con">Requires more space as mod archives can't be deleted (source of files to be copied in Data)</li>
 				</ul>
 			</td>
 		</tr>
@@ -487,6 +730,8 @@ There are many mod managers around these days and it's may be a bit difficult to
 			<td id="NMM">
 				<div class="cmp-no" />
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
+			<td id="WB">
+				<div class="cmp-no" tooltip="Not applicable, WB does no virtualization." />
 			</td>
 		</tr>
 		<tr>
@@ -516,11 +761,19 @@ There are many mod managers around these days and it's may be a bit difficult to
 				<div class="cmp-no" />
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
+			<td id="WB">
+				Files added or altered in the Data folder are tracked.
+				New files become orphaned files.
+				Orphaned files can be captured and/or removed using <a href="https://wrye-bash.github.io/docs/Wrye%20Bash%20Advanced%20Readme.html#bain-CleanData">Clean Data</a>.
+				Changed files that belong to an installer can be easily synced with the installer (e.g. to copy the cleaned version of a plugin back into its archive).
+				<a href="https://wrye-bash.github.io/docs/Wrye%20Bash%20Advanced%20Readme.html#bain-monitor">Monitor External Installation</a> tracks changes in the data folder. Wrye Bash creates an installer from both new and altered files. This can be used to track instalation from other mod managers such as OBMM, FOMM, NMM. It can also be used to manage the changes made by the CK or other tools such as FNIS or BodySlide through BAIN.
+			</td>
 		</tr>
 		<tr>
 			<td class="feature-name">VFS persistence</td>
 			<td id="KMM">
 				Manager runtime.
+			</td>
 			<td id="MO2.MO1" colspan="2">
 				Only present for programs started through the manager and their child applications.
 			</td>
@@ -530,6 +783,9 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="NMM">
 				Symlinks - persists until purged.
+			</td>
+			<td id="WB">
+				N/A - WB uses direct file copies, so no persistence issues are possible.
 			</td>
 		</tr>
 		<tr>
@@ -543,7 +799,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 			<td id="MO1">
 				Through dedicated Data tab.
 			</td>
-			<td id="Vortex.NMM" colspan="2">
+			<td id="Vortex.NMM.WB" colspan="3">
 				Not needed as Explorer already shows the correct final result.
 			</td>
 		</tr>
@@ -553,6 +809,10 @@ There are many mod managers around these days and it's may be a bit difficult to
 			<td id="MO2.MO1.Vortex.NMM" colspan="4">
 				<b>NexusMods</b>
 			</td>
+			<td id="WB">
+				Opening mod pages on NexusMods.
+				Searching on Google for mods.
+			</td>
 		</tr>
 		<tr>
 			<td class="feature-name">Nexus Mods Integration features</td>
@@ -560,6 +820,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 				Account login,
 				Download with manager,
 				Mod update check
+			</td>
 			<td id="MO2">
 				Account login, 
 				Download with manager, 
@@ -571,21 +832,30 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="MO1">
 				Integration no longer works since Nexus API update.
+			</td>
 			<td id="Vortex">
-				Account login, 
-				Download with manager, 
-				Mod update check,
-				Automatic mod update for premium users,
-				Mod endorsements,
-				Mod tracking,
-				Mod meta info like categories etc,
-				Browser for mod description,
+				<ul>
+					<li>Account login</li>
+					<li>Download with manager</li>
+					<li>Mod update check</li>
+					<li>Automatic mod update for premium users</li>
+					<li>Mod endorsements</li>
+					<li>Mod tracking</li>
+					<li>Mod meta info like categories etc</li>
+					<li>Browser for mod description</li>
+					<li>New mods list</li>
+					<li>download rate limiter</li>
+					<li>mod tracking</li>
+				</ul>
 			</td>
 			<td id="NMM">
 				Account login, 
 				Download with manager, 
 				Mod endorsements,
 				Mod meta info like categories etc.
+			</td>
+			<td id="WB">
+				Opening mod pages
 			</td>
 		</tr>
 		<tr>
@@ -598,6 +868,9 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="MO2.MO1.Vortex.NMM" colspan="4">
 				Account, mod updates, mod source, metadata query, downloads, endorsements.
+			</td>
+			<td id="WB">
+				Mod source, searching on Google.
 			</td>
 		</tr>
 		<tr>
@@ -624,9 +897,12 @@ There are many mod managers around these days and it's may be a bit difficult to
 				<div class="cmp-yes" />
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
 			</td>
+			<td id="WB">
+				<div class="cmp-no" />
+			</td>
 		</tr>
 		<tr>
-			<td class="feature-name" align="left">Integrated download manager</td>
+			<td class="feature-name"><span flow="right" tooltip="Integrated download manager meaning the mod manager has internal download capabilities and uses can see the files being downloaded">Integrated download manager</span></td>
 			<td id="KMM">
 				<div class="cmp-yes" />
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
@@ -642,10 +918,14 @@ There are many mod managers around these days and it's may be a bit difficult to
 			<td id="Vortex">
 				<div class="cmp-yes" />
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
+				Download rate limiter available
 			</td>
 			<td id="NMM">
 				<div class="cmp-yes" />
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203989803204630/tick.png"/>
+			</td>
+			<td id="WB">
+				<div class="cmp-no" />
 			</td>
 		</tr>
 		<tr>
@@ -665,6 +945,10 @@ There are many mod managers around these days and it's may be a bit difficult to
 			<td id="NMM">
 				Import from nexus, custom categories?
 			</td>
+			<td id="WB">
+				<a href="https://wrye-bash.github.io/docs/Wrye%20Bash%20Advanced%20Readme.html#bainAddMarker">Customizable marker system</a> for archives,
+				<a href="https://wrye-bash.github.io/docs/Wrye%20Bash%20Advanced%20Readme.html#mods-commands">customizable groups system</a> for plugins.
+			</td>
 		</tr>
 		<tr>
 			<td class="feature-name">Problem detection</td>
@@ -673,26 +957,54 @@ There are many mod managers around these days and it's may be a bit difficult to
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
 			<td id="MO2">
-				Plugins with missing masters,
-				Files in overwrite,
-				Form 43 plugins for Skyrim SE,
-				Script Extender plugin load failure,
-				Need to run FNIS,
-				Presence of files with attributes that the game can't handle.
+				<ul>
+					<li>Plugins with missing masters</li>
+					<li>Files in overwrite</li>
+					<li>Form 43 plugins for Skyrim SE</li>
+					<li>Script Extender plugin load failure</li>
+					<li>Need to run FNIS</li>
+					<li>Presence of files with attributes that the game can't handle</li>
+				</ul>
 			</td>
 			<td id="MO1">
-				Plugins with missing masters,
-				Files in overwrite,
-				Need to run FNIS.
+				<ul>
+					<li>Plugins with missing masters</li>
+					<li>Files in overwrite</li>
+					<li>Need to run FNIS</li>
+				</ul>
 			</td>
 			<td id="Vortex">
-				Bug report automation in menu.
-				Notifications in the bell icon including xSE error notifications.
-				Missing masters?
-				Form 43 with loot?
+				<ul>
+					<li>Bug report automation in menu</li>
+					<li>Notifications in the bell icon including xSE error notifications.</li>
+					<li>Plugins with missing masters</li>
+					<li>Form 43 plugins for Skyrim SE</li>
+					<li>Incompatible BSA/BA2 detection</li>
+					<li>Generate Report option to generate shareable report about mods installed, including details of selected mod</li>
+				</ul>
 			</td>
 			<td id="NMM">
-				Missing masters.
+				<ul>
+					<li>Missing masters</li>
+				</ul>
+			</td>
+			<td id="WB">
+				<ul>
+					<li>Missing masters</li>
+					<li>Out of order masters</li>
+					<li>Missing strings files</li>
+					<li>Form 43 plugins for Skyrim SE</li>
+					<li>ESL verification</li>
+					<li>File timestamp conflicts</li>
+					<li>Ghosted plugin verification</li>
+					<li>Dirty edits</li>
+					<li>Deactivate and NoMerge verification</li>
+					<li>Mismatched BSA versions</li>
+					<li>Directory thrashing in Oblivion</li>
+					<li>Encoding problems</li>
+					<li>Load order verification & sanitization</li>
+					<li>Unrecognized save and plugin headers</li>
+				</ul>
 			</td>
 		</tr>
 		<tr>
@@ -713,10 +1025,15 @@ There are many mod managers around these days and it's may be a bit difficult to
 			<td id="Vortex">
 				Comes with 3 built in styles, several on nexus, customizable via CSS/SASS.
 				Change colors and fonts via a setting menu.
+				MO-esque extension available to make your vortex appear as if it was mo2
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>?
+			</td>
+			<td id="WB">
+				<a href="https://wrye-bash.github.io/docs/Wrye%20Bash%20Advanced%20Readme.html#tools-colors">Change colors via a settings menu</a>.
+			
 			</td>
 		</tr>
 		<tr>
@@ -733,17 +1050,24 @@ There are many mod managers around these days and it's may be a bit difficult to
 				Less customizable modlist export to CSV file.
 			</td>
 			<td id="Vortex">
-				?
+				Generate Report option generates a online document with list of plugins
+				extension automatically uploads to modwatch				   
 			</td>
 			<td id="NMM">
-				<div class="cmp-no" />
-				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
+				
+				Export plugin and mod list to clipboard or text file.
+			</td>
+			<td id="WB">
+				Export plugin and/or mod list to clipboard.
+				Export of various other lists (e.g. applied tags) to clipboard, text files or CSV files.
 			</td>
 		</tr>
 		<tr>
 			<td class="feature-name">Modlist features</td>
 			<td id="KMM">
-				can color mod, no filtering that I see. ask kerber tomorrow.
+				Color-coding of each mod,
+				collapsible separators (using tag system).
+			  
 				<b>Mod metadata:</b>
 				name,
 				priority,
@@ -768,6 +1092,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 				Backup, export as CSV.
 				Update check.
 				Various Keyboard shortcuts and support for multi selection operations.
+		 
 				<b>Mod metadata:</b>
 				Conflits,
 				Catagories,
@@ -783,24 +1108,62 @@ There are many mod managers around these days and it's may be a bit difficult to
 				Mostly same as Mo2, but somethings are missing like separators and notes.
 			</td>
 			<td id="Vortex">
-				grouping by state, category, content, author, version, source.
-				filter by state, name, version, install time, category, endorsed state, content, dependency resolution.
-				update check, install from file, manage rules. 
-				<b>Mod metadata:</b>
-				mod name,
-				version number,
-				author,
-				install time,
-				source (nexus or not),
-				category,
-				endorsed,
-				Content,
-				priority,
-				dependencies,
-				highlight
+				<ul>
+				<li>Advanced mod counters.</li>
+				<li>Update check.</li>
+				<li>Grouping by state, category, content, author, version, source.</li>
+				<li>Filter by state, name, version, install time, category, endorsed state, content, dependency resolution.</li>
+				<li>collapsible separators</li>
+				<li>Update check, install from file, manage rules.</li>
+				<li>Various Keyboard shortcuts and support for multi selection operations.</li>
+				<li><ul><b>Mod metadata:</b>
+				<li>mod name,</li>
+				<li>version number,</li>
+				<li>author,</li>
+				<li>install time,</li>
+				<li>source (nexus or not),</li>
+				<li>category,</li>
+				<li>endorsed,</li>
+				<li>content,</li>
+				<li>priority,</li>
+				<li>dependencies,</li>
+				<li>highlight</li></ul></li>
+				</ul>
 			</td>
+		
 			<td id="NMM">
-				I dont know, if someone cares let me know
+				<ul>
+					<li>Filter by category</li>
+					<li>Sort mod list by Name, Cetegory, Install Date, Download Data, Endorsment, Download ID, Mod version, Author</li>
+					<li>List plugin dependencies (Plugin Tab)</li>
+				</ul>
+				<ul>
+					<b>Mod metadata</b>
+					<li>Name, Version, Author, Website, Description</li>
+				</ul>
+			</td>
+			<td id="WB">
+				<ul>
+					<b><a href="https://wrye-bash.github.io/docs/Wrye%20Bash%20Advanced%20Readme.html#mods">Mod context menu</a></b>
+					<li>Duplicate, Hide, Rename, Backup, Create Snapshot, Revert to Backup or Snapshot for plugins from the Mods tab.</li>
+					<li>List Bash Tags</li>
+					<li>Mod Info Report of plugin name, installer, modified date, file size, author, CRC</li>
+					<li>List file dependencies</li>
+					<li>Jump to assigned Installer from Mods List</li>
+					<li>Check ESL Qualifications for ESL enabled games</li>
+					<li>Export/import various subrecords to/from .csv files</li>
+					<li>List LOOT Cleaning Information</li>
+					<li>Copy .esp to .esm file (Creates file in Data Folder)</li>
+					<li>Add Remove ESL or ESM flags</li>
+					<li>Add ESM Flag to Masters (ESM flag(s) must be manually removed)</li>
+					<li>Create empty plugins for missing masters</li>
+				</ul>
+				<ul>
+					<b>Mod metadata</b>
+					<li>Import, Export, Edit, Assign to group</li>
+					<li>List ObjectIDs with Editor ID by record type</li>
+					<li>View, Edit, or Assign Readme Files</li>
+				</ul>
 			</td>
 		</tr>
 		<tr>
@@ -812,26 +1175,30 @@ There are many mod managers around these days and it's may be a bit difficult to
 			<td id="MO2">
 				.DDS Textures complete preview support.
 				BSA/BA2 content preview.
-				Normal images and text (txt, ini, cfg, log, json) files.
+				Normal images and text (.txt, .ini, .cfg, .log, .json) files.
 			</td>
 			<td id="MO1">
 				.DDS Textures partial preview support
 				Normal images and .txt files.
 			</td>
 			<td id="Vortex">
-				<div class="cmp-no" />
-				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
+				Will attempt to open in default program for the file type
+				ie: nif in bodyslide, dds in gimp or WTV, txt in notepad
 			</td>
 			<td id="NMM">
 				<div class="cmp-no" />
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
+			<td id="WB">
+				<div class="cmp-no" />
+				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
+			</td>
 		</tr>
-		<tr class="tooltip">
+		<tr>
 			<td class="feature-name">
-				Available translation
+				Available translations
 				<br>
-				<i>default distribution</i>
+				<i>(default distribution)</i>
 			</td>
 			<td id="KMM">
 				<ul>
@@ -860,16 +1227,28 @@ There are many mod managers around these days and it's may be a bit difficult to
 				</ul>
 			</td>
 			<td id="Vortex">
-				<ul>
-					<li>English</li>
-					<li>German</li>
-					<li>Various Extensions</li>
-				</ul>
+				many available via extensions
 			</td>
 			<td id="NMM">
 				<ul>
 					<li>English</li>
+					<li>German</li>
 				</ul>
+			</td>
+			<td id="WB">
+				<ul>
+					<li>English</li>
+					<li>Chinese (Simplified)</li>
+					<li>Chinese (Traditional)</li>
+					<li>German</li>
+					<li>Italian</li>
+					<li>Japanese</li>
+					<li>Portuguese</li>
+					<li>Russian</li>
+				</ul>
+				<br/>
+				Non-English languages are <b>very</b> outdated, and further localization efforts are currently postponed until Wrye Bash has been ported to Python 3.
+				<a href="https://wrye-bash.github.io/docs/Wrye%20Bash%20Advanced%20Readme.html#international">Localization can be easily exported</a> and edited with Notepad++ or Poedit.
 			</td>
 		</tr>
 		<tr>
@@ -890,40 +1269,49 @@ There are many mod managers around these days and it's may be a bit difficult to
 				<div class="cmp-no" />
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
+			<td id="WB">
+				<div class="cmp-no" />
+			</td>
 		</tr>
 		<tr>
-			<td class="feature-name">Current Development State and maintainers</td>
+	  
+			<td class="feature-name">Current development state and maintainers</td>
 			<td id="KMM">
-				Open Source, Fully released. 
-				Maintained and not-actively developed on by Kerber (non-payed developer), with highly irregular feature updates.
+				Open Source, fully released.
+				Maintained and not so much actively developed on by Kerber (non-paid developer), with highly irregular feature updates.
 			</td>
 			<td id="MO2">
-				Open Source, Fully released.
-				Maintained and actively developed on by MO2 Team (community non-payed developers), with regular feature updates.
+				Open Source, fully released.
+				Maintained and actively developed on by MO2 Team (community non-paid developers), with regular feature updates.
 			</td>
 			<td id="MO1">
-				Open Source, Fully released.
+				Open Source, fully released.
 				No longer maintained or updated.
 			</td>
 			<td id="Vortex">
-				Open Source, Fully released.
-				Maintained and actively developed by NexusMods (payed professionals), with frequent feature updates and fixes.
+				Open Source, fully released.
+				Maintained and actively developed by NexusMods (paid professionals), with frequent feature updates and fixes.
 			</td>
 			<td id="NMM">
-				Open Source, Beta release.
-				Discontinued by NexusMods in favour of Vortex.
+				Open Source, beta release.
+				Discontinued by NexusMods in favor of Vortex.
 				Currently maintained by a few members of the community.
+			</td>
+			<td id="WB">
+				Open Source, fully released.
+				Maintained and actively developed by <span tooltip="Made up of Utumno, Ganda, Infernio. Record decoding by Sharlikran. Rare updates by Lojack. Documentation updates by Felis and Wrye Bash team">Wrye Bash Team</span> (community non-paid developers) with regular feature updates.
 			</td>
 		</tr>
 	</tbody>
 </table>
 
+## Supplementary information
 1. Any content inside the mod archive. This installation mode usually requires user input to some extent.
 2. Just some files such as **.esm**/**.esp** and/or **Data** folder inside the mod archive.
 
-## Page Contributors
-* Kerber (Kortex Author)
-* AL (MO2 Dev)
-* yggdrasil75 (Vortex virtuoso)
-* We found no one for NMM yet :/
-* We would also need somene for Wrye Bash
+## Page contributors
+* [Kerber](https://www.nexusmods.com/users/2734453) (Kortex developer)
+* [AL](https://www.nexusmods.com/users/6409802) (MO2 Dev)
+* [Yggdrasil75](https://www.nexusmods.com/users/25321034) (Vortex virtuoso)
+* [Sharlikran](https://www.nexusmods.com/users/25321034) (Wrye Bash contributor)
+* [FelesNoctis](https://www.nexusmods.com/users/336042) (Generalist contributor)
