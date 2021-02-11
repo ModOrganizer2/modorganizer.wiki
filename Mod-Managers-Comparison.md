@@ -761,7 +761,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 				<div class="cmp-no" />
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
 			</td>
-			<td id="WB">
+			<td id="WB" style="width: 150px;">
 				Files added or altered in the Data folder are tracked.
 				New files become orphaned files.
 				Orphaned files can be captured and/or removed using <a href="https://wrye-bash.github.io/docs/Wrye%20Bash%20Advanced%20Readme.html#bain-CleanData">Clean Data</a>.
