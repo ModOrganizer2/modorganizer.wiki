@@ -598,7 +598,6 @@ There are many mod managers around these days and it's may be a bit difficult to
 		<tr>
 			<td class="feature-name">Virtualization Pros and Cons</td>
 			<td id="KMM">
-					   
 				<ul><b>Pros:</b>
 					<li class="li-pro">Game folder remains clean all the time as exclusively hooked programs see the mods.</li>
     				<li class="li-pro">Zero overhead when installing/enabling mods or switching profiles.</li>
@@ -606,7 +605,6 @@ There are many mod managers around these days and it's may be a bit difficult to
 					<li class="li-pro">Can link mods across different drives.</li>
 					<li class="li-pro">Allows top-level virtualization.</li>
 				</ul>
-					   
 				<ul><b>Cons:</b>
 					<li class="li-con">Slower than alternatives.</li>
 					<li class="li-con">Requires target folder to be empty.</li>
