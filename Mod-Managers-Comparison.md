@@ -417,7 +417,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="MO1">
 				One click sort, detailed loot report. (! severely outdated version of integrated Loot)
-		
+			</td>
 			<td id="Vortex" class="text-left">
 				<ul>
 				<li>Drag & drop dependency icon for specific "load after" rules.</li>
@@ -616,7 +616,6 @@ There are many mod managers around these days and it's may be a bit difficult to
 				</ul>
 			</td>
 			<td id="MO2">
-					   
 				<ul><b>Pros:</b>
 					<li class="li-pro">Supports 64bit programs.</li>
     				<li class="li-pro">Game folder remains clean all the time as exclusively hooked programs see the mods.</li>
@@ -730,6 +729,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 			<td id="NMM">
 				<div class="cmp-no" />
 				<img src="https://cdn.discordapp.com/attachments/347329036084707330/680203972564484176/cross.png"/>
+			</td>
 			<td id="WB">
 				<div class="cmp-no" tooltip="Not applicable, WB does no virtualization." />
 			</td>
@@ -1130,7 +1130,6 @@ There are many mod managers around these days and it's may be a bit difficult to
 				<li>highlight</li></ul></li>
 				</ul>
 			</td>
-		
 			<td id="NMM">
 				<ul>
 					<li>Filter by category</li>
@@ -1274,7 +1273,6 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 		</tr>
 		<tr>
-	  
 			<td class="feature-name">Current development state and maintainers</td>
 			<td id="KMM">
 				Open Source, fully released.
