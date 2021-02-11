@@ -655,7 +655,6 @@ There are many mod managers around these days and it's may be a bit difficult to
 				</ul>
 			</td>
 			<td id="Vortex">
-					   
 				<ul><b>Pros:</b>
 					<li class="li-pro">Remains even when the program is not running</li>
 					<li class="li-pro">Faster than alternatives because NTFS handles hardlinks directly instead of indirectly when using KxVFS or USVFS</li>
