@@ -634,7 +634,6 @@ There are many mod managers around these days and it's may be a bit difficult to
 				</ul>
 			</td>
 			<td id="MO1">
-					   
 				<ul><b>Pros:</b>
     				<li class="li-pro">Game folder remains clean all the time as exclusively hooked programs see the mods.</li>
     				<li class="li-pro">Zero overhead when installing/enabling mods or switching profiles.</li>
@@ -1025,7 +1024,6 @@ There are many mod managers around these days and it's may be a bit difficult to
 			</td>
 			<td id="WB">
 				<a href="https://wrye-bash.github.io/docs/Wrye%20Bash%20Advanced%20Readme.html#tools-colors">Change colors via a settings menu</a>.
-			
 			</td>
 		</tr>
 		<tr>
@@ -1046,7 +1044,6 @@ There are many mod managers around these days and it's may be a bit difficult to
 				extension automatically uploads to modwatch				   
 			</td>
 			<td id="NMM">
-				
 				Export plugin and mod list to clipboard or text file.
 			</td>
 			<td id="WB">
@@ -1059,7 +1056,6 @@ There are many mod managers around these days and it's may be a bit difficult to
 			<td id="KMM">
 				Color-coding of each mod,
 				collapsible separators (using tag system).
-			  
 				<b>Mod metadata:</b>
 				name,
 				priority,
@@ -1084,7 +1080,6 @@ There are many mod managers around these days and it's may be a bit difficult to
 				Backup, export as CSV.
 				Update check.
 				Various Keyboard shortcuts and support for multi selection operations.
-		 
 				<b>Mod metadata:</b>
 				Conflits,
 				Catagories,
