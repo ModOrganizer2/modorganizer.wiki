@@ -14,7 +14,7 @@ There are many mod managers around these days and it's may be a bit difficult to
 ## Features
 
 <table>
-	<tbody>
+	<tbody style="width: 150px;">
 		<tr align="center">
 			<th />
 			<th>Kortex</th>
