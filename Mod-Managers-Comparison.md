@@ -622,7 +622,6 @@ There are many mod managers around these days and it's may be a bit difficult to
     				<li class="li-pro">Sources and target can be linked across different drives.</li>
 					<li class="li-pro">Intercepts creation of new files in overwrite, keeping game folder clean</li>
 				</ul>
-					   
 				<ul><b>Cons:</b>
 					<li class="li-con">Can be less intuitive to users since only the programs can see the mods.</li>
 					<li class="li-con">Can often be flagged by antiviruses.</li>
@@ -643,7 +642,6 @@ There are many mod managers around these days and it's may be a bit difficult to
     				<li class="li-pro">Sources and target can be linked across different drives.</li>
 					<li class="li-pro">Intercepts creation of new files in overwrite, keeping game folder clean</li>
 				</ul>
-					   
 				<ul><b>Cons:</b>
 					<li class="li-con">Can't be used for 64 bit programs.</li>
 					<li class="li-con">Can be less intuitive to users since only the programs can see the mods.</li>
@@ -664,7 +662,6 @@ There are many mod managers around these days and it's may be a bit difficult to
 					<li class="li-pro">Deployment only necessary when adding/removing mods "set and forget"</li>
 					<li class="li-pro">Windows updates shouldn't break it.</li>
 				</ul>
-					   
 				<ul><b>Cons:</b>
 					<li class="li-con">Improper removal of mod will cause mods to remain</li>
 					<li class="li-con">"Dirty" data folder</li>
@@ -677,12 +674,10 @@ There are many mod managers around these days and it's may be a bit difficult to
 				</ul>
 			</td>
 			<td id="NMM">
-					   
 				<ul><b>Pros:</b>
 					<li class="li-pro">Can link across partitions.</li>
 					<li class="li-pro">Mostly same as Hardlinks (assuming good implementation)</li>
 				</ul>
-					   
 				<ul><b>Cons:</b>
 					<li class="li-con">Requires Admin Rights to create Symlinks.</li>
 					<li class="li-con">Can leave the game folder with mess in case stuff goes wrong</li>
