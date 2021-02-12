@@ -1,5 +1,20 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+## 2.4.0 RC 2
+
+### Game support
+
+- New game: Kernal Space Program
+
+### Fixes
+
+- Conflict markers should now more properly update after enabling/disabling mods.
+- Remove a spurious warning for supported games not available on Steam.
+- Mods should now properly re-appear in the mod list after checking for updates when one is available.
+- The update dialog for Mod Organizer 2 should now properly display the changelog from the current to the last version.
+- Fix shortcuts for portable MO2 instances.
+
+
 ## 2.4.0alpha7
 
 ### Improvements:
