@@ -8,12 +8,11 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 ### Fixes
 
+- Fix shortcuts for portable MO2 instances.
+- Mods should now properly re-appear in the mod list after checking for updates when one is available.
 - Conflict markers should now more properly update after enabling/disabling mods.
 - Remove a spurious warning for supported games not available on Steam.
-- Mods should now properly re-appear in the mod list after checking for updates when one is available.
 - The update dialog for Mod Organizer 2 should now properly display the changelog from the current to the last version.
-- Fix shortcuts for portable MO2 instances.
-
 
 ## 2.4.0alpha7
 
