@@ -1,5 +1,11 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
+## 2.4.0 (RC 3?)
+
+### Fixes
+
+- Fix issue when starting portable instances after moving the corresponding game installation to a different folder.
+
 ## 2.4.0 RC 2
 
 ### Game support
