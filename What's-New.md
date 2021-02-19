@@ -1,7 +1,47 @@
 # Table of contents
+ - [v2.4.0](#mod-organizer-v240)
  - [v2.3.0](#mod-organizer-v230)
  - [v2.2.2](#mod-organizer-v222)
  - [v2.2.1](#mod-organizer-v221)
+
+# Mod Organizer v2.4.0
+_See also the [[detailed changelog|Mod-Organizer-2-Changelog#v240]] for an exhaustive list of changes, or the [list of development builds](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog/7e7a28d770911b70d9101fb04f9c7f5f1b160444) that led to this release._
+
+## Collapsible separators
+
+
+<a href="https://user-images.githubusercontent.com/2393288/108550455-e3872580-72ee-11eb-931b-8f8b84594c81.png"><img src="https://user-images.githubusercontent.com/2393288/108550455-e3872580-72ee-11eb-931b-8f8b84594c81.png" width="480" align="right"></a>
+
+- Modlist separators are now collapsible, no more getting lost in your 1000 mods list!
+
+## New Game support
+
+- Mod Organizer now comes with support for a couple of new games: **Cyberpunk 2077**, Darkest Dungeon, Dragon Age: Origins, 
+  Kingdom Come Deliverance, Mirror's Edge, No Man's Sky, STALKER Anomaly, **Stardew Valley**, The Binding of Isaac: Rebirth,
+  The Witcher 3: Wild Hunt, and others!
+
+<br clear="right">
+
+### New Instance Management system
+
+<a href="https://user-images.githubusercontent.com/14251494/98455939-02e5b280-2145-11eb-9d55-4ed403fe7084.png"><img src="https://user-images.githubusercontent.com/14251494/98455939-02e5b280-2145-11eb-9d55-4ed403fe7084.png" width="480" align="right"></a>
+
+- The instance manager has been revamped to give a better and more easy to navigate overview of existing instances.
+- The "Create Instance" process has been improved to guide new users and allow for more customization.
+
+### Quality of life
+
+- You can now drag&drop archives from the download list or external archives to the mod list to install them at a given priority.
+  You can also drag&drop folder to copy them to your MO2 mod list.
+- You can now navigate the download list using the keyboard.
+- The settings have been re-arranged for ease-of-use and the Plugins tab refactored.
+
+### Plugins
+
+- New OMOD installer for OMOD archives.
+- New BAIN Wizard installer for BAIN Wizard scripts (Wrye Bash).
+
+<br clear="right">
 
 # Mod Organizer v2.3.0
 _See also the [[detailed changelog|Mod-Organizer-2-Changelog#v230]] for an exhaustive list of changes, or the [list of development builds](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog/d1e0ff02b517afc67bfc9624f2c05722a8c407be) that led to this release._
