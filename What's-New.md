@@ -18,7 +18,7 @@ _See also the [[detailed changelog|Mod-Organizer-2-Changelog#v240]] for an exhau
 
 - Mod Organizer now comes with support for a couple of new games: **Cyberpunk 2077**, Darkest Dungeon, Dragon Age: Origins, 
   Kingdom Come Deliverance, Mirror's Edge, No Man's Sky, STALKER Anomaly, **Stardew Valley**, The Binding of Isaac: Rebirth,
-  The Witcher 3: Wild Hunt, and others!
+  The Witcher 3: Wild Hunt, and others!  Note that support may be minimal for some games and have missing features.
 
 <br clear="right">
 
