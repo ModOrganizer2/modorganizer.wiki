@@ -1,11 +1,11 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
-## 2.4.0
+## 2.4.0 RC3
 
 ### Fixes
 
-- Fix issue when creating folders in the manual installer.
-- Fix issue when starting portable instances after moving the corresponding game installation to a different folder.
+- If a portable instance cannot be opened and Cancel is clicked, the instance selection window will be shown instead of being stuck in a loop.
+- Fixed duplicate folder names sometimes being shown when creating subfolders in the mod installation window.
 
 ## 2.4.0 RC 2
 
