@@ -19,3 +19,4 @@
  - [Building MO2](https://github.com/ModOrganizer2/modorganizer-umbrella)
  - [[Writing MO2 plugins|Writing-Mod-Organizer-Plugins]]
  - [[Debugging usvfs|Debugging-usvfs]]
+ - [[Release procedure|Release-procedure]]
