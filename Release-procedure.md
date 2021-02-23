@@ -1,3 +1,11 @@
+## Before the first Release Candidate
+
+- Notify translators on Discord that they can start translating.
+- Notify theme authors if they need to update their themes.
+  - Also check the themes in the `modorganizer` repository.
+
+## For the release
+
 1. Create a draft release on Github:
    1. Update `version.rc` in `modorganizer` and `uibase`. Make sure `FILEFLAGS` is `(0)`, not `VS_FF_PRERELEASE`. Commit and push.
    2. Build the release (`mob -d somewhere release official master`).
