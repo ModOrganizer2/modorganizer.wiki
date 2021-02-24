@@ -9,7 +9,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 - Incorrect sorting by prio while grouping by category ([#1426](https://github.com/ModOrganizer2/modorganizer/issues/1426))
 - Stuck in tutorial ([#1419](https://github.com/ModOrganizer2/modorganizer/issues/1419))
 - Missing translations in release ([#1420](https://github.com/ModOrganizer2/modorganizer/issues/1420))
-- Incorrect patch list filename for Skyrim VR in FNIS Tools.
+- Incorrect patch list filename for Skyrim VR in FNIS Tools ([PR #17](https://github.com/ModOrganizer2/modorganizer-fnistool/pull/17))
 
 ## 2.4.0 RC3
 
