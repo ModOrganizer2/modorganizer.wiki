@@ -10,6 +10,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 - Stuck in tutorial ([#1419](https://github.com/ModOrganizer2/modorganizer/issues/1419))
 - Missing translations in release ([#1420](https://github.com/ModOrganizer2/modorganizer/issues/1420))
 - Incorrect patch list filename for Skyrim VR in FNIS Tools ([PR #17](https://github.com/ModOrganizer2/modorganizer-fnistool/pull/17))
+- Fixed mod list not always showing available updates (PRs [#1417](https://github.com/ModOrganizer2/modorganizer/pull/1417) and [#1431](https://github.com/ModOrganizer2/modorganizer/pull/1431))
 
 ## 2.4.0 RC3
 
