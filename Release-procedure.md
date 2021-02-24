@@ -21,14 +21,15 @@
    3. Nexus: Update the Logs tab (manage/documentation, add new changelog at the bottom).
 
 3. Create the release on Nexus.
-   1. Upload the files, make sure to select the ones they're replacing.
-   2. They may be quarantined by Nexus because of AVs, just wait, a moderator will have to manually approve them.
-   3. Either use the "update version" checkbox when uploading a file or make sure to change the version (manage/mod details).
+   1. Notify Pyckysaurus or other Nexus staff/moderators of intention of releasing to have them ready to approve the file.
+   3. Upload the files, make sure to select the ones they're replacing (best if a Nexus Verified Mod Author does this step since the system trusts them more).
+   4. They may be quarantined by Nexus because of AVs, wait for Picky or Nexus moderators to approve them (even if not notified they get to it sooner or later).
+   5. Either use the "update version" checkbox when uploading a file or make sure to change the version (manage/mod details).
 
 4. After Nexus has approved the files, publish the draft release on Github.
 
 5. Socials:
    1. Make a reddit post in r/skyrimmods.
-   2. Post a message in #dev-builds with a link to the reddit post.
+   2. Post a message in #dev-builds pinging @ everyone with a link to the reddit post.
 
 6. Branch all repos.
