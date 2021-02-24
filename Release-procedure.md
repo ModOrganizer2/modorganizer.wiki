@@ -1,3 +1,7 @@
+## Things to keep an eye on (most likely untested by beta-testers)
+
+- Tutorials
+
 ## Before the first Release Candidate
 
 - Notify translators on Discord that they can start translating.
