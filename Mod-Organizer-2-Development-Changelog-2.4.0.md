@@ -1,13 +1,15 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
 ## 2.4.1 RC1
-- basic_games crashes on startup if appmanifestbacks folder exists ([#1422](https://github.com/ModOrganizer2/modorganizer/issues/1422))
-- Error when a steam library is not accessible ([#1425](https://github.com/ModOrganizer2/modorganizer/issues/1425))
+- `basic_games` crashes on startup
+  - if appmanifestbacks folder exists ([#1422](https://github.com/ModOrganizer2/modorganizer/issues/1422))
+  - when a steam library is not accessible ([#1425](https://github.com/ModOrganizer2/modorganizer/issues/1425))
 - Styles don't affect the download list anymore ([#1427](https://github.com/ModOrganizer2/modorganizer/issues/1427))
 - UNC paths fail for Downloads folder ([#1423](https://github.com/ModOrganizer2/modorganizer/issues/1423))
 - Incorrect sorting by prio while grouping by category ([#1426](https://github.com/ModOrganizer2/modorganizer/issues/1426))
 - Stuck in tutorial ([#1419](https://github.com/ModOrganizer2/modorganizer/issues/1419))
 - Missing translations in release ([#1420](https://github.com/ModOrganizer2/modorganizer/issues/1420))
+- Incorrect patch list filename for Skyrim VR in FNIS Tools.
 
 ## 2.4.0 RC3
 
