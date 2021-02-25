@@ -2,7 +2,8 @@ The Settings window allows for changing settings related to Mod Organizer or the
 
 ## Table of contents
  - [General](#general)
- - [User Interface](#user-interface)
+ - [Theme](#theme)
+ - [Mod List](#mod-list)
  - [Paths](#paths)
  - [Nexus](#nexus)
  - [Steam](#steam)
