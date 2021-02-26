@@ -238,16 +238,16 @@ New feature: collapsible separators!
     - Plugins now handle listing save games from a directory instead of simply providing the file extension.
 
 ### Dependencies
-Loot 0.15.2 -> 0.16.1
-Boost 1.73 -> 1.75
-OpenSSL 1.1.1g -> 1.1.1i
-lz4 1.9.2 -> 1.9.3
-PyQt 5.14.2 -> 5.15.2
-Python 3.8.2 -> 3.8.7
-sip 5.2.0 -> 5.5.0
-Qt 5.14.2 -> 5.15.2
-fmt 6.2.0 -> 7.1.3
-spdlog 1.5.0 -> 1.8.2
+* Loot 0.15.2 -> 0.16.1
+* Boost 1.73 -> 1.75
+* OpenSSL 1.1.1g -> 1.1.1i
+* lz4 1.9.2 -> 1.9.3
+* PyQt 5.14.2 -> 5.15.2
+* Python 3.8.2 -> 3.8.7
+* sip 5.2.0 -> 5.5.0
+* Qt 5.14.2 -> 5.15.2
+* fmt 6.2.0 -> 7.1.3
+* spdlog 1.5.0 -> 1.8.2
 
 ### Archive distribution
 Starting from Mod Organizer 2.4.0, we decided to only distribute the archive version of Mod Organizer on GitHub. See https://github.com/ModOrganizer2/modorganizer/issues/1191 for the reasons. The installer can be used to do everything that was possible with the archive version.
