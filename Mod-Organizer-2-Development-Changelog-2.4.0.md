@@ -1,6 +1,9 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
 ## 2.4.1 RC1
+- New games support:
+  - Monster Hunter: World
+  - Blade & Sorcery
 - `basic_games` crashes on startup
   - if appmanifestbacks folder exists ([#1422](https://github.com/ModOrganizer2/modorganizer/issues/1422))
   - when a steam library is not accessible ([#1425](https://github.com/ModOrganizer2/modorganizer/issues/1425))
@@ -12,6 +15,8 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 - Incorrect patch list filename for Skyrim VR in FNIS Tools ([PR #17](https://github.com/ModOrganizer2/modorganizer-fnistool/pull/17))
 - Fixed mod list not always showing available updates (PRs [#1417](https://github.com/ModOrganizer2/modorganizer/pull/1417) and [#1431](https://github.com/ModOrganizer2/modorganizer/pull/1431))
 - Problems with usvfs on Windows 10 build 21313 ([#1410](https://github.com/ModOrganizer2/modorganizer/issues/1410))
+- Crash at the end of BAIN Wizard installer ([#1445](https://github.com/ModOrganizer2/modorganizer/issues/1445))
+- Better logs for issues when loading the Python proxy ([#1451](https://github.com/ModOrganizer2/modorganizer/issues/1451))
 
 ## 2.4.0 RC3
 
