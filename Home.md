@@ -16,7 +16,7 @@
  - [[Development Changelog|Mod-Organizer-2-Development-Changelog]]
 
 ### Development:
- - [Building MO2](https://github.com/ModOrganizer2/modorganizer-umbrella)
+ - [Building MO2](https://github.com/ModOrganizer2/mob)
  - [[Writing MO2 plugins|Writing-Mod-Organizer-Plugins]]
  - [[Debugging usvfs|Debugging-usvfs]]
  - [[Release procedure|Release-procedure]]
