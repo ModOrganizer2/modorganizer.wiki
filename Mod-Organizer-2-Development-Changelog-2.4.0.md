@@ -1,22 +1,63 @@
 _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/wiki/Mod-Organizer-2-Changelog) for changes to released software._
 
 ## 2.4.1 RC1
-- New games support:
-  - Monster Hunter: World
-  - Blade & Sorcery
-- `basic_games` crashes on startup
-  - if appmanifestbacks folder exists ([#1422](https://github.com/ModOrganizer2/modorganizer/issues/1422))
-  - when a steam library is not accessible ([#1425](https://github.com/ModOrganizer2/modorganizer/issues/1425))
-- Styles don't affect the download list anymore ([#1427](https://github.com/ModOrganizer2/modorganizer/issues/1427))
-- UNC paths fail for Downloads folder ([#1423](https://github.com/ModOrganizer2/modorganizer/issues/1423))
-- Incorrect sorting by prio while grouping by category ([#1426](https://github.com/ModOrganizer2/modorganizer/issues/1426))
-- Stuck in tutorial ([#1419](https://github.com/ModOrganizer2/modorganizer/issues/1419))
-- Missing translations in release ([#1420](https://github.com/ModOrganizer2/modorganizer/issues/1420))
-- Incorrect patch list filename for Skyrim VR in FNIS Tools ([PR #17](https://github.com/ModOrganizer2/modorganizer-fnistool/pull/17))
-- Fixed mod list not always showing available updates (PRs [#1417](https://github.com/ModOrganizer2/modorganizer/pull/1417) and [#1431](https://github.com/ModOrganizer2/modorganizer/pull/1431))
-- Problems with usvfs on Windows 10 build 21313 ([#1410](https://github.com/ModOrganizer2/modorganizer/issues/1410))
-- Crash at the end of BAIN Wizard installer ([#1445](https://github.com/ModOrganizer2/modorganizer/issues/1445))
-- Better logs for issues when loading the Python proxy ([#1451](https://github.com/ModOrganizer2/modorganizer/issues/1451))
+
+#### Game support
+
+New basic game support:
+ - Monster Hunter: World
+ - Blade & Sorcery
+ - Assetto Corsa 
+ - X-Plane 11
+ - Microsoft Flight Simulator 2020
+
+Add full support for Enderal Special Edition (Steam version only)
+ - Use the Skyrim Special Edition plugin for the Nexus version of EnderalSE and enable downloads for Enderal SE in the plugin settings.
+
+Improvements:
+ - Improved basic support for Darkest Dungeon (saves display, archive checking).
+ - Added VR support for No Man's Sky
+ - Improved saves support for STALKER: Anomaly
+
+#### Improvements
+
+- Better logs for issues when loading the Python proxy ([#1451](https://github.com/ModOrganizer2/modorganizer/issues/1451)).
+- The save list now displays both the name of the save (as specified by the game plugin) and the name of the save file.
+- Added scrollbars to some tabs in the setting dialogs to make it smaller.
+
+#### USVFS
+
+- Fix an issue with Windows insider builds (>= 21313) ([#1410](https://github.com/ModOrganizer2/modorganizer/issues/1410)).
+- Fix an issue with DRM that prevented some games to be run through MO2.
+
+#### Fixes
+
+- Fix an issue where styles would not affect the download list anymore ([#1427](https://github.com/ModOrganizer2/modorganizer/issues/1427)).
+- Fix an issue with UNC paths failures for downloads folder ([#1423](https://github.com/ModOrganizer2/modorganizer/issues/1423)).
+- Fix incorrect sorting by priority while grouping by category ([#1426](https://github.com/ModOrganizer2/modorganizer/issues/1426)).
+- Fix an issue where users could get stuck in the tutorial ([#1419](https://github.com/ModOrganizer2/modorganizer/issues/1419)).
+- Add missing translations in release ([#1420](https://github.com/ModOrganizer2/modorganizer/issues/1420)).
+- Fix mod list not always showing available updates (PRs [#1417](https://github.com/ModOrganizer2/modorganizer/pull/1417) and [#1431](https://github.com/ModOrganizer2/modorganizer/pull/1431)).
+- Fix "Send to separator... " when sorting by descending priority ([#1421](https://github.com/ModOrganizer2/modorganizer/issues/1421)).
+- Fix multiple issues with sorting the download list ([#1438](https://github.com/ModOrganizer2/modorganizer/issues/1438)).
+- Fix the priority of newly created mod with "Create Empty Mod".
+- Fix an issue with load order when using locked plugins.
+
+#### Plugins
+
+- BAIN Wizard installer
+  - Fix crash at the end of the installation ([#1445](https://github.com/ModOrganizer2/modorganizer/issues/1445)).
+  - Fix not-selected ESPs being installed anyway.
+- OMOD installer
+  - Partially fix an issue with OMOD modifying BSA archives.
+- FNIS Tool
+  - Fix patch list filename for Skyrim VR in FNIS Tools ([PR #17](https://github.com/ModOrganizer2/modorganizer-fnistool/pull/17)).
+- Fix Basic Games crashes on startup
+  - if appmanifestbacks folder exists ([#1422](https://github.com/ModOrganizer2/modorganizer/issues/1422)),
+  - when a steam library is not accessible ([#1425](https://github.com/ModOrganizer2/modorganizer/issues/1425)).
+- Configurator is now disabled by default.
+- BSA extraction is only enable by default for alternate source.
+
 
 ## 2.4.0 RC3
 
