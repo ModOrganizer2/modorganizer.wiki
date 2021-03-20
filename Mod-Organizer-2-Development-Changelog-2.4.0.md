@@ -27,7 +27,6 @@ Improvements:
 
 #### USVFS
 
-- Fix an issue with Windows insider builds (>= 21313) ([#1410](https://github.com/ModOrganizer2/modorganizer/issues/1410)).
 - Fix an issue with DRM that prevented some games to be run through MO2.
 
 #### Fixes
