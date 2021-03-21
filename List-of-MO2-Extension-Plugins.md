@@ -3,114 +3,114 @@
 
 ## Orphaned script extender save deleter plugin
 
-AuthorGithub: AnyOldName3
+* **Author Github**: AnyOldName3
 
-AuthorDiscord: AnyOldName3#5223
+* **Author Discord**: AnyOldName3#5223
 
-Github: https://github.com/AnyOldName3/modorganizer-orphaned_script_extender_save_deleter
+* **Github**: https://github.com/AnyOldName3/modorganizer-orphaned_script_extender_save_deleter
 
-Nexus: https://www.nexusmods.com/skyrimspecialedition/mods/17082
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/17082
 
 
 ## ModOrganizer-to-OpenMW
 
-AuthorGithub: AnyOldName3
+* **Author Github**: AnyOldName3
 
-AuthorDiscord: AnyOldName3#5223
+* **Author Discord**: AnyOldName3#5223
 
-Github: https://github.com/AnyOldName3/ModOrganizer-to-OpenMW
+* **Github**: https://github.com/AnyOldName3/ModOrganizer-to-OpenMW
 
-Nexus: https://www.nexusmods.com/morrowind/mods/45642
+* **Nexus**: https://www.nexusmods.com/morrowind/mods/45642
 
 
 ## Merge Plugins Hide
 
-AuthorGithub: deorder
+* **Author Github**: deorder
 
-AuthorDiscord: Deorder#9592
+* **Author Discord**: Deorder#9592
 
-Github: https://github.com/deorder/mo2-plugins
+* **Github**: https://github.com/deorder/mo2-plugins
 
-Nexus: 
+* **Nexus**: 
 
 
 
 ## Sync Mod Order
 
-AuthorGithub: deorder
+* **Author Github**: deorder
 
-AuthorDiscord: Deorder#9592
+* **Author Discord**: Deorder#9592
 
-Github: https://github.com/deorder/mo2-plugins
+* **Github**: https://github.com/deorder/mo2-plugins
 
-Nexus: 
+* **Nexus**: 
 
 
 
 ## Conflict Deleter
 
-AuthorGithub: LostDragonist
+* **Author Github**: LostDragonist
 
-AuthorDiscord: LostDragonist#9700
+* **Author Discord**: LostDragonist#9700
 
-Github: https://github.com/LostDragonist/MO2-Plugins
+* **Github**: https://github.com/LostDragonist/MO2-Plugins
 
-Nexus: https://www.nexusmods.com/site/mods/82
+* **Nexus**: https://www.nexusmods.com/site/mods/82
 
 
 
 ## Fix Game Registry Key
 
-AuthorGithub: LostDragonist
+* **Author Github**: LostDragonist
 
-AuthorDiscord: LostDragonist#9700
+* **Author Discord**: LostDragonist#9700
 
-Github: https://github.com/LostDragonist/MO2-Plugins
+* **Github**: https://github.com/LostDragonist/MO2-Plugins
 
-Nexus: https://www.nexusmods.com/site/mods/82
+* **Nexus**: https://www.nexusmods.com/site/mods/82
 
 
 ## Game Redirector
 
-AuthorGithub: LostDragonist
+* **Author Github**: LostDragonist
 
-AuthorDiscord: LostDragonist#9700
+* **Author Discord**: LostDragonist#9700
 
-Github: https://github.com/LostDragonist/MO2-Plugins
+* **Github**: https://github.com/LostDragonist/MO2-Plugins
 
-Nexus: https://www.nexusmods.com/site/mods/82
+* **Nexus**: https://www.nexusmods.com/site/mods/82
 
 
 ## LOOT Preventifier
 
-AuthorGithub: LostDragonist
+* **Author Github**: LostDragonist
 
-AuthorDiscord: LostDragonist#9700
+* **Author Discord**: LostDragonist#9700
 
-Github: https://github.com/LostDragonist/MO2-Plugins
+* **Github**: https://github.com/LostDragonist/MO2-Plugins
 
-Nexus: https://www.nexusmods.com/site/mods/82
+* **Nexus**: https://www.nexusmods.com/site/mods/82
 
 
 ## Root Builder
 
-AuthorGithub: Vaneixus
+* **Author Github**: Vaneixus
 
-AuthorDiscord: VaneixusPrime#2718
+* **Author Discord**: VaneixusPrime#2718
 
-Github: https://github.com/Vaneixus/modorganizer-rootbuilder
+* **Github**: https://github.com/Vaneixus/modorganizer-rootbuilder
 
-Nexus: https://www.nexusmods.com/fallout4/mods/43814
+* **Nexus**: https://www.nexusmods.com/fallout4/mods/43814
 
 
 ## Grass Precacher
 
-AuthorGithub: Al12rs
+* **Author Github**: Al12rs
 
-AuthorDiscord: AL#1212
+* **Author Discord**: AL#1212
 
-Github: https://github.com/Al12rs/modorganizer-GrassPrecacher
+* **Github**: https://github.com/Al12rs/modorganizer-GrassPrecacher
 
-Nexus: https://www.nexusmods.com/skyrimspecialedition/mods/42161
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/42161
 
 
