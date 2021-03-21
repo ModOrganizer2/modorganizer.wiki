@@ -4,6 +4,7 @@
  - [[Troubleshooting]]
  - [[Running OBSE with MO2|Running-Oblivion-OBSE-with-MO2]]
  - [[Mod Managers Comparison|Mod Managers Comparison]]
+ - [[List of MO2 Extension Plugins|List-of-MO2-Extension-Plugins]]
 
 ### User interface
  - [[The mod information window|mod-information-window]]
