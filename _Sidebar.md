@@ -2,6 +2,7 @@
   * [What's New](https://github.com/ModOrganizer2/modorganizer/wiki/What's-New)
   * [Game Support](https://github.com/ModOrganizer2/modorganizer/wiki/Game-Support)
   * [Mod Managers Comparison](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Managers-Comparison)
+  * [List of MO2 Extension Plugins](https://github.com/ModOrganizer2/modorganizer/wiki/List-of-MO2-Extension-Plugins)
 * Help
   * [Troubleshooting](https://github.com/ModOrganizer2/modorganizer/wiki/Troubleshooting)
   * [Instances](https://github.com/ModOrganizer2/modorganizer/wiki/Instances)
