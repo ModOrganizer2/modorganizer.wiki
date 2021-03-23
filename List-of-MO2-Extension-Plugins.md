@@ -114,3 +114,14 @@
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/42161
 
 
+## Sync Plugins with Mod Order
+
+* **Author Github**: Coldrifting
+
+* **Author Discord**: Coldrifting#2564
+
+* **Github**: https://github.com/coldrifting/ModOrganizer-PluginSync
+
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/47325
+
+
