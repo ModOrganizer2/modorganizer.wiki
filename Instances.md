@@ -9,7 +9,7 @@ Mod Organizer can manage multiple games at the same time. Each game is managed i
 There are two types of instances: global and portable.
 
 ### Global instance
-All global instances are stored in a common location, outside of Mod Organizer itself. Global instances are stored in `C:\Users\username\AppData\Local\ModOrganizer\`. Each instance lives in a separate folder. These folders _cannot be moved_ from `AppData`, although some of their content can, such as the mods or downloads folders.
+All global instances are stored in a common location, outside of Mod Organizer itself. Global instances are stored in `C:\Users\username\AppData\Local\ModOrganizer\`. Each instance lives in a separate folder. These folders _cannot be moved_ from `AppData`, although most of their content can, such as the mods or downloads folders.
 
 If there are multiple installations of Mod Organizer on the system, they will all find these instances.
 
