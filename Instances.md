@@ -22,6 +22,8 @@ An installation of Mod Organizer can have _one_ portable instance. All the files
 
 The main advantage of a portable instance is that it is self-contained and easy to move somewhere else. However, managing multiple games requires multiple installations of Mod Organizer. This makes it more time consuming to update Mod Organizer and more difficult to switch between instances.
 
+Anther disadvantage is that the portable instance files are mixed with the Mod Organizer installation files, which can lead user errors when manually messing with either. Keeping them separate and distinct would be safer.
+
 ### Managing global instances
 <a href="https://user-images.githubusercontent.com/14251494/71560119-c3820c00-2a33-11ea-850f-f3a6bb557683.png"><img src="https://user-images.githubusercontent.com/14251494/98455829-c6fe1d80-2143-11eb-9607-5785ea4f1a28.png" align="right"></a>
 
