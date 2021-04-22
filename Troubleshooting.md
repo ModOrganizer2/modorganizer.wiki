@@ -176,3 +176,22 @@ This type of mod cannot be installed automatically by Mod Organizer. It must be 
 The window also supports creating folders on the fly by right-clicking any existing folder. Files and folders can be moved around the list freely, which allows for setting up the structure within the window, prior to installation. For more complex structures, it is recommended to use Windows Explorer and to manually extract files from the downloaded archive.
 
 There is no real general walkthrough for installing mods that are packaged this way. Each mod is different and must be unpackaged differently. Some mods will provide instructions in a text file inside the downloaded archive or on the website they come from, such as Nexus.
+
+
+## There are files in your Overwrite mod directory
+<a href="https://user-images.githubusercontent.com/14251494/115777185-f7004c80-a382-11eb-9bfc-939b6fe1412c.png"><img src="https://user-images.githubusercontent.com/14251494/115777185-f7004c80-a382-11eb-9bfc-939b6fe1412c.png" width="400" align="right"></a>
+The mod list contains a special mod called _Overwrite_. It contains any new file created in the Data folder by the program being run. It will often contain logs or INI files, but it can also have the output of tools like FNIS. Mod Organizer will show a warning in the top right any time there is a file in _overwrite_. The warning is informational, it does not necessarily indicate a problem.
+
+This _Overwrite_ pseudo-mod will always be at the end of the mod list, with the highest priority. It cannot be moved. Therefore, if the same file exists in a mod and in _overwrite_, the latter will always win and will always be used by the game. If the files in _overwrite_ are correct, the warning can be ignored. It is not an error. However, these files can also be moved to a new or existing mod to remove the warning and have more control on their priority.
+
+There are several ways to handle files in _overwrite_:
+
+1) Leave the files there and ignore the warning. This is usually fine, but some mods may not work properly if some of their files are overridden.
+
+2) Move all the files to a new mod. Right-click the _overwrite_ entry in the list, select "Create Mod..." and give it a name. All the files will be moved to that mod, which will appear at the end of the list, just above _overwrite_. The new mod is disabled by default and so should be activated to keep the files visible to the game.
+
+3) Move all the files to an existing mod. Right-click the _overwrite_ entry in the list, select "Move content to Mod..." and select the destination mod. All the files will be moved to that mod.
+
+4) Move files manually to existing mods. Double-click the _overwrite_ entry in the list, it will open a window that shows all files and folders present in _overwrite_. They can be dragged and dropped into existing mods in the list.
+
+5) Delete the files. This is not typically a good solution. The files may be necessary (such as the files created by FNIS) or might be recreated the next time the game or tool is run (such as log files).
