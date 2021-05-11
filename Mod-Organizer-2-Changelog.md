@@ -22,23 +22,22 @@
 
 ### New Features
 
-Added basic support for Divinity: Original Sin (Enhanced Edition and Classic)
-Added basic support for Dragon's Dogma: Dark Arisen (thanks, EzioTheDeadPoet!)
-Added drop-down to "Visit Nexus" toolbar icon when multiple game downloads are supported
-Added ".ini" as a valid file extension for Bethesda game files
-Added dialogs and logs informing users that Microsoft Store and Gamepass games are not supported by Mod Organizer
+- Added basic support for Divinity: Original Sin (Enhanced Edition and Classic)
+- Added basic support for Dragon's Dogma: Dark Arisen (thanks, EzioTheDeadPoet!)
+- Added drop-down to "Visit Nexus" toolbar icon when multiple game downloads are supported
+- Added ".ini" as a valid file extension for Bethesda game files
+- Added dialogs and logs informing users that Microsoft Store and Gamepass games are not supported by Mod Organizer
 
 ### Bug Fixes
 
-USVFS: Fixed problems seen by those with Windows builds 21313 and up (only currently available with Windows Insider)
-We'd really appreciate feedback if you're on Windows Insider or if you suddenly start having problems
-Fixed "select" button in the profiles dialog not selecting a profile
-Fixed crash when opening mod information dialog for a mod that has been filtered out
-Reduced the log severity of a couple harmless failures (thanks, foresto!)
-Fixed tutorials for Bethesda games
-Fixed "." and ".." showing up as files in the mod installer
-Fixed downloading files that contain invalid Windows characters
-Pulled in fixes to the Paper Automata theme by 6788
+- USVFS: Fixed problems seen by those with Windows builds 21313 and up (only currently available with Windows Insider)
+- Fixed "select" button in the profiles dialog not selecting a profile
+- Fixed crash when opening mod information dialog for a mod that has been filtered out
+- Reduced the log severity of a couple harmless failures (thanks, foresto!)
+- Fixed tutorials for Bethesda games
+- Fixed "." and ".." showing up as files in the mod installer
+- Fixed downloading files that contain invalid Windows characters
+- Pulled in fixes to the Paper Automata theme by 6788
 
 ## v2.4.1
 
