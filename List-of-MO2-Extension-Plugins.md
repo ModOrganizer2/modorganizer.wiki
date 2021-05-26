@@ -125,3 +125,12 @@
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/47325
 
 
+## Kezyma's Root Builder
+
+* **Author Github**: Kezyma
+
+* **Author Discord**: Kezyma#7969
+
+* **Github**: https://github.com/Kezyma/Root-Builder
+
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/31720
