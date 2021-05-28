@@ -1,4 +1,4 @@
-The Settings window allows for changing settings related to Mod Organizer or the current instance. Most of the settings are saved per-instance in `ModOrganizer.ini`, but some are global and are saved in the Windows Credential Manager (such as the Nexus API key and the Steam password). The only setting saved in the Windows Registry is the last used instance name in `HKEY_CURRENT_USER\Software\Tannin\Mod Organizer`.
+The Settings window allows for changing settings related to Mod Organizer or the current instance. Most of the settings are saved per-instance in `ModOrganizer.ini`, but some are global and are saved in the Windows Credential Manager (such as the Nexus API key and the Steam password). The only setting saved in the Windows Registry is the last used instance name in `HKEY_CURRENT_USER\Software\Mod Organizer Team\Mod Organizer`.
 
 ## Table of contents
  - [General](#general)
