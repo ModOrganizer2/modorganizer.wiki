@@ -6,6 +6,7 @@
 * Help
   * [Troubleshooting](https://github.com/ModOrganizer2/modorganizer/wiki/Troubleshooting)
   * [Instances](https://github.com/ModOrganizer2/modorganizer/wiki/Instances)
+  * [Moving folders](Moving-things)
   * [Mod Information Window](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-information-window)
   * [Executables Window](https://github.com/ModOrganizer2/modorganizer/wiki/Executables-window)
   * [Settings Window](https://github.com/ModOrganizer2/modorganizer/wiki/Settings-window)
