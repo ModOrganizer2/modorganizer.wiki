@@ -134,3 +134,13 @@
 * **Github**: https://github.com/Kezyma/Root-Builder
 
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/31720
+
+## Broom - The Loose File Sweeper
+
+* **Author Github**: mihaifm
+
+* **Author Discord**: -
+
+* **Github**: https://github.com/mihaifm/broom
+
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/52097
