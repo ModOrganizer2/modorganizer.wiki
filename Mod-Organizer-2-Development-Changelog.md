@@ -6,7 +6,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 Improvements:
   - Fix download status ordering not ordering by newest files first.
   - Support Nexus file archiving change that caused a couple of bugs with the update check and download query.
-  - Added FaceGenData modlist filter and icon.
+  - Added FaceGenData modlist filter and content icon.
 
 Plugin interface:
   - Plugins can now access the virtual file tree using `virtualFileTree()`
