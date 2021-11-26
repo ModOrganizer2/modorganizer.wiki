@@ -2,6 +2,13 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 <br> _Older: [2.4.0](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog-2.4.0), [2.3.0](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog-2.3.0), [2.2.2](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog-2.2.2), [2.2.1 and before](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog-older)._
 
+## 2.4.3 alpha 4
+Improvements and Fixes:
+  - Fixes for parsing plugin names with periods in them (e.g, "foo2.0.esp"). 
+    - This seems to have been mostly harmless and mostly dealt with unmanaged mods.
+    - This should fix the dreaded "Trying to find file with no name" error log.
+  - Fixed GTA 3 plugin.
+
 ## 2.4.3 alpha 3
 Game Support:
   - Added support for detecting Origin games (see `GameOriginManifestIds` in game_da2.py`).
