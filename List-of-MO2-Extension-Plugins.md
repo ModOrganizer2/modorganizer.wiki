@@ -124,7 +124,6 @@
 
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/47325
 
-
 ## Kezyma's Root Builder
 
 * **Author Github**: Kezyma
@@ -134,6 +133,16 @@
 * **Github**: https://github.com/Kezyma/Root-Builder
 
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/31720
+
+## Kezyma's Reinstaller
+
+* **Author Github**: Kezyma
+
+* **Author Discord**: Kezyma#7969
+
+* **Github**: https://github.com/Kezyma/Reinstaller
+
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/59292
 
 ## Broom - The Loose File Sweeper
 
