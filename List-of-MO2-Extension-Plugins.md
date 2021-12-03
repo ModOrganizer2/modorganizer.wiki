@@ -153,3 +153,10 @@
 * **Github**: https://github.com/mihaifm/broom
 
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/52097
+
+## LOOT Warning Checker
+
+* **Author Github**: JonathanFeenstra
+* **Author Discord**: Jonathan#4250
+* **Github**: https://github.com/JonathanFeenstra/modorganizer-loot-warning-checker
+* **Nexus**:
