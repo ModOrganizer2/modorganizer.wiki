@@ -159,4 +159,4 @@
 * **Author Github**: JonathanFeenstra
 * **Author Discord**: Jonathan#4250
 * **Github**: https://github.com/JonathanFeenstra/modorganizer-loot-warning-checker
-* **Nexus**:
+* **Nexus**: https://www.nexusmods.com/site/mods/323
