@@ -127,31 +127,22 @@
 ## Kezyma's Root Builder
 
 * **Author Github**: Kezyma
-
 * **Author Discord**: Kezyma#7969
-
 * **Github**: https://github.com/Kezyma/ModOrganizer-Plugins
-
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/31720
 
 ## Kezyma's Reinstaller
 
 * **Author Github**: Kezyma
-
 * **Author Discord**: Kezyma#7969
-
 * **Github**: https://github.com/Kezyma/ModOrganizer-Plugins
-
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/59292
 
 ## Kezyma's Shortcutter
 
 * **Author Github**: Kezyma
-
 * **Author Discord**: Kezyma#7969
-
 * **Github**: https://github.com/Kezyma/ModOrganizer-Plugins
-
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/59827
 
 ## Broom - The Loose File Sweeper
