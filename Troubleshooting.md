@@ -184,9 +184,13 @@ The mod list contains a special mod called _Overwrite_. It contains any new file
 
 This _Overwrite_ pseudo-mod will always be at the end of the mod list, with the highest priority. It cannot be moved. Therefore, if the same file exists in a mod and in _overwrite_, the latter will always win and will always be used by the game. If the files in _overwrite_ are correct, the warning can be ignored. It is not an error. However, these files can also be moved to a new or existing mod to remove the warning and have more control on their priority.
 
+Since the overwrite mod is always enabled it means that its contents will still be there even if you switch profile, potentially adding files there that were generated for a different set of mods.
+
+If you already have files in overwrite when you generate new ones (like installing a mod from the in game manager), distinguishing which files are from the mod and which were already there can become difficult.
+
 There are several ways to handle files in _overwrite_:
 
-1) Leave the files there and ignore the warning. This is usually fine, but some mods may not work properly if some of their files are overridden.
+1) Leave the files there and ignore the warning. This can be fine, but some mods may not work properly if some of their files are overridden and new generated files will be hard to distinguish.
 
 2) Move all the files to a new mod. Right-click the _overwrite_ entry in the list, select "Create Mod..." and give it a name. All the files will be moved to that mod, which will appear at the end of the list, just above _overwrite_. The new mod is disabled by default and so should be activated to keep the files visible to the game.
 
