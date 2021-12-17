@@ -2,6 +2,15 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 <br> _Older: [2.4.0](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog-2.4.0), [2.3.0](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog-2.3.0), [2.2.2](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog-2.2.2), [2.2.1 and before](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog-older)._
 
+## 2.4.3 RC 1
+Improvements and Fixes:
+  - Fixed crash/freeze due to the personal information blocker from alpha 3.
+  - Fixed error when closing the profiles dialog with something other than the "select" button.
+  - Fixed issue running an executable when MO2 was in a folder with a space.
+
+Game Support:
+  - Added support for Vampire - The Masquerade: Bloodlines.
+
 ## 2.4.3 alpha 4
 Improvements and Fixes:
   - Fixes for parsing plugin names with periods in them (e.g, "foo2.0.esp"). 
