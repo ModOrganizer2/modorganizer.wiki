@@ -20,5 +20,6 @@
 ### Development:
  - [Building MO2](https://github.com/ModOrganizer2/mob)
  - [[Writing MO2 plugins|Writing-Mod-Organizer-Plugins]]
+ - [MO2 Plugins API and set up](https://www.modorganizer.org/python-plugins-doc/)
  - [[Debugging usvfs|Debugging-usvfs]]
  - [[Release procedure|Release-procedure]]
