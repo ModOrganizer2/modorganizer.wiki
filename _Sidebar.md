@@ -7,6 +7,7 @@
   * [Troubleshooting](https://github.com/ModOrganizer2/modorganizer/wiki/Troubleshooting)
   * [Instances](https://github.com/ModOrganizer2/modorganizer/wiki/Instances)
   * [Moving folders](Moving-things)
+  * [List of MO2 Shortcuts](List-of-MO2-Shortcuts)
   * [Mod Information Window](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-information-window)
   * [Executables Window](https://github.com/ModOrganizer2/modorganizer/wiki/Executables-window)
   * [Settings Window](https://github.com/ModOrganizer2/modorganizer/wiki/Settings-window)
