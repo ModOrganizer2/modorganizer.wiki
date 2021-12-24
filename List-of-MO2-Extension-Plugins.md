@@ -145,6 +145,27 @@
 * **Github**: https://github.com/Kezyma/ModOrganizer-Plugins
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/59827
 
+## Kezyma's Plugin Finder
+
+* **Author Github**: Kezyma
+* **Author Discord**: Kezyma#7969
+* **Github**: https://github.com/Kezyma/ModOrganizer-Plugins
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/59869
+
+## Kezyma's Curation Club
+
+* **Author Github**: Kezyma
+* **Author Discord**: Kezyma#7969
+* **Github**: https://github.com/Kezyma/ModOrganizer-Plugins
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/60552
+
+## Kezyma's Profile Sync
+
+* **Author Github**: Kezyma
+* **Author Discord**: Kezyma#7969
+* **Github**: https://github.com/Kezyma/ModOrganizer-Plugins
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/60690
+
 ## Broom - The Loose File Sweeper
 
 * **Author Github**: mihaifm
