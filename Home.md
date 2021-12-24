@@ -2,6 +2,7 @@
  - [[Supported Games|Game-Support]]
  - [[Instances]]
  - [[Moving Mod Organizer, instance folders, the game, etc.|Moving-things]]
+ - [[List of MO2 Shortcuts|List-of-MO2-Shortcuts]]
  - [[Troubleshooting]]
  - [[Running OBSE with MO2|Running-Oblivion-OBSE-with-MO2]]
  - [[Mod Managers Comparison|Mod Managers Comparison]]
