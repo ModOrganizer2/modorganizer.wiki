@@ -1,4 +1,5 @@
 ## Table of contents
+ - [v2.4.4](#v244)
  - [v2.4.3](#v243)
  - [v2.4.2](#v242)
  - [v2.4.1](#v241)
@@ -18,6 +19,10 @@
  - [v2.1.1](#v211)
  - [v2.1.0.1](#v2101)
  - [v2.1.0](#v210)
+
+## v2.4.4
+- Updated discord invite
+- Removed Mass Effect plugin
 
 ## v2.4.3
 ### New Features
