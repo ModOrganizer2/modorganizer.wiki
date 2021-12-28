@@ -179,6 +179,19 @@
 ## LOOT Warning Checker
 
 * **Author Github**: JonathanFeenstra
+
 * **Author Discord**: Jonathan#4250
+
 * **Github**: https://github.com/JonathanFeenstra/modorganizer-loot-warning-checker
+
 * **Nexus**: https://www.nexusmods.com/site/mods/323
+
+## LOOT Config Loader
+
+* **Author Github**: Exit-9B
+
+* **Author Discord**: Parapets#4018
+
+* **Github**: https://github.com/Exit-9B/LOOTConfigLoader
+
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/60864
