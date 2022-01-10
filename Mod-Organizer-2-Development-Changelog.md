@@ -4,6 +4,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 ### 2.5.0 alpha 2
 * Added "Platform" to recognized SkyrimSe mod folders for Skyrim Platform based mods.
+* 
 
 ### 2.5.0 alpha 1
  IMPORTANT
