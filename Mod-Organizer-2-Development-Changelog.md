@@ -2,11 +2,11 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 <br> _Older: [2.4.0](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog-2.4.0), [2.3.0](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog-2.3.0), [2.2.2](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog-2.2.2), [2.2.1 and before](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog-older)._
 
-### 2.5.0 alpha 2
+## 2.5.0 alpha 2
 * Added "Platform" to recognized SkyrimSe mod folders for Skyrim Platform based mods.
 * 
 
-### 2.5.0 alpha 1
+## 2.5.0 alpha 1
  IMPORTANT
 2.5 builds include a number of dependency updates, most notably a migration from Qt 5 to Qt 6 and Python 3.8 to 3.10. This means that these builds currently only support Windows 10 and above.
 
@@ -40,7 +40,7 @@ Fixes
 Improvements
 * Tweaked BAIN Wizard Installer layout for a larger preview image with a preserved aspect ratio
 
-### 2.5.0 dev build 4
+## 2.5.0 dev build 4
 * Only Windows 10/11 are supported. We'll be discussing this as we move further from Windows 7's EOL
 * This build includes translations as those need to be tested as well
 * Please read the previous builds, as there are still some relevant notes
@@ -55,7 +55,7 @@ Updates
   - Dialog fix
   - Vampire: Bloodlines game support
 
-### 2.5.0 dev build 3
+## 2.5.0 dev build 3
 * Only Windows 10/11 are supported. We'll be discussing this as we move further from Windows 7's EOL
 * This build includes translations as those need to be tested as well
 * The same general info from build 1 and 2 apply with the additional changes and fixes below:
@@ -70,7 +70,7 @@ Updates
  - Added time estimate
 * For devs: better inclusion of python source files in generated VS projects
 
-### 2.5.0 dev build 2
+## 2.5.0 dev build 2
 * Only Windows 10/11 are supported. We'll be discussing this as we move further from Windows 7's EOL
 * This build includes translations as those need to be tested as well
 * You can ignore the Python version warning, this will be fixed in the next build
@@ -90,7 +90,7 @@ Fixes
  - Includes error codes beyond the handful Qt supports
  - Fix up other minor errors causing console warnings
 
-### 2.5.0 dev build 1
+## 2.5.0 dev build 1
 * Only Windows 10/11 are supported. We'll be discussing this as we move further from the operating system's EOL.
 * The old DDS image support is broken, which means the "Images" tab in the Mod Info Dialog is empty most of the time. The DDS Preview plugin works fine, as it did not rely on native Qt image support.
 * Saved column states do not seem to transfer between Qt 5 and Qt 6, so they're going to get reset. Sorry. Maybe we can migrate the data somehow in the future.
