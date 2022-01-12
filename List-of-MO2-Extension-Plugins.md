@@ -67,6 +67,20 @@
 * **Github**: https://github.com/LostDragonist/MO2-Plugins
 * **Nexus**: https://www.nexusmods.com/site/mods/82
 
+## Mappings Dumper
+
+* **Author Github**: LostDragonist
+* **Author Discord**: LostDragonist#9700
+* **Github**: https://github.com/LostDragonist/MO2-Plugins
+* **Nexus**: https://www.nexusmods.com/site/mods/82
+
+## Requiem Redirector
+
+* **Author Github**: LostDragonist
+* **Author Discord**: LostDragonist#9700
+* **Github**: https://github.com/LostDragonist/MO2-Plugins
+* **Nexus**: https://www.nexusmods.com/site/mods/82
+
 
 ## Root Builder
 
