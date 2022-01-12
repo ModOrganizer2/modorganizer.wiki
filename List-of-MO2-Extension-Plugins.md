@@ -4,33 +4,24 @@
 ## Orphaned script extender save deleter plugin
 
 * **Author Github**: AnyOldName3
-
 * **Author Discord**: AnyOldName3#5223
-
 * **Github**: https://github.com/AnyOldName3/modorganizer-orphaned_script_extender_save_deleter
-
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/17082
 
 
 ## ModOrganizer-to-OpenMW
 
 * **Author Github**: AnyOldName3
-
 * **Author Discord**: AnyOldName3#5223
-
 * **Github**: https://github.com/AnyOldName3/ModOrganizer-to-OpenMW
-
 * **Nexus**: https://www.nexusmods.com/morrowind/mods/45642
 
 
 ## Merge Plugins Hide
 
 * **Author Github**: deorder
-
 * **Author Discord**: Deorder#9592
-
 * **Github**: https://github.com/deorder/mo2-plugins
-
 * **Nexus**: 
 
 
@@ -38,11 +29,8 @@
 ## Sync Mod Order
 
 * **Author Github**: deorder
-
 * **Author Discord**: Deorder#9592
-
 * **Github**: https://github.com/deorder/mo2-plugins
-
 * **Nexus**: 
 
 
@@ -50,11 +38,8 @@
 ## Conflict Deleter
 
 * **Author Github**: LostDragonist
-
 * **Author Discord**: LostDragonist#9700
-
 * **Github**: https://github.com/LostDragonist/MO2-Plugins
-
 * **Nexus**: https://www.nexusmods.com/site/mods/82
 
 
@@ -62,66 +47,48 @@
 ## Fix Game Registry Key
 
 * **Author Github**: LostDragonist
-
 * **Author Discord**: LostDragonist#9700
-
 * **Github**: https://github.com/LostDragonist/MO2-Plugins
-
 * **Nexus**: https://www.nexusmods.com/site/mods/82
 
 
 ## Game Redirector
 
 * **Author Github**: LostDragonist
-
 * **Author Discord**: LostDragonist#9700
-
 * **Github**: https://github.com/LostDragonist/MO2-Plugins
-
 * **Nexus**: https://www.nexusmods.com/site/mods/82
 
 
 ## LOOT Preventifier
 
 * **Author Github**: LostDragonist
-
 * **Author Discord**: LostDragonist#9700
-
 * **Github**: https://github.com/LostDragonist/MO2-Plugins
-
 * **Nexus**: https://www.nexusmods.com/site/mods/82
 
 
 ## Root Builder
 
 * **Author Github**: Vaneixus
-
 * **Author Discord**: VaneixusPrime#2718
-
 * **Github**: https://github.com/Vaneixus/modorganizer-rootbuilder
-
 * **Nexus**: https://www.nexusmods.com/fallout4/mods/43814
 
 
 ## Grass Precacher
 
 * **Author Github**: Al12rs
-
 * **Author Discord**: AL#1212
-
 * **Github**: https://github.com/Al12rs/modorganizer-GrassPrecacher
-
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/42161
 
 
 ## Sync Plugins with Mod Order
 
 * **Author Github**: Coldrifting
-
 * **Author Discord**: Coldrifting#2564
-
 * **Github**: https://github.com/coldrifting/ModOrganizer-PluginSync
-
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/47325
 
 ## Kezyma's Root Builder
@@ -169,29 +136,20 @@
 ## Broom - The Loose File Sweeper
 
 * **Author Github**: mihaifm
-
 * **Author Discord**: -
-
 * **Github**: https://github.com/mihaifm/broom
-
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/52097
 
 ## LOOT Warning Checker
 
 * **Author Github**: JonathanFeenstra
-
 * **Author Discord**: Jonathan#4250
-
 * **Github**: https://github.com/JonathanFeenstra/modorganizer-loot-warning-checker
-
 * **Nexus**: https://www.nexusmods.com/site/mods/323
 
 ## LOOT Config Loader
 
 * **Author Github**: Exit-9B
-
 * **Author Discord**: Parapets#4018
-
 * **Github**: https://github.com/Exit-9B/LOOTConfigLoader
-
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/60864
