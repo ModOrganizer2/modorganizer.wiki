@@ -6,4 +6,29 @@ Format:
 
 ### Shortcuts:
 
-* F5 (main window): Refresh all the mod files from disk, potentially updating conflict information or other things that might be out of date.
+* F5 (Main Window): Refresh all the mod files from disk, potentially updating conflict information or other things that might be out of date.
+
+* F2 (While a mod is highlighted): rename.
+
+* CTRL + Double LMB (While a mod is highlighted): Open mod in explorer.
+
+* Shift + Double LMB (While a mod is highlighted): Visit on nexus. If meta info doesn't contain a nexus link, custom URL will be used.
+
+* CTRL + E (Main Window): Open executables window.
+
+* CTRL + P (Main Window): Open profiles window.
+
+* CTRL + S (Main Window): Open settings window.
+
+* CTRL + A (Modlist or Plugins Tab): Select all mods/plugins.
+
+* ESC (While any window is open): Close window.
+
+* CTRL + M (Main Window): Manually install archive. (This directly opens the file explorer window)
+
+* Shift * Enter (While mod or separator is highlighted): Collapse separator.
+
+
+
+
+
