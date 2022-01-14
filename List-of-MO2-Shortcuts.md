@@ -26,4 +26,4 @@ Format:
 
 * CTRL + M (Main Window): Manually install archive. (This directly opens the file explorer window)
 
-* Shift * Enter (While mod or separator is highlighted): Collapse separator.
+* Shift + Enter (While mod or separator is highlighted): Collapse separator.
