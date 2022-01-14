@@ -14,6 +14,10 @@ Format:
 
 * Shift + Double LMB (While a mod is highlighted): Visit on nexus. If meta info doesn't contain a nexus link, custom URL will be used.
 
+* CTRL + Double LMB (While a plugin is highlighted): Reveal plugin in Explorer.
+
+* Shift + Double LMB (While a mod is highlighted): Open Information window of parent mod.
+
 * CTRL + E (Main Window): Open executables window.
 
 * CTRL + P (Main Window): Open profiles window.
@@ -27,3 +31,5 @@ Format:
 * CTRL + M (Main Window): Manually install archive. (This directly opens the file explorer window)
 
 * Shift + Enter (While mod or separator is highlighted): Collapse separator.
+
+* Left Alt (While selecting a separator): Select all mods contained in separator.
