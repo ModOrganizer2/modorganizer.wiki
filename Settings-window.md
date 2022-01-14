@@ -46,6 +46,9 @@ Mod Organizer will remember the size and position of most dialog windows it open
 #### Show confirmation when changing instance
 Unchecking this option will remove the confirmation window when changing instances. Mod Organizer will immediately restart and show the instance selection window.
 
+#### Show menubar when pressing Alt
+Unchecking this options will prevent the menubar on the top of the GUI from reappearing in case you have disabled it.
+
 #### Open previews on double-click
 Items can be double-clicked in various lists: in the Data tab as well as the Conflicts and Filetree tabs of the [[mod information window]]. If the file is an executable, it will be launched. If not, Mod Organizer can either open a Preview window if it's available (such as for `.txt` files) or open the file with the associated program. 
 
