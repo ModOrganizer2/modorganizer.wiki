@@ -34,4 +34,4 @@ Format:
 
 * Left Alt (While selecting a separator): Select all mods contained in separator.
 
-* DELETE (While a mod or separator is highlighted): Delete mod. (This opens the confirmation prompt)
+* DELETE (While a mod or separator is highlighted): Delete mod/separator. (This opens the confirmation prompt)
