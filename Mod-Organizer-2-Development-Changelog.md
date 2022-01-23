@@ -9,6 +9,7 @@ Fixes:
 
 Improvements:
 * Plugins in all Bethesda games will more rigorously follow plugin rules. Masters will be up top, normal plugins will be down below. Plugins must be loaded after their masters. These rules should be enforced all the time now instead of just when changing something in the plugin list.
+* Fallout NV now recognizes .NAM files and will set DLC as force-loaded when present.
 
 ## 2.5.0 alpha 2
 * Added "Platform" to recognized SkyrimSe mod folders for Skyrim Platform based mods.
