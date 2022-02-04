@@ -7,7 +7,7 @@
 
 **Note: This only applies to new Oblivion instances created with these versions. If you have an old Oblivion version and have updated MO2, you might need the older set of instructions.**
 
-1. Download OBSE from the official website https://obse.silverlock.org/ , you will ONLY need these files:
+1. Download xOBSE from the official website https://github.com/llde/xOBSE , you will ONLY need these files:
   
     * `obse_1_2_416.dll`
 
