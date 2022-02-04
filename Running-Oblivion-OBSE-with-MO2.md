@@ -40,7 +40,7 @@
 
 <summary>v2.1.7 to v2.4.2</summary>
 
-1. Download OBSE from the official website https://obse.silverlock.org/ , you will ONLY need these files:
+1. Download xOBSE from the official website https://github.com/llde/xOBSE , you will ONLY need these files:
   
     * `obse_1_2_416.dll`
 
