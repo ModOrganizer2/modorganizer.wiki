@@ -29,6 +29,7 @@ The following games have [basic support](#full-and-basic-support) from MO2:
   - Stardew Valley
   - The Binding of Isaac: Rebirth
   - The Witcher 3: Wild Hunt
+  - Valheim
   - Zeus and Poseidon
 
 ### Oblivion
