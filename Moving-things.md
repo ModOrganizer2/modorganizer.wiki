@@ -18,12 +18,13 @@ Before starting:
 
 The paths to the various folders used by Mod Organizer can be changed in the Settings, in the Paths tab.
 
-1) Go in the Settings, Paths tab.
-2) Change the location of the folder that needs to be moved.
-3) Exit Mod Organizer.
-4) Use Windows Explorer to move the content of the old folder into the new location.
-5) Start Mod Organizer.
+1) Close MO2.
+2) Use Windows Explorer to copy the content of the old folder into the new location.
+3) Start Mod Organizer.
+4) Go in the Settings, Paths tab.
+5) Change the location of the folder that needs to be moved.
 6) Restore your mod and load orders if necessary.
+7) Delete the contents of the old folders.
 
 ---
 
