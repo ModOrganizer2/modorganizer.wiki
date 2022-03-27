@@ -6,7 +6,7 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 Fixes and improvements: 
 * Modify username censoring to only censor directories (/USERNAME or \\USERNAME).
 * Consider .esm files to be ESM flagged by default (and some misc. fixes related to that).
-* PluginList API: Deprecate IsMaster, replaced with IsMasterFile/IsMasterFlagged/IsLightFile/IsLightFlagged.
+* PluginList API: Deprecate IsMaster, replaced with HasMasterExtension/HasLightExtension/IsMasterFlagged/IsLightFlagged.
 * Fix category ID for default category "Tattoos" (conflicted with "Voice" category).
 * Fallout NV/TTW: Removed "NetScriptFramework" as a valid folder and added "config" as a valid folder.
 * Fallout 4: Removed "NetScriptFramework" as a valid folder and added "csg" and "cdx" as valid file extensions.
