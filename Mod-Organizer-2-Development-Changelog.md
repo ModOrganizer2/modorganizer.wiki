@@ -12,6 +12,7 @@ Fixes and improvements:
 * Fallout 4: Removed "NetScriptFramework" as a valid folder and added "csg" and "cdx" as valid file extensions.
 * Valheim: Fix Bepinex installation.
 * Skyrim SE: Added "grass" as a valid folder.
+* BAIN Wizard installer: Fixed issues with case-sensitive string comparisons.
 
 New features:
 * Added basic game support for Yu-Gi-Oh!: Master Duel, Train Simulator, Vakyria Chronicles, and Sims 4.
