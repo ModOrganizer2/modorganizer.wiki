@@ -2,6 +2,23 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 <br> _Older: [2.4.0](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog-2.4.0), [2.3.0](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog-2.3.0), [2.2.2](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog-2.2.2), [2.2.1 and before](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog-older)._
 
+## 2.4.5 alpha 3
+Fixes and improvements: 
+* Modify username censoring to only censor directories (/USERNAME or \\USERNAME).
+* Consider .esm files to be ESM flagged by default (and some misc. fixes related to that).
+* PluginList API: Deprecate IsMaster, replaced with IsMasterFile/IsMasterFlagged/IsLightFile/IsLightFlagged.
+* Fix category ID for default category "Tattoos" (conflicted with "Voice" category).
+* Fallout NV/TTW: Removed "NetScriptFramework" as a valid folder and added "config" as a valid folder.
+* Fallout 4: Removed "NetScriptFramework" as a valid folder and added "csg" and "cdx" as valid file extensions.
+* Valheim: Fix Bepinex installation.
+* Skyrim SE: Added "grass" as a valid folder.
+
+New features:
+* Added basic game support for Yu-Gi-Oh!: Master Duel, Train Simulator, Vakyria Chronicles, and Sims 4.
+
+Removed features:
+* Removed ability to use an external Python installation. There was really no reason to do this and removing this should fix some problems users run into.
+
 ## 2.4.5 alpha 1
 Fixes:
 * Fixed an instance of the plugin list getting reordered when MO2 closes, crashes, or otherwise quits when an application is launched. This mostly affects older games like Fallout NV and Oblivion.
