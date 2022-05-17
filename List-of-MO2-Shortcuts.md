@@ -16,7 +16,7 @@ Format:
 
 * CTRL + Double LMB (While a plugin is highlighted): Reveal plugin in Explorer.
 
-* Shift + Double LMB (While a mod is highlighted): Open Information window of parent mod.
+* Shift + Double LMB (While a plugin is highlighted): Open Information window of parent mod.
 
 * CTRL + E (Main Window): Open executables window.
 
