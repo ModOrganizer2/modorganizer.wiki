@@ -26,6 +26,8 @@ Format:
 
 * CTRL + A (Modlist or Plugins Tab): Select all mods/plugins.
 
+* CTRL + F (Modlist or Plugins Tab): Bring focus and cursor to the filter box at the bottom right of the list.
+
 * ESC (While any window is open): Close window.
 
 * CTRL + M (Main Window): Manually install archive. (This directly opens the file explorer window)
