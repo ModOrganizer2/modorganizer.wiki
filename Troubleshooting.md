@@ -13,6 +13,8 @@ Before assuming this is a problem with MO2 please make sure to:
 <p>Note: If you see this without clicking on something, this page does not support your browser.  Chrome or Firefox is recommended.</p>
 </details>
 
+For other games (with basic support), check the [basic_games wiki](../../../modorganizer-basic_games/wiki), too.
+
 ## List of possible issues
 
 <details><summary>Form 43 warning</summary><p>
