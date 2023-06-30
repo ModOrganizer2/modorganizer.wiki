@@ -189,3 +189,9 @@
 * **Github**: https://github.com/Ryan-rsm-McKenzie/mo2-bsa-extractor-new
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/92044
 
+## Archive Compatibility Checker
+* **Author Github**: Ryan-rsm-McKenzie
+* **Author Discord**: -
+* **Github**: https://github.com/Ryan-rsm-McKenzie/modorganizer-archive_compatibility_checker
+* **Nexus**: -
+
