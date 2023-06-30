@@ -1,7 +1,7 @@
 ### Feel free to edit and add your plugin to the list:
 
 
-## Orphaned script extender save deleter plugin
+## ~Orphaned script extender save deleter plugin~ [Deprecated]
 
 * **Author Github**: AnyOldName3
 * **Author Discord**: AnyOldName3#5223
