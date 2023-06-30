@@ -175,6 +175,13 @@
 * **Github**: https://github.com/Exit-9B/modorganizer-preview_nif
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/69813
 
+## Crash Log Tools
+
+* **Author Github**: Exit-9B
+* **Author Discord**: Parapets#4018
+* **Github**: https://github.com/Exit-9B/ModOrganizer-CrashLogTools
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/66743
+
 ## BSA Extractor 2
 
 * **Author Github**: Ryan-rsm-McKenzie
@@ -182,9 +189,3 @@
 * **Github**: https://github.com/Ryan-rsm-McKenzie/mo2-bsa-extractor-new
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/92044
 
-## Crash Log Tools
-
-* **Author Github**: Exit-9B
-* **Author Discord**: Parapets#4018
-* **Github**: https://github.com/Exit-9B/ModOrganizer-CrashLogTools
-* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/66743
