@@ -4,7 +4,7 @@
 ## ~Orphaned script extender save deleter plugin~ [Deprecated]
 
 * **Author Github**: AnyOldName3
-* **Author Discord**: AnyOldName3#5223
+* **Author Discord**: anyoldname3
 * **Github**: https://github.com/AnyOldName3/modorganizer-orphaned_script_extender_save_deleter
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/17082
 
@@ -12,7 +12,7 @@
 ## ModOrganizer-to-OpenMW
 
 * **Author Github**: AnyOldName3
-* **Author Discord**: AnyOldName3#5223
+* **Author Discord**: anyoldname3
 * **Github**: https://github.com/AnyOldName3/ModOrganizer-to-OpenMW
 * **Nexus**: https://www.nexusmods.com/morrowind/mods/45642
 
@@ -20,7 +20,7 @@
 ## Merge Plugins Hide
 
 * **Author Github**: deorder
-* **Author Discord**: Deorder#9592
+* **Author Discord**: deorder
 * **Github**: https://github.com/deorder/mo2-plugins
 * **Nexus**: 
 
@@ -29,7 +29,7 @@
 ## Sync Mod Order
 
 * **Author Github**: deorder
-* **Author Discord**: Deorder#9592
+* **Author Discord**: deorder
 * **Github**: https://github.com/deorder/mo2-plugins
 * **Nexus**: 
 
@@ -85,7 +85,7 @@
 ## Root Builder
 
 * **Author Github**: Vaneixus
-* **Author Discord**: VaneixusPrime#2718
+* **Author Discord**: vaneixusprime
 * **Github**: https://github.com/Vaneixus/modorganizer-rootbuilder
 * **Nexus**: https://www.nexusmods.com/fallout4/mods/43814
 
@@ -93,7 +93,7 @@
 ## Grass Precacher
 
 * **Author Github**: Al12rs
-* **Author Discord**: AL#1212
+* **Author Discord**: al12rs
 * **Github**: https://github.com/Al12rs/modorganizer-GrassPrecacher
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/42161
 
@@ -101,49 +101,49 @@
 ## Sync Plugins with Mod Order
 
 * **Author Github**: Coldrifting
-* **Author Discord**: Coldrifting#2564
+* **Author Discord**: coldrifting
 * **Github**: https://github.com/coldrifting/ModOrganizer-PluginSync
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/47325
 
 ## Kezyma's Root Builder
 
 * **Author Github**: Kezyma
-* **Author Discord**: Kezyma#7969
+* **Author Discord**: kezyma
 * **Github**: https://github.com/Kezyma/ModOrganizer-Plugins
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/31720
 
 ## Kezyma's Reinstaller
 
 * **Author Github**: Kezyma
-* **Author Discord**: Kezyma#7969
+* **Author Discord**: kezyma
 * **Github**: https://github.com/Kezyma/ModOrganizer-Plugins
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/59292
 
 ## Kezyma's Shortcutter
 
 * **Author Github**: Kezyma
-* **Author Discord**: Kezyma#7969
+* **Author Discord**: kezyma
 * **Github**: https://github.com/Kezyma/ModOrganizer-Plugins
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/59827
 
 ## Kezyma's Plugin Finder
 
 * **Author Github**: Kezyma
-* **Author Discord**: Kezyma#7969
+* **Author Discord**: kezyma
 * **Github**: https://github.com/Kezyma/ModOrganizer-Plugins
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/59869
 
 ## Kezyma's Curation Club
 
 * **Author Github**: Kezyma
-* **Author Discord**: Kezyma#7969
+* **Author Discord**: kezyma
 * **Github**: https://github.com/Kezyma/ModOrganizer-Plugins
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/60552
 
 ## Kezyma's Profile Sync
 
 * **Author Github**: Kezyma
-* **Author Discord**: Kezyma#7969
+* **Author Discord**: kezyma
 * **Github**: https://github.com/Kezyma/ModOrganizer-Plugins
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/60690
 
@@ -157,28 +157,28 @@
 ## LOOT Warning Checker
 
 * **Author Github**: JonathanFeenstra
-* **Author Discord**: Jonathan#4250
+* **Author Discord**: feenstra
 * **Github**: https://github.com/JonathanFeenstra/modorganizer-loot-warning-checker
 * **Nexus**: https://www.nexusmods.com/site/mods/323
 
 ## LOOT Config Loader
 
 * **Author Github**: Exit-9B
-* **Author Discord**: Parapets#4018
+* **Author Discord**: parapets
 * **Github**: https://github.com/Exit-9B/LOOTConfigLoader
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/60864
 
 ## NIF Preview (3D Model Viewer)
 
 * **Author Github**: Exit-9B
-* **Author Discord**: Parapets#4018
+* **Author Discord**: parapets
 * **Github**: https://github.com/Exit-9B/modorganizer-preview_nif
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/69813
 
 ## Crash Log Tools
 
 * **Author Github**: Exit-9B
-* **Author Discord**: Parapets#4018
+* **Author Discord**: parapets
 * **Github**: https://github.com/Exit-9B/ModOrganizer-CrashLogTools
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/66743
 
