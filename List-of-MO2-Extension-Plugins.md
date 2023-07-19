@@ -199,5 +199,5 @@
 
 * **Author Github**: ForgottenGlory
 * **Author Discord**: forgottenglory
-* **Github**: -
+* **Github**: https://github.com/ForgottenGlory/mo2-master-order-checker
 * **Nexus**: https://www.nexusmods.com/site/mods/608
