@@ -195,3 +195,9 @@
 * **Github**: https://github.com/Ryan-rsm-McKenzie/modorganizer-archive_compatibility_checker
 * **Nexus**: -
 
+## MO2 Load Order Checker
+
+* **Author Github**: ForgottenGlory
+* **Author Discord**: forgottenglory
+* **Github**: -
+* **Nexus**: https://www.nexusmods.com/site/mods/608
