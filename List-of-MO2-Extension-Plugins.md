@@ -1,13 +1,11 @@
 ### Feel free to edit and add your plugin to the list:
 
-
 ## ~Orphaned script extender save deleter plugin~ [Deprecated]
 
 * **Author GitHub**: AnyOldName3
 * **Author Discord**: anyoldname3
 * **GitHub**: https://github.com/AnyOldName3/modorganizer-orphaned_script_extender_save_deleter
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/17082
-
 
 ## ModOrganizer-to-OpenMW
 
@@ -16,15 +14,12 @@
 * **GitHub**: https://github.com/AnyOldName3/ModOrganizer-to-OpenMW
 * **Nexus**: https://www.nexusmods.com/morrowind/mods/45642
 
-
 ## Merge Plugins Hide
 
 * **Author GitHub**: deorder
 * **Author Discord**: deorder
 * **GitHub**: https://github.com/deorder/mo2-plugins
 * **Nexus**: 
-
-
 
 ## Sync Mod Order
 
@@ -33,16 +28,12 @@
 * **GitHub**: https://github.com/deorder/mo2-plugins
 * **Nexus**: 
 
-
-
 ## Conflict Deleter
 
 * **Author GitHub**: LostDragonist
 * **Author Discord**: LostDragonist#9700
 * **Github**: https://github.com/LostDragonist/MO2-Plugins
 * **Nexus**: https://www.nexusmods.com/site/mods/82
-
-
 
 ## Fix Game Registry Key
 
@@ -51,14 +42,12 @@
 * **GitHub**: https://github.com/LostDragonist/MO2-Plugins
 * **Nexus**: https://www.nexusmods.com/site/mods/82
 
-
 ## Game Redirector
 
 * **Author GitHub**: LostDragonist
 * **Author Discord**: LostDragonist#9700
 * **GitHub**: https://github.com/LostDragonist/MO2-Plugins
 * **Nexus**: https://www.nexusmods.com/site/mods/82
-
 
 ## LOOT Preventifier
 
@@ -81,7 +70,6 @@
 * **GitHub**: https://github.com/LostDragonist/MO2-Plugins
 * **Nexus**: https://www.nexusmods.com/site/mods/82
 
-
 ## Root Builder
 
 * **Author GitHub**: Vaneixus
@@ -96,7 +84,6 @@
 * **Author Discord**: al12rs
 * **GitHub**: https://github.com/Al12rs/modorganizer-GrassPrecacher
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/42161
-
 
 ## Sync Plugins with Mod Order
 
@@ -185,13 +172,14 @@
 ## BSA Extractor 2
 
 * **Author GitHub**: Ryan-rsm-McKenzie
-* **Author Discord**: -
+* **Author Discord**: get.like.ryan
 * **GitHub**: https://github.com/Ryan-rsm-McKenzie/mo2-bsa-extractor-new
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/92044
 
 ## Archive Compatibility Checker
+
 * **Author GitHub**: Ryan-rsm-McKenzie
-* **Author Discord**: -
+* **Author Discord**: get.like.ryan
 * **GitHub**: https://github.com/Ryan-rsm-McKenzie/modorganizer-archive_compatibility_checker
 * **Nexus**: -
 
@@ -201,3 +189,10 @@
 * **Author Discord**: forgottenglory
 * **GitHub**: https://github.com/ForgottenGlory/mo2-master-order-checker
 * **Nexus**: https://www.nexusmods.com/site/mods/608
+
+## Nexus Collections Downloader
+
+* **Author GitHub**: kdlancer
+* **Author Discord**: kojillama
+* **GitHub**: -
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/96964
