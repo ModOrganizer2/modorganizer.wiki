@@ -141,6 +141,13 @@
 * **GitHub**: https://github.com/mihaifm/broom
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/52097
 
+## Auto-Activator
+
+* **Author GitHub**: JonathanFeenstra
+* **Author Discord**: feenstra
+* **GitHub**: https://github.com/JonathanFeenstra/modorganizer-auto-activator
+* **Nexus**: https://www.nexusmods.com/site/mods/648
+
 ## LOOT Warning Checker
 
 * **Author GitHub**: JonathanFeenstra
