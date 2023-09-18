@@ -203,3 +203,10 @@
 * **Author Discord**: kojillama
 * **GitHub**: -
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/96964
+
+## Load Order Library MO2 Plugin
+
+* **Author GitHub**: phinocio
+* **Author Discord**: phinocio
+* **GitHub**: https://github.com/phinocio/loadorderlibrary-mo2-plugin
+* **Nexus**: https://www.nexusmods.com/site/mods/652
