@@ -217,3 +217,10 @@
 * **Author Discord**: phinocio
 * **GitHub**: https://github.com/phinocio/loadorderlibrary-mo2-plugin
 * **Nexus**: https://www.nexusmods.com/site/mods/652
+
+## Batch Plugin Cleaner
+
+* **Author GitHub**: bluebuiy
+* **Author Discord**:
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/59598
