@@ -231,3 +231,10 @@
 * **Author Discord**: sosorinai
 * **GitHub**: https://github.com/ssauermann/mo2-plugins
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/47791
+
+## Wabbajack NoDelete Automatic Indexer
+
+* **Author GitHub**:
+* **Author Discord**: alfthebigheaded
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/site/mods/669
