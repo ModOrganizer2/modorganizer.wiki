@@ -134,6 +134,13 @@
 * **GitHub**: https://github.com/Kezyma/ModOrganizer-Plugins
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/60690
 
+## Kezyma's OpenMW Player
+
+* **Author GitHub**: Kezyma
+* **Author Discord**: kezyma
+* **GitHub**: https://github.com/Kezyma/ModOrganizer-Plugins
+* **Nexus**: https://www.nexusmods.com/morrowind/mods/52345
+
 ## Broom - The Loose File Sweeper
 
 * **Author GitHub**: mihaifm
