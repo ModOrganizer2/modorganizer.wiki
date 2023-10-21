@@ -224,3 +224,10 @@
 * **Author Discord**:
 * **GitHub**:
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/59598
+
+## Prepare Merge
+
+* **Author GitHub**: ssauermann
+* **Author Discord**: sosorinai
+* **GitHub**: https://github.com/ssauermann/mo2-plugins
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/47791
