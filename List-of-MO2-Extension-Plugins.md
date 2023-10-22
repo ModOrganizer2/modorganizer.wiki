@@ -238,3 +238,10 @@
 * **Author Discord**: alfthebigheaded
 * **GitHub**:
 * **Nexus**: https://www.nexusmods.com/site/mods/669
+
+## MO2 Audio Player
+
+* **Author GitHub**:
+* **Author Discord**: souvikhazra
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/101872
