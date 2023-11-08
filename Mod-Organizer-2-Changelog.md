@@ -73,8 +73,6 @@ Starfield has full support with some general caveats. This includes save parsing
 * EPIC Games / GOG Support
 * Updated mod directories
 * Extended INI parsing
-##### Fallout 76
-* Add support
 ##### Oblivion / Morrowind
 * Do not create loadorder.txt in profile
 ##### Enderal / SE
