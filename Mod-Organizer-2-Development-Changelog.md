@@ -2,6 +2,172 @@ _See [Mod Organizer 2 Changelog](https://github.com/Modorganizer2/modorganizer/w
 
 <br> _Older: [2.4.0](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog-2.4.0), [2.3.0](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog-2.3.0), [2.2.2](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog-2.2.2), [2.2.1 and before](https://github.com/ModOrganizer2/modorganizer/wiki/Mod-Organizer-2-Development-Changelog-older)._
 
+## 2.5.0 beta 15
+* Starfield
+  - Plugin management is now enabled by default (you still need to have the plugins.txt enabler installed)
+  - Fixes to archive parsing (should now properly show archives enabled in the INI settings)
+* Allow toggling of whitespace in text editor
+* Fix for Morrowind dummy plugin detection
+* Updates for plugin display
+  - Only master plugins are bolded
+  - Only light plugins are italicized
+* Don't pack bk2 videos in archives (bsa packer)
+* Revert most of the download list changes for now
+
+## 2.5.0 beta 14
+* Added diagnoses to Starfield
+  - Detections for improper plugin management setup
+  - Warnings for various plugin types
+  - Togglable in the settings
+* Add 'geometries' and 'video' to supported mod directories and content types
+* Updated libloot to 0.22.1
+* Revamped download code (SaltyTrout)
+  - Removed reliance on dynamic IDs
+  - Additional changes to mitigate errors
+* Cyberpunk 2077 support (ZashIn)
+* Updated display for dummy (recordless) plugin files
+* Overlay plugin type revisions
+* BSA Packer will now use ESL files for Starfield dummy plugins
+
+## 2.5.0 beta 13
+### Starfield
+* Fix issue with 'enabled' core plugins when management is disabled
+* Add 'geometries' content type
+* Add LOOT to default executables (0.22.0)
+* Overlay plugin type flag has improved display
+### BSA (BA2) improvements
+* Fixed BSA preview
+* Fixed BSA packer
+* Initial Starfield support for both
+### Other
+* Added potential translation support for tutorial names (and some other fixes)
+* Probably final GOG/EGS support for FNV / TTW
+* BasicLocalSavegames added to basic_games for improved save display (ZashIn)
+
+## 2.5.0 beta 12
+### Starfield:
+* Changing plugin management should now automatically update the plugin display
+* (lib)LOOT 0.22.0 with Starfield support
+* Adds 'sort' button functionality
+  - Requires plugin management to be enabled (and no sTestFile entries)
+  - Fix for empty plugins.txt warning message
+* Fix plugin index handling with 'overwrite'-flagged plugins
+* Added support for force-enabled (but not loaded) plugins (BlueprintShips-Starfield.esm)
+
+### Other
+* EGS (and GOG) support for New Vegas should now be complete
+* Refresh updates (Holt59)
+* Better performance / function
+  - Launch arguments are now included and can be picked up by plugins
+  - Updated discord links
+* Updated translations
+
+## 2.5.0 beta 11
+* MO2 plugin settings for Starfield has a new option to enable the plugin management tab
+  - This is for use with [Plugins.txt Enabler](https://www.nexusmods.com/starfield/mods/4157)
+  - This will not work without the above SFSE plugin
+  - This is incompatible with sTestFile# settings, which must be removed for plugins.txt to load
+* Starfield plugin management being disabled now fully disables plugins.txt
+  - No writes
+  - No virtualization
+* Reworked save parsing for Starfield to reduce the time spent decompressing the data
+* Potential fix for the "failed to communicate with running process" error after downloading from Nexus
+* Added Starfield theme by Trosski
+* Potential EGS support for New Vegas
+* Tutorial updates
+  - General refresh of tutorials to make them more up-to-date and clear
+  - It is now possible to exit tutorials early
+
+## 2.5.0 beta 10
+### Category Revamp
+* Fix for hidden downloads not applying nexus categories
+* Nexus category is now saved to the mod info and will take priority over downloads when remapping categories
+* Nexus category ID is visible and editable in the mod info dialog Nexus tab
+* Several dialogs have had tweaks for clarity
+* Import nexus category dialog (merge, replace, optionally assign mappings)
+
+### Other
+* Sorting updates
+* Disabled for Starfield
+* Added for Enderal(SE) and Nehrim
+* Fix for registry entry lookups
+* Showing whitespace characters in INI editor
+* Reverted download changes from beta 9 but applied certain race condition fixes which will hopefully help eliminate 'missing index' errors
+
+## 2.5.0 beta 8
+### The return of the revamped category system
+* Categories can be imported from Nexus
+* New and old instances should get a prompt to update / import Nexus categories
+* The category editor now has an interface to fetch and assign Nexus categories to MO2 categories
+* These mappings can be optionally auto-assigned by the right-click menu or through the modlist dropdown menu
+* If you try to install a mod without a Nexus mapping set up, you will be prompted to update the mappings, proceed anyway, or disable mappings
+* You can disable automatic Nexus mappings in the settings pane
+### Other
+* Fix for being unable to check plugins in every game
+* GOG support for Enderal SE
+* Save parsing for Sword & Sorcery
+* LOOT integration updated to 0.21
+* Potentially supports Enderal SE, Nehrim and Enderal to come
+* Downloads will now pause if your internet connection is disrupted (@SaltyTrout)
+* New schema handling to allow MO2 to download direct file links (@Eddoursul (Enderal SE))
+
+## 2.5.0 beta 7
+* No longer create or manage the Starfield.ini in the My Games directory (this file can be deleted, it is not used)
+* Fix a memory leak in the BA2 archive unpacking code
+* No longer allow changing the active state of force enabled / disabled plugins via the context menu
+* Some possible fixes for various basic_games games
+
+*Known bug*:
+* You are currently unable to activate plugins for any game by clicking the checkbox. You can do so with the context menu.
+
+## 2.5.0 beta 6
+* Added default profile config options during instance creation
+  - Old profiles should remain with the old settings
+  - The default selections are currently just archive invalidation
+* Fixes for parsing the core archives for Starfield
+* Display updates for the plugin list
+* Additional crash fixes for the basic games EA Games game search script
+* Installer will remove old QtQuick directory and clean the new qml directory
+
+## 2.5.0 beta 5
+* Running Qt 6.5.0 for dependency updates
+  - Styles mostly work
+  - Please check multi-monitor context menus and high-DPI displays
+* Upgraded to Python 3.11
+* Complete BA2 v2 and v3 support (file parsing and extraction)
+* Now displays when plugins are activated in the StarfieldCustom.ini
+  - Should update on a refresh
+  - Attempts to display actual load order
+  - GUI plugin management is disabled until BGS enables the Plugins.txt file
+
+## 2.5.0 beta 4
+* Fix for the EA Games basic_games missing directory error
+* Fixed parsing UTF strings in save games
+* Updates to the zlib save extractor to fully unpack the data (not strictly necessary but good to have just in case)
+* Changed save game datetime display to show the local time (instead of UTC)
+
+## 2.5.0 beta 3
+### Starfield
+* Fix the core plugin load order
+* No longer revert archive invalidation INI settings if the 'automatic archive invalidation' setting is off
+* Add additional support for new / modified plugin flag types
+* Ensure My Games Data exists
+
+## 2.5.0 beta 2
+### Starfield
+* Fix for game location detection
+* Virtualizing both Data locations to deal with things like SFSE
+* Archive invalidation (automatic INI updates required for some mods)
+* Pulled in other MO2 updates missing in beta 1
+
+## 2.5.0 beta 1
+This build includes preliminary Starfield support. It uses the My Games directory as the primary mod Data directory. It is able to parse the contents of the game's Data directory in order to display the core plugins and archives in the directory structure.
+
+This support includes:
+* Parsing of save files to display save data
+* Basic plugin and archive data parsing (somewhat untested)
+* SFSE detection
+
 ## 2.4.5 alpha 3
 Fixes and improvements: 
 * Modify username censoring to only censor directories (/USERNAME or \\USERNAME).
