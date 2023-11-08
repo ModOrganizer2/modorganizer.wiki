@@ -185,7 +185,7 @@ Thanks to all contributors!
 * BSA Packer now shows a progress dialog during packing and will correctly skip empty archives for FO4 and Starfield
 
 #### Dependency Updates
-Due to updating to Qt 6 and Python 3.11, MO2 now requires Windows 10.
+Due to updating to Qt 6 and Python 3.11, MO2 now requires Windows 10 1809+ or Windows 11.
 
 * Qt 5.15.2 -> 6.5.0
 * Python 3.8.7 -> 3.11.5
