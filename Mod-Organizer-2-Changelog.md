@@ -37,9 +37,6 @@ Python and Qt have both been updated to newer versions and Boost Python has been
 #### Basic Games
 The basic games game support plugin system has had multiple updates to add and improve support for various game platforms, including EA Games, EPIC Games, and more. There are new utilities you can use to build more robust game plugin support with Python.
 
-#### Plugin Structure
-Plugins can be loaded both as python scripts and as modules (directories containing python scripts). This should better support complex Python plugins while reducing clutter in the plugins directory.
-
 ### Game Support
 #### Starfield
 Starfield has full support with some general caveats. This includes save parsing, archive extraction and packing, plugin management, automatic archive invalidation, INI-enabled plugin and archive detection. This support virtualizes both the My Games Data directory **and** the game Data directory. This provides maximum mod support with minimal work needed by the end user. MO2 will create the Data directory in My Games, but due to the nature of the virtual filesystem, no files will actually we written to or read from this directory. This also allows SFSE plugins to be correctly loaded from the game Data directory.
