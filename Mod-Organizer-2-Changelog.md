@@ -85,51 +85,21 @@ Fairly robust Cyperpunk support has been added by ZashIn. This can be somewhat c
 Thanks to all contributors!
 
 ##### New
-* Black & White 2
-* Blade & Sorcery
 * Control
-* Daggerfall Unity
-* Dark Souls
-* Dragon Age: Origins
-* Dragon Age 2
-* Divinity: Original Sin
-* Dragon's Dogma: Dark Arisen
-* Grand Theft Auto III - Definitive Edition
-* Grand Theft Auto: San Andreas - Definitive Edition
-* Grand Theft Auto: Vice City - Definitive Edition
-* Kerbal Space Program
-* Kingdom Come Deliverance
+* Yu-Gi-Oh! Master Duel
 * Monster Hunter: Rise
-* Monster Hunter: World
-* Microsoft Flight Simulator 2020
-* NieR: Automata
-* No Man's Sky
 * Sekiro: Shadows Die Twice
 * The Sims 4
-* STAR WARS: Empire at War
-* Starsector
-* Subnautica
-* Subnautica: Below Zero
 * Train Simulator 20xx
-* Valheim
 * Valkyria Chronicles
-* Vampire - The Masquerade: Bloodlines
-* The Witcher: Enhanced Edition
-* X-Plane 11
-* Yu-Gi-Oh! Master Duel
 
 ##### Updated
-* Binding of Isaac
-* Dark Messiah of Might and Magic
-* Darkest Dungeon
-* Dungeon Siege 2
-* Mass Effect: Legendary Edition
-* Mirror's Edge
-* Mount & Blade 2
-* STALKER Anomaly
-* Stardew Valley
-* The Witcher 3
-* Zeus and Poseidon
+* Black & White 2
+* Blade & Sorcery
+* Subnautica
+* Subnautica: Below Zero
+* Valheim
+* Vampire - The Masquerade: Bloodlines
 
 #### Technical Updates
 ##### MO2 Plugins
