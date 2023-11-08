@@ -1,5 +1,5 @@
 ## Table of contents
- - [v2.5.0rc1](#v250rc1)
+ - [v2.5.0](#v250)
  - [v2.4.4](#v244)
  - [v2.4.3](#v243)
  - [v2.4.2](#v242)
@@ -21,7 +21,7 @@
  - [v2.1.0.1](#v2101)
  - [v2.1.0](#v210)
 
-## v2.5.0rc1
+## v2.5.0
 ### Category Revamp
 The default categories and Nexus category mappings are no longer hard-coded. When you create a new instance or load an older instance, you will be prompted to import and map the Nexus categories. You should be able to preserve your old categories if you had custom categories configured or use the old default mappings.
 
