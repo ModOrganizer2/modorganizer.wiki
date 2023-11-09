@@ -167,6 +167,12 @@ Due to updating to Qt 6 and Python 3.11, MO2 now requires Windows 10 1809+ or Wi
 * spdlog 1.8.2 -> 1.10.0
 * zlib 1.2.12 -> 1.3
 
+### Known issues
+* There are still occasionally issues with index errors, we plan to resolve the remaining issues in 2.5.1
+* There can occasionally be 'failed to communicate' errors when downloading from Nexus
+  - Often the download will still start regardless and this can be ignored
+  - If not, usually just triggering the download again will continue normally
+
 ## v2.4.4
 - Updated discord invite
 - Removed Mass Effect plugin
