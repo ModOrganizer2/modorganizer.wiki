@@ -146,6 +146,7 @@ Thanks to all contributors!
 * Added Starfield theme by Trosski and other theme updates
 * Add command line parameter to download a direct file URL (Eddoursul)
 * Qt no longer natively reads DDS files and the mod info image viewer will not display them
+* Fixed issues with extracting some BA2 DDS files, particularly cubemaps
 * BSA / BA2 preview now uses bsatk to load archive data
 * BSA Packer now shows a progress dialog during packing and will correctly skip empty archives for FO4 and Starfield
 
