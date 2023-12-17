@@ -1,4 +1,5 @@
 ## Table of contents
+ - [v2.5.1](#v251)
  - [v2.5.0](#v250)
  - [v2.4.4](#v244)
  - [v2.4.3](#v243)
@@ -20,6 +21,15 @@
  - [v2.1.1](#v211)
  - [v2.1.0.1](#v2101)
  - [v2.1.0](#v210)
+
+## v2.5.1
+* Fix crash if no Nexus category is mapped to a MO2 category in the category editor when closing the editor
+* Python
+ - Update string conversion to and from QStrings (fixes crashes with some characters eg. emoji characters)
+ - Isolate MO2 python from system-installed python modules (fixes startup issues with python plugins)
+* Add detection for Skyrim VR light plugin support SKSE plugin
+* Allow TTW to pull Nexus categories from FNV
+ - Still need a better solution for categories from secondary game sources
 
 ## v2.5.0
 ### Category Revamp
