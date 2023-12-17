@@ -30,6 +30,9 @@
 * Add detection for Skyrim VR light plugin support SKSE plugin
 * Allow TTW to pull Nexus categories from FNV
   - Still need a better solution for categories from secondary game sources
+* Updated dependencies
+  - libloot 0.22.3
+  - openssl 3.2.0
 
 ## v2.5.0
 ### Category Revamp
