@@ -27,6 +27,7 @@
 * Python
   - Update string conversion to and from QStrings (fixes crashes with some characters eg. emoji characters)
   - Isolate MO2 python from system-installed python modules (fixes startup issues with python plugins)
+* Removed the strikethrough appearance for dummy plugins and replaced it with a flag icon (empty box)
 * Add detection for Skyrim VR light plugin support SKSE plugin
 * Allow TTW to pull Nexus categories from FNV
   - Still need a better solution for categories from secondary game sources
