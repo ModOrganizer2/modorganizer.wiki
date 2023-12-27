@@ -245,3 +245,10 @@
 * **Author Discord**: souvikhazra
 * **GitHub**:
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/101872
+
+## Set CPU Affinity for Mod Organizer
+
+* **Author GitHub**: MaskedRPGFan
+* **Author Discord**: maskedrpgfan
+* **GitHub**: 
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/94636
