@@ -16,6 +16,8 @@ Format:
 
 * CTRL + Double LMB (While a plugin is highlighted): Reveal plugin in Explorer.
 
+* Left Alt + Double LMB: Open mod info (for mod/plugin), open preview (data tab), install (download tab).
+
 * Shift + Double LMB (While a plugin is highlighted): Open Information window of parent mod.
 
 * CTRL + E (Main Window): Open executables window.
