@@ -16,8 +16,6 @@ Format:
 
 * CTRL + Double LMB (While a plugin is highlighted): Reveal plugin in Explorer.
 
-* Left Alt + Double LMB: Open mod info (for mod/plugin), open preview (data tab), install (download tab).
-
 * Shift + Double LMB (While a plugin is highlighted): Open Information window of parent mod.
 
 * CTRL + E (Main Window): Open executables window.
@@ -39,3 +37,7 @@ Format:
 * Left Alt (While selecting a separator): Select all mods contained in separator.
 
 * DELETE (While a mod or separator is highlighted): Delete mod/separator. (This opens the confirmation prompt)
+
+* CTRL + Up/Dn: Move mod up or down by one.
+
+* PgUp/PgDn (When inside mod info): Go to info of mod above or below.
