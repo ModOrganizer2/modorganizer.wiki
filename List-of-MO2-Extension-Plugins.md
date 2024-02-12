@@ -183,6 +183,13 @@
 * **GitHub**: https://github.com/Exit-9B/ModOrganizer-CrashLogTools
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/66743
 
+## Bethesda Plugin Manager
+
+* **Author GitHub**: Exit-9B
+* **Author Discord**: parapets
+* **GitHub**: https://github.com/Exit-9B/modorganizer-bsplugins
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/111236
+
 ## BSA Extractor 2
 
 * **Author GitHub**: Ryan-rsm-McKenzie
