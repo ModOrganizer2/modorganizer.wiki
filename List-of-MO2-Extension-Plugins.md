@@ -211,6 +211,13 @@
 * **GitHub**: https://github.com/ForgottenGlory/mo2-master-order-checker
 * **Nexus**: https://www.nexusmods.com/site/mods/608
 
+## MO2 Plugin Limit Checker
+
+* **Author GitHub**: ForgottenGlory
+* **Author Discord**: forgottenglory
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/site/mods/789
+
 ## Nexus Collections Downloader
 
 * **Author GitHub**: kdlancer
