@@ -1,12 +1,5 @@
 ### Feel free to edit and add your plugin to the list:
 
-## ~Orphaned script extender save deleter plugin~ [Deprecated]
-
-* **Author GitHub**: AnyOldName3
-* **Author Discord**: anyoldname3
-* **GitHub**: https://github.com/AnyOldName3/modorganizer-orphaned_script_extender_save_deleter
-* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/17082
-
 ## ModOrganizer-to-OpenMW
 
 * **Author GitHub**: AnyOldName3
@@ -301,3 +294,11 @@
 * **Author Discord**: nem_men
 * **GitHub**: https://github.com/Osmosis-Wrench/Settings-Files-Mapper
 * **Nexus**:
+
+
+## ~Orphaned script extender save deleter plugin~ [Deprecated]
+
+* **Author GitHub**: AnyOldName3
+* **Author Discord**: anyoldname3
+* **GitHub**: https://github.com/AnyOldName3/modorganizer-orphaned_script_extender_save_deleter
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/17082
