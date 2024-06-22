@@ -294,3 +294,10 @@
 * **Author Discord**:
 * **GitHub**:
 * **Nexus**: https://www.nexusmods.com/site/mods/809
+
+## Settings Files Mapper
+
+* **Author GitHub**: https://github.com/Osmosis-Wrench
+* **Author Discord**: nem_men
+* **GitHub**: https://github.com/Osmosis-Wrench/Settings-Files-Mapper
+* **Nexus**:
