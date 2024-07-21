@@ -89,18 +89,19 @@
 ### Development
 
 * Improved debug support; for devs
-* Drop fmtlib for std::format
+* Drop `fmtlib` for `std::format`
 
 * Updated dependencies
-- 7zip 24.05
-- boost 1.85.0
-- libloot 0.23.0
-- openssl 3.3.0
-- Qt & PyQt 6.7.1
-- Python 3.12.3
-- spdlog 1.14.1
-- zlib 1.3.1
-- explorer++ 1.4.0
+
+  - 7zip 24.05
+  - boost 1.85.0
+  - libloot 0.23.0
+  - openssl 3.3.0
+  - Qt & PyQt 6.7.1
+  - Python 3.12.3
+  - spdlog 1.14.1
+  - zlib 1.3.1
+  - explorer++ 1.4.0
 
 ## v2.5.1
 
