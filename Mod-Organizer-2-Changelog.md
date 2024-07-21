@@ -66,25 +66,20 @@
   - Still need a better solution for categories from secondary game sources
 * Allows previewing and parsing the new BA2 versions of Fallout 4
 
-
 ### Others
 
 * USVFS can now ignore specified directories and file patterns
-  - By default .mohidden files and .git directories are ignored
-* Files from BSA archives can now be previewed (provided the corresponding plugin supports the feature).
-
-* Default base theme is now windowsvista on both Windows 10 and 11.
-* Custom themes can now define a different base-style by putting a /* mo2-base-style: Fusion */ comment at the start of the .qss file.
-
-* Buttons to open log directory from diagnostic tab
-* No longer display ESL plugin files for games which don't support them
+  - By default `.mohidden` files and `.git` directories are ignored
+* Files from BSA archives can now be previewed (provided the corresponding plugin supports the feature)
+* Custom themes can now define a different base-style by putting a `/* mo2-base-style: Fusion */` comment at the start of the `.qss` file
+* Added button to open log directory from diagnostic tab
+* ESL plugin files are no longer displayed for games that don't support them
 * Speed improvements for plugin list refresh
-
 * Fix crash if no Nexus category is mapped to a MO2 category in the category editor when closing the editor
 * Python
-  - Update string conversion to and from QStrings (fixes crashes with some characters eg. emoji characters)
+  - Fixes crashes with some characters in strings, e.g., emoji characters
   - Isolate MO2 python from system-installed python modules (fixes startup issues with python plugins)
-* Removed the strikethrough appearance for dummy plugins and replaced it with a flag icon (empty box)
+* Removed the strike-through appearance for dummy plugins and replaced it with a flag icon (empty box)
 
 ### Development
 
