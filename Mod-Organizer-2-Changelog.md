@@ -1,4 +1,5 @@
 ## Table of contents
+ - [v2.5.2](#v252)
  - [v2.5.1](#v251)
  - [v2.5.0](#v250)
  - [v2.4.4](#v244)
@@ -22,18 +23,88 @@
  - [v2.1.0.1](#v2101)
  - [v2.1.0](#v210)
 
-## v2.5.1
+## v2.5.2
+
+### Improved Starfield Support
+
+* New base plugin files have been added which should correct issues with load order
+* Removed various now-irrelevant checks
+  - Plugins.txt Enabler is obsolete
+  - Light-flagged plugins no longer generate warnings
+  - Remove overlay-flag checks until such time as they actually become relevant
+* Added support for new 'medium'-flagged plugins
+  - Use FD memory addresses
+  - Allow an additional 256 plugins (in addition to the base 254 and up to 4096 light plugins)
+  - Allow for more records than light plugins but less than normal masters
+* Added creation kit to default executables
+* Support for new save format
+* Moved  BlueprintShips-Starfield.esm to primary plugins
+* Updated light / medium memory addressing of core plugins
+* Added support for Creations parsing from ContentCatalog.txt
+  - Fixed an issue that was preventing unmanaged mods from displaying
+  - Creation mods pull both names and file lists from the content catalog
+  - The ContentCatalog.txt file seems prone to getting corrupted which will break the parsing (fix it BGS...)
+  - Workaround for ContentCatalog.txt with corrupted version strings
+* Reorder primary plugins to better match base game
+* Implement automatic Starfield.ccc generation to fix base game plugin load order
+  - Core game plugins currently load after plugins.txt unless required by another plugin
+  - CCC file virtualized from profile directory, generated on refresh and when executable is run
+  - Can be disabled in the Starfield plugin settings (but your plugin load order will probably be wrong)
+* Modify plugin display so that light flag overrides medium flag
+* Display both flags when set
+* Add warning if a plugin has both a light and medium flag in the header
+  - Good chance this could be a corrupted plugin
+  - Changing plugin type is problematic
+* BSA Packer now supports Starfield archive formats
+* Dummy plugins are now saved as light-flagged ESMs
+* LOOT support enabled
+
+### Game Fixes
+
+* Add detection for Skyrim VR light plugin support SKSE plugin
+* Allow TTW to pull Nexus categories from FNV
+  - Still need a better solution for categories from secondary game sources
+* Allows previewing and parsing the new BA2 versions of Fallout 4
+
+
+### Others
+
+* USVFS can now ignore specified directories and file patterns
+  - By default .mohidden files and .git directories are ignored
+* Files from BSA archives can now be previewed (provided the corresponding plugin supports the feature).
+
+* Default base theme is now windowsvista on both Windows 10 and 11.
+* Custom themes can now define a different base-style by putting a /* mo2-base-style: Fusion */ comment at the start of the .qss file.
+
+* Buttons to open log directory from diagnostic tab
+* No longer display ESL plugin files for games which don't support them
+* Speed improvements for plugin list refresh
+
 * Fix crash if no Nexus category is mapped to a MO2 category in the category editor when closing the editor
 * Python
   - Update string conversion to and from QStrings (fixes crashes with some characters eg. emoji characters)
   - Isolate MO2 python from system-installed python modules (fixes startup issues with python plugins)
 * Removed the strikethrough appearance for dummy plugins and replaced it with a flag icon (empty box)
-* Add detection for Skyrim VR light plugin support SKSE plugin
-* Allow TTW to pull Nexus categories from FNV
-  - Still need a better solution for categories from secondary game sources
+
+### Development
+
+* Improved debug support; for devs
+* Drop fmtlib for std::format
+
 * Updated dependencies
-  - libloot 0.22.3
-  - openssl 3.2.0
+- 7zip 24.05
+- boost 1.85.0
+- libloot 0.23.0
+- openssl 3.3.0
+- Qt & PyQt 6.7.1
+- Python 3.12.3
+- spdlog 1.14.1
+- zlib 1.3.1
+- explorer++ 1.4.0
+
+## v2.5.1
+
+_This version of MO2 was never officialy released._
 
 ## v2.5.0
 ### Category Revamp
