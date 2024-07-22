@@ -69,11 +69,13 @@ Various fixes and improvements for compatibility with the Starfield Creation upd
 * Files from BSA archives can now be previewed (provided the corresponding plugin supports the feature) ([#2056](https://github.com/ModOrganizer2/modorganizer/pull/2056))
 * Custom themes can now define a different base-style by putting a `/* mo2-base-style: Fusion */` comment at the start of the `.qss` file ([#2072](https://github.com/ModOrganizer2/modorganizer/pull/2072))
 * Added button to open log directory from diagnostic tab ([#2028](https://github.com/ModOrganizer2/modorganizer/pull/2028))
+
+### Bug Fixes
+
 * Fix crash if no Nexus category is mapped to a MO2 category in the category editor when closing the editor
 * Python
   - Fixes crashes with some characters in strings, e.g., emoji characters ([#120](https://github.com/ModOrganizer2/modorganizer-plugin_python/pull/120))
   - Isolate MO2 python from system-installed python modules (fixes startup issues with python plugins) ([#121](https://github.com/ModOrganizer2/modorganizer-plugin_python/pull/121))
-
 
 ### Development
 
