@@ -72,20 +72,26 @@ Various fixes and improvements for compatibility with the Starfield Creation upd
 
 ### Development
 
-* Improved debug support; for devs
+#### Third-party Plugins
+
+* Non-game third-party plugins can now register custom mod content or mod checker.
+
+#### Others
+
+* Improved debug support
 * Drop `fmtlib` for `std::format`
 
-* Updated dependencies
+#### Updated dependencies
 
-  - 7zip 24.05
-  - boost 1.85.0
-  - libloot 0.23.0
-  - openssl 3.3.0
-  - Qt & PyQt 6.7.1
-  - Python 3.12.3
-  - spdlog 1.14.1
-  - zlib 1.3.1
-  - explorer++ 1.4.0
+- 7zip 24.05
+- boost 1.85.0
+- libloot 0.23.0
+- openssl 3.3.0
+- Qt & PyQt 6.7.1
+- Python 3.12.3
+- spdlog 1.14.1
+- zlib 1.3.1
+- explorer++ 1.4.0
 
 ## v2.5.1
 
