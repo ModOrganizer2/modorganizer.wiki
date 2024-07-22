@@ -1,4 +1,8 @@
-## Table of contents
+## Table of Contents
+
+<details>
+  <summary>Show</summary>
+
  - [v2.5.2](#v252)
  - [v2.5.1](#v251)
  - [v2.5.0](#v250)
@@ -22,6 +26,8 @@
  - [v2.1.1](#v211)
  - [v2.1.0.1](#v2101)
  - [v2.1.0](#v210)
+
+</details>
 
 ## v2.5.2
 
