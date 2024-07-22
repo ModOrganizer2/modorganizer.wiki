@@ -25,6 +25,7 @@
 
 ## v2.5.2
 
+
 ### Starfield Creation Support
 Various fixes and improvements for compatibility with the Starfield Creation update.
 
@@ -55,31 +56,39 @@ Various fixes and improvements for compatibility with the Starfield Creation upd
   - Still need a better solution for categories from secondary game sources
 * Allows previewing and parsing the new BA2 versions of Fallout 4
 
+### Plugin List
+
+* ESL plugin files are no longer displayed in the plugin list for games that don't support them ([#2026](https://github.com/ModOrganizer2/modorganizer/pull/2026))
+* Removed the strike-through appearance for dummy plugins and replaced it with a flag icon (empty box) ([#1941](https://github.com/ModOrganizer2/modorganizer/pull/1941))
+* Speed improvements for plugin list refresh ([#2046](https://github.com/ModOrganizer2/modorganizer/pull/2046))
+
 ### Others
 
-* USVFS can now ignore specified directories and file patterns
+* USVFS can now ignore specified directories and file patterns ([usvfs#61](https://github.com/ModOrganizer2/usvfs/pull/61), [#2033](https://github.com/ModOrganizer2/modorganizer/pull/2033))
   - By default `.mohidden` files and `.git` directories are ignored
-* Files from BSA archives can now be previewed (provided the corresponding plugin supports the feature)
-* Custom themes can now define a different base-style by putting a `/* mo2-base-style: Fusion */` comment at the start of the `.qss` file
-* Added button to open log directory from diagnostic tab
-* ESL plugin files are no longer displayed in the plugin list for games that don't support them
-* Speed improvements for plugin list refresh
+* Files from BSA archives can now be previewed (provided the corresponding plugin supports the feature) ([#2056](https://github.com/ModOrganizer2/modorganizer/pull/2056))
+* Custom themes can now define a different base-style by putting a `/* mo2-base-style: Fusion */` comment at the start of the `.qss` file ([#2072](https://github.com/ModOrganizer2/modorganizer/pull/2072))
+* Added button to open log directory from diagnostic tab ([#2028](https://github.com/ModOrganizer2/modorganizer/pull/2028))
 * Fix crash if no Nexus category is mapped to a MO2 category in the category editor when closing the editor
 * Python
-  - Fixes crashes with some characters in strings, e.g., emoji characters
-  - Isolate MO2 python from system-installed python modules (fixes startup issues with python plugins)
-* Removed the strike-through appearance for dummy plugins and replaced it with a flag icon (empty box)
+  - Fixes crashes with some characters in strings, e.g., emoji characters ([#120](https://github.com/ModOrganizer2/modorganizer-plugin_python/pull/120))
+  - Isolate MO2 python from system-installed python modules (fixes startup issues with python plugins) ([#121](https://github.com/ModOrganizer2/modorganizer-plugin_python/pull/121))
+
 
 ### Development
 
-#### Third-party Plugins
+#### MO2 Plugin Interface
 
-* Non-game third-party plugins can now register custom mod content or mod checker.
+* Add `displayGameName()` and `lootGameName()` to the game plugin interface ([uibase#141](https://github.com/ModOrganizer2/modorganizer-uibase/pull/141))
+* Support for displaying preview from memory data ([uibase#153](https://github.com/ModOrganizer2/modorganizer-uibase/pull/153))
+  - Add `IPluginPreview::supportsArchive()` and `IPluginPreview::genDataPreview()`
+* Non-game third-party plugins can now register custom mod content or mod checker. ([uibase#146](https://github.com/ModOrganizer2/modorganizer-uibase/pull/146))
+* Expose `mobase.INVALID_HANDLE_VALUE` to Python plugins ([#131](https://github.com/ModOrganizer2/modorganizer-plugin_python/pull/131))
 
 #### Others
 
-* Improved debug support
-* Drop `fmtlib` for `std::format`
+* Improved debug support ([mob#136](https://github.com/ModOrganizer2/mob/pull/136), [mob#137](https://github.com/ModOrganizer2/mob/pull/137))
+* Drop `fmtlib` for `std::format` ([uibase#143](https://github.com/ModOrganizer2/modorganizer-uibase/pull/143))
 
 #### Updated dependencies
 
