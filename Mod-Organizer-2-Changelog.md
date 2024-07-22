@@ -51,7 +51,7 @@ Various fixes and improvements for compatibility with the Starfield Creation upd
 
 ### Game Fixes
 
-* Add detection for Skyrim VR light plugin support SKSE plugin
+* Add detection for Skyrim VR light plugin support SKSE plugin ([#29](https://github.com/ModOrganizer2/modorganizer-game_skyrimVR/pull/29))
 * Allow TTW to pull Nexus categories from FNV
   - Still need a better solution for categories from secondary game sources
 * Allows previewing and parsing the new BA2 versions of Fallout 4
