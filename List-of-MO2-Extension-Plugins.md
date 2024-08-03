@@ -274,13 +274,6 @@
 * **GitHub**:
 * **Nexus**: https://www.nexusmods.com/site/mods/799
 
-## MO2 plugins list fix for LOOT.exe
-
-* **Author GitHub**: MaskPlague
-* **Author Discord**:
-* **GitHub**:
-* **Nexus**: https://www.nexusmods.com/site/mods/800
-
 ## Undo Move
 
 * **Author GitHub**: MaskPlague
