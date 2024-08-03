@@ -43,12 +43,33 @@ Various fixes and improvements for compatibility with the Starfield Creation upd
   - Dummy plugins are now saved as light-flagged ESMs
 * LOOT support is now automatically enabled with the addition of libloot 0.23.0
 
-### Game Fixes
+### Bethesda Game Updates & Fixes
 
 * Add detection for Skyrim VR light plugin support SKSE plugin ([#29](https://github.com/ModOrganizer2/modorganizer-game_skyrimVR/pull/29))
 * Allow TTW to pull Nexus categories from FNV
   - Still need a better solution for categories from secondary game sources
 * Allows previewing and parsing the new BA2 versions of Fallout 4
+
+### Other Games
+
+#### New
+
+- Dungeon Siege
+- F1 23
+- Final Fantasy VII Remake
+- Metal Gear Solid 2 & 3
+- Need for Speed: High Stakes
+- Test Drive Unlimited 1 & 2
+- The Witcher 2
+- Tony Hawk's Pro Skater 3, 4, Underground, Underground 2
+- Trackmania United Forever
+
+#### Updated
+
+- Black & White 2
+- Cyberpunk 77
+- Subnautica 2.0
+- Valheim
 
 ### Plugin List
 
