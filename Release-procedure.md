@@ -21,12 +21,13 @@
    3. Nexus: Update the Logs tab (manage/documentation, add new changelog at the bottom).
 
 3. Create the release on Nexus.
-   1. Notify Pyckysaurus or other Nexus staff/moderators of intention of releasing to have them ready to approve the file.
-   3. Upload the files, make sure to select the ones they're replacing (best if a Nexus Verified Mod Author does this step since the system trusts them more).
-   4. They may be quarantined by Nexus because of AVs, wait for Picky or Nexus moderators to approve them (even if not notified they get to it sooner or later).
-   5. Either use the "update version" checkbox when uploading a file or make sure to change the version (manage/mod details).
+   1. Access the [shared nexus account](https://next.nexusmods.com/profile/ModOrganizerTeam/about-me) (credentials are shared between MO2 GitHub Org admins on Proton Pass).
+   2. Releases should only be performed from this account (owner of the page) for security reasons, as the release files will otherwise be automatically quarantined.
+   3. Upload the files, make sure to select the ones they're replacing.
+   4. Either use the "update version" checkbox when uploading a file or make sure to change the version (manage/mod details).
+   5. Wait for Nexus Antivirus check to pass and verify the files. If it fails contact Nexus community staff for manual clearance.
 
-4. After Nexus has approved the files, publish the draft release on Github.
+4. After the files are verified on Nexus, publish the draft release on Github.
 
 5. Socials:
    1. Make a reddit post in r/skyrimmods.
