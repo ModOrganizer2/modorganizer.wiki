@@ -295,3 +295,10 @@
 * **Author Discord**: anyoldname3
 * **GitHub**: https://github.com/AnyOldName3/modorganizer-orphaned_script_extender_save_deleter
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/17082
+
+## PageFile Manager
+
+* **Author GitHub**: MaskedRPGFan
+* **Author Discord**: maskedrpgfan
+* **GitHub**: 
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/128254
