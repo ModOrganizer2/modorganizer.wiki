@@ -302,3 +302,10 @@
 * **Author Discord**: maskedrpgfan
 * **GitHub**: 
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/128254
+
+## Profile Assistant
+
+* **Author GitHub**: MaskedRPGFan
+* **Author Discord**: maskedrpgfan
+* **GitHub**: https://github.com/MaskedRPGFan/Profile-Assistant
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/132024
