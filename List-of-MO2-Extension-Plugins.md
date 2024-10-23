@@ -281,6 +281,12 @@
 * **GitHub**:
 * **Nexus**: https://www.nexusmods.com/site/mods/809
 
+## ESLifier
+* **Author GitHub**: MaskPlague
+* **Author Discord**:
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/126298
+
 ## Settings Files Mapper
 
 * **Author GitHub**: https://github.com/Osmosis-Wrench
