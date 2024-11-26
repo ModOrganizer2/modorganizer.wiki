@@ -315,3 +315,10 @@
 * **Author Discord**: maskedrpgfan
 * **GitHub**: https://github.com/MaskedRPGFan/Profile-Assistant
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/132024
+
+## Symbolic Link Manager
+
+* **Author GitHub**: 
+* **Author Discord**: hymlock
+* **GitHub**: 
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/134856
