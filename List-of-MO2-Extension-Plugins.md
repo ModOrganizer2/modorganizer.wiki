@@ -322,3 +322,10 @@
 * **Author Discord**: hymlock
 * **GitHub**: 
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/134856
+
+## Log Parsing Manager
+
+* **Author GitHub**: 
+* **Author Discord**: hymlock
+* **GitHub**: 
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/135040
