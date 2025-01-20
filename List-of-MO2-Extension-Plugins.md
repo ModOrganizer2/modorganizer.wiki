@@ -329,3 +329,10 @@
 * **Author Discord**: hymlock
 * **GitHub**: 
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/135040
+
+## MO2 Download Manager
+
+* **Author GitHub**: aglowinthefield 
+* **Author Discord**: clearing
+* **GitHub**: https://github.com/aglowinthefield/mo2-download-manager/
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/136003
