@@ -294,14 +294,6 @@
 * **GitHub**: https://github.com/Osmosis-Wrench/Settings-Files-Mapper
 * **Nexus**:
 
-
-## ~Orphaned script extender save deleter plugin~ [Deprecated]
-
-* **Author GitHub**: AnyOldName3
-* **Author Discord**: anyoldname3
-* **GitHub**: https://github.com/AnyOldName3/modorganizer-orphaned_script_extender_save_deleter
-* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/17082
-
 ## PageFile Manager
 
 * **Author GitHub**: MaskedRPGFan
@@ -336,3 +328,10 @@
 * **Author Discord**: clearing
 * **GitHub**: https://github.com/aglowinthefield/mo2-download-manager/
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/136003
+
+## ~Orphaned script extender save deleter plugin~ [Deprecated]
+
+* **Author GitHub**: AnyOldName3
+* **Author Discord**: anyoldname3
+* **GitHub**: https://github.com/AnyOldName3/modorganizer-orphaned_script_extender_save_deleter
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/17082
