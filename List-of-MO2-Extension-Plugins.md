@@ -329,6 +329,13 @@
 * **GitHub**: https://github.com/aglowinthefield/mo2-download-manager/
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/136003
 
+## Keyboard Shortcuts Plugin
+
+* **Author GitHub**: UpstairsEmpire
+* **Author Discord**: upstairsempire
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/140201
+
 ## ~Orphaned script extender save deleter plugin~ [Deprecated]
 
 * **Author GitHub**: AnyOldName3
