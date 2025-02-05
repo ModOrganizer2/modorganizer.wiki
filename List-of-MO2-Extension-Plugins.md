@@ -336,6 +336,13 @@
 * **GitHub**:
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/140201
 
+## Remember Installation Choices
+
+* **Author GitHub**: miere43
+* **Author Discord**: 
+* **GitHub**: https://github.com/miere43/remember-installation-choices
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/140678
+
 ## ~Orphaned script extender save deleter plugin~ [Deprecated]
 
 * **Author GitHub**: AnyOldName3
