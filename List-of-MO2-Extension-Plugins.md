@@ -329,6 +329,13 @@
 * **GitHub**: https://github.com/aglowinthefield/mo2-download-manager/
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/136003
 
+## FOMOD Plus
+
+* **Author GitHub**: aglowinthefield 
+* **Author Discord**: clearing
+* **GitHub**: https://github.com/aglowinthefield/mo2-fomod-plus
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/141001
+
 ## Keyboard Shortcuts Plugin
 
 * **Author GitHub**: UpstairsEmpire
