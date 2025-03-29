@@ -281,10 +281,10 @@
 * **GitHub**:
 * **Nexus**: https://www.nexusmods.com/site/mods/809
 
-## ESLifier
+## ESLifier MO2 Integration Plugin
 * **Author GitHub**: MaskPlague
 * **Author Discord**:
-* **GitHub**:
+* **GitHub**: https://github.com/MaskPlague/ESLifier
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/126298
 
 ## Settings Files Mapper
