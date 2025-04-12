@@ -350,6 +350,13 @@
 * **GitHub**: https://github.com/miere43/remember-installation-choices
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/140678
 
+## Mod Version Fixer
+
+* **Author GitHub**: InTheBottle
+* **Author Discord**: shbottle
+* **GitHub**: https://github.com/InTheBottle/Mod-Version-Fixer
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/147353
+
 ## ~Orphaned script extender save deleter plugin~ [Deprecated]
 
 * **Author GitHub**: AnyOldName3
