@@ -336,6 +336,13 @@
 * **GitHub**: https://github.com/aglowinthefield/mo2-fomod-plus
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/141001
 
+## Notes Panel
+
+* **Author GitHub**: aglowinthefield 
+* **Author Discord**: clearing
+* **GitHub**: https://github.com/aglowinthefield/mo2-notes
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/147360
+
 ## Keyboard Shortcuts Plugin
 
 * **Author GitHub**: UpstairsEmpire
