@@ -364,6 +364,13 @@
 * **GitHub**: https://github.com/InTheBottle/Mod-Version-Fixer
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/147353
 
+## SKSE Log Redirector for SkyrimSE.exe 1.6.117x
+
+* **Author GitHub**: sysdmp
+* **Author Discord**:
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/144932
+
 ## ~Orphaned script extender save deleter plugin~ [Deprecated]
 
 * **Author GitHub**: AnyOldName3
