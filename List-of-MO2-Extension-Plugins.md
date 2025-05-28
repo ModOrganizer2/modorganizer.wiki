@@ -371,6 +371,27 @@
 * **GitHub**:
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/144932
 
+## Filetree Auto-Expand
+
+* **Author GitHub**: BluBallZ
+* **Author Discord**: tmills89
+* **GitHub**: https://github.com/BluBallZ/Filetree-Auto-Expand-Plugin-MO2
+* **Nexus**: 
+
+## Oracle
+
+* **Author GitHub**: Levalicious
+* **Author Discord**: levalicious
+* **GitHub**: https://github.com/Levalicious/MO2-Oracle
+* **Nexus**: 
+
+## BodySlide Batch Builder
+
+* **Author GitHub**: tkoopman
+* **Author Discord**: 
+* **GitHub**: https://github.com/tkoopman/MO2-BodySlide-Batch-Builder
+* **Nexus**: https://www.nexusmods.com/site/mods/1231
+
 ## ~Orphaned script extender save deleter plugin~ [Deprecated]
 
 * **Author GitHub**: AnyOldName3
