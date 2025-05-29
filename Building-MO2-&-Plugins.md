@@ -12,7 +12,10 @@ Other repositories include either libraries used by MO2, MO2 plugins (games, ins
 
 ## Requirements
 
-In order to build most of MO2 components you will need:
+In order to build most of MO2 components you will need CMake, Visual Studio and Qt. 
+See below for the exact list of components:
+
+<details>
 
 - [`cmake`](https://cmake.org/) - All MO2 components are CMake based.
 - [`Visual Studio`](https://visualstudio.microsoft.com/) with the following components:
@@ -28,6 +31,7 @@ In order to build most of MO2 components you will need:
       - Desktop .NET desktop development (for repositories using C++/CLI).
       - .Net Framework 4.8 SDK
       - .Net Framework 4.7.2 targeting pack (OMOD targets 4.8 but VS still requires the package for other .Net components)
+
 - [`Qt`](https://www.qt.io/)
   - Check [`mob.ini`](https://github.com/ModOrganizer2/mob/blob/master/mob.ini#L94) for the appropriate version.
   - Depending on which components you want to build, you may need the following components:
@@ -38,3 +42,37 @@ In order to build most of MO2 components you will need:
     - Qt WebChannel (required by QtWebEngine)
     - Qt WebSockets (Nexus api/download)
 
+
+</details>
+
+## Building individual components or your own plugins
+
+MO2 components can be build in _standalone_ mode, i.e., without having to build their dependencies first.
+In order to do so, MO2 relies on [VCPKG](https://github.com/Microsoft/vcpkg) with its own [registry](https://github.com/ModOrganizer2/vcpkg-registry).
+
+You can use the _standalone_ mode to build MO2 official plugins, your own plugin or the main MO2 code.
+In the example below, `PATH_TO_YOUR_MO2_INSTALL` should point to your own MO2 installation.
+
+:warning: The `vs2022-windows-standalone` preset uses the `standalone` features defined for VCPKG. 
+This will install dependencies from [MO2 VCPKG registry](https://github.com/ModOrganizer2/vcpkg-registry) using the baseline defined in `vcpkg.json`
+or `vcpkg-configuration.json`.
+You need to make sure that the baseline matches your MO2 version, and if not, you should update it.
+
+```pwsh
+# choose the folder where you want the code to be
+mkdir C:\dev\mo2
+cd C:\dev\mo2
+
+# clone the repository you want to build
+git clone git@github.com:ModOrganizer2/modorganizer.git .
+
+# use the standalone preset
+cmake --preset vs2022-windows-standalone "-DCMAKE_PREFIX_PATH=C:\Qt\6.7.3\msvc2022_64" "-DCMAKE_INSTALL_PREFIX=${PATH_TO_YOUR_MO2_INSTALL}" 
+
+# build and install
+cmake --build --preset vs2022-windows-standalone --config RelWithDebInfo --parallel 16 --target INSTALL   
+```
+
+## Building with `mob`
+
+See [`mob`](https://github.com/ModOrganizer2/mob) for details.
