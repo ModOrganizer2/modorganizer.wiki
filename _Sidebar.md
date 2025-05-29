@@ -1,3 +1,5 @@
+### [Home](https://github.com/ModOrganizer2/modorganizer/wiki)
+
 ### Documentation
  - [[Supported Games|Game-Support]]
  - [[Instances]]
