@@ -49,14 +49,16 @@ See below for the exact list of components:
 
 MO2 components can be build in _standalone_ mode, i.e., without having to build their dependencies first.
 In order to do so, MO2 relies on [VCPKG](https://github.com/Microsoft/vcpkg) with its own [registry](https://github.com/ModOrganizer2/vcpkg-registry).
-
 You can use the _standalone_ mode to build MO2 official plugins, your own plugin or the main MO2 code.
-In the example below, `PATH_TO_YOUR_MO2_INSTALL` should point to your own MO2 installation.
 
-:warning: The `vs2022-windows-standalone` preset uses the `standalone` features defined for VCPKG. 
-This will install dependencies from [MO2 VCPKG registry](https://github.com/ModOrganizer2/vcpkg-registry) using the baseline defined in `vcpkg.json`
-or `vcpkg-configuration.json`.
-You need to make sure that the baseline matches your MO2 version, and if not, you should update it.
+- :warning: The `vs2022-windows-standalone` preset uses the `standalone` features defined for VCPKG. 
+  This will install dependencies from [MO2 VCPKG registry](https://github.com/ModOrganizer2/vcpkg-registry) using the baseline defined in `vcpkg.json`
+  or `vcpkg-configuration.json`.
+  You need to make sure that the baseline matches your MO2 version, and if not, you should update it.
+- :warning: The code below can be used to build `uibase` itself but modifying the API will most likely results in non-working plugins or MO2 itself.
+  If you intend to modify the API, you should use `mob` itself. But this can be used to modify internal `uibase` code.
+
+The instruction below can be used to build in standalone mode:
 
 ```pwsh
 # choose the folder where you want the code to be
@@ -66,7 +68,7 @@ cd C:\dev\mo2
 # clone the repository you want to build
 git clone git@github.com:ModOrganizer2/modorganizer.git .
 
-# use the standalone preset
+# use the standalone preset - PATH_TO_YOUR_MO2_INSTALL should point to your own MO2 installation
 cmake --preset vs2022-windows-standalone "-DCMAKE_PREFIX_PATH=C:\Qt\6.7.3\msvc2022_64" "-DCMAKE_INSTALL_PREFIX=${PATH_TO_YOUR_MO2_INSTALL}" 
 
 # build and install
