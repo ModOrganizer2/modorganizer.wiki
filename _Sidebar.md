@@ -1,9 +1,9 @@
 ### [Home](https://github.com/ModOrganizer2/modorganizer/wiki)
 
-### [[Supported Games|Game-Support]]
-
 ### Documentation
  - [[Instances]]
+ -  [[Supported Games|Game-Support]]
+    - [Basic Games Wiki](https://github.com/ModOrganizer2/modorganizer-basic_games/wiki)
  - [[Moving Mod Organizer, instance folders, the game, etc.|Moving-things]]
  - [[List of MO2 Shortcuts|List-of-MO2-Shortcuts]]
  - [[Troubleshooting]]
