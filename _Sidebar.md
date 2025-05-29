@@ -22,7 +22,7 @@
  - [[Development Changelog|Mod-Organizer-2-Development-Changelog]]
 
 ### Development:
- - [[Building MO2|Building-MO2]]
+ - [[Building MO2 & Plugins|Building-MO2-&-Plugins]]
  - [[Writing MO2 plugins|Writing-Mod-Organizer-Plugins]]
  - [MO2 Plugins API and set up](https://www.modorganizer.org/python-plugins-doc/)
  - [[Debugging usvfs|Debugging-usvfs]]
