@@ -47,6 +47,8 @@ See below for the exact list of components:
 
 ## Building individual components or your own plugins
 
+### Building in _standalone_ mode
+
 MO2 components can be build in _standalone_ mode, i.e., without having to build their dependencies first.
 In order to do so, MO2 relies on [VCPKG](https://github.com/Microsoft/vcpkg) with its own [registry](https://github.com/ModOrganizer2/vcpkg-registry).
 You can use the _standalone_ mode to build MO2 official plugins, your own plugin or the main MO2 code.
@@ -68,13 +70,51 @@ cd C:\dev\mo2
 # clone the repository you want to build
 git clone git@github.com:ModOrganizer2/modorganizer.git .
 
-# use the standalone preset - PATH_TO_YOUR_MO2_INSTALL should point to your own MO2 installation
-cmake --preset vs2022-windows-standalone "-DCMAKE_PREFIX_PATH=C:\Qt\6.7.3\msvc2022_64" "-DCMAKE_INSTALL_PREFIX=${PATH_TO_YOUR_MO2_INSTALL}" 
+# use the standalone preset 
+# - PATH_TO_YOUR_MO2_INSTALL should point to your own MO2 installation
+# - MO2_INSTALL_IS_BIN is necessary, otherwise the output installation will be wrong
+cmake --preset vs2022-windows-standalone `
+  "-DCMAKE_PREFIX_PATH=C:\Qt\6.7.3\msvc2022_64" `
+  "-DMO2_INSTALL_IS_BIN=ON" `
+  "-DCMAKE_INSTALL_PREFIX=${PATH_TO_YOUR_MO2_INSTALL}" 
 
 # build and install
 cmake --build --preset vs2022-windows-standalone --config RelWithDebInfo --parallel 16 --target INSTALL   
 ```
 
-## Building with `mob`
+### Building in _standard_ mode
+
+In order to build MO2 components en _standard_ mode, you need to build the MO2 dependencies before.
+For most components, you will only need to build `cmake_common` and `uibase` first, but for the main MO2 code, you will need multiple dependencies
+and we recommend using _standalone_ mode or `mob` in this case.
+
+To build a plugin in _standard_ mode:
+
+```pwsh
+# choose the folder where you want the code to be
+mkdir C:\dev\mo2
+cd C:\dev\mo2
+
+# clone cmake_common
+git clone git@github.com:ModOrganizer2/cmake_common.git
+
+# clone uibase and build it
+git clone git@github.com:ModOrganizer2/modorganizer-uibase.git uibase
+cd uibase
+cmake --preset vs2022-windows `
+  "-DCMAKE_PREFIX_PATH=C:\Qt\6.7.3\msvc2022_64;..\cmake_common" `
+  "-DCMAKE_INSTALL_PREFIX=.\install"
+cmake --build --preset vs2022-windows --target INSTALL
+
+# clone the plugin you want to build and build it
+git clone git@github.com:ModOrganizer2/modorganizer-game_bethesda.git game_bethesda
+cmake --preset vs2022-windows `
+  "-DCMAKE_PREFIX_PATH=C:\Qt\6.7.3\msvc2022_64;..\cmake_common;..\uibase\install\lib\cmake" `
+  "-DMO2_INSTALL_IS_BIN=ON" ` 
+  "-DCMAKE_INSTALL_PREFIX=.\install"
+cmake --build --preset vs2022-windows --target INSTALL
+```
+
+### Building with `mob`
 
 See [`mob`](https://github.com/ModOrganizer2/mob) for details.
