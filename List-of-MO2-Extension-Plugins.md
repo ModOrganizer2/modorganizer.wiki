@@ -376,7 +376,7 @@
 * **Author GitHub**: BluBallZ
 * **Author Discord**: tmills89
 * **GitHub**: https://github.com/BluBallZ/Filetree-Auto-Expand-Plugin-MO2
-* **Nexus**: 
+* **Nexus**: https://www.nexusmods.com/site/mods/1317
 
 ## Oracle
 
