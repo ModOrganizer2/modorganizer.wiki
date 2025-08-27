@@ -263,27 +263,27 @@
 ## Install Multiple Mods
 
 * **Author GitHub**: MaskPlague
-* **Author Discord**: MaskPlague
+* **Author Discord**: maskplague
 * **GitHub**:
 * **Nexus**: https://www.nexusmods.com/site/mods/798
 
 ## Mod Auto-Installer
 
 * **Author GitHub**: MaskPlague
-* **Author Discord**: MaskPlague
+* **Author Discord**: maskplague
 * **GitHub**:
 * **Nexus**: https://www.nexusmods.com/site/mods/799
 
 ## Undo Move
 
 * **Author GitHub**: MaskPlague
-* **Author Discord**: MaskPlague
+* **Author Discord**: maskplague
 * **GitHub**:
 * **Nexus**: https://www.nexusmods.com/site/mods/809
 
 ## ESLifier MO2 Integration Plugin
 * **Author GitHub**: MaskPlague
-* **Author Discord**: MaskPlague
+* **Author Discord**: maskplague
 * **GitHub**: https://github.com/MaskPlague/ESLifier
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/126298
 
@@ -391,6 +391,13 @@
 * **Author Discord**: 
 * **GitHub**: https://github.com/tkoopman/MO2-BodySlide-Batch-Builder
 * **Nexus**: https://www.nexusmods.com/site/mods/1231
+
+## Kodex - An Automated Mod List Support Reporter
+
+* **Author GitHub**:
+* **Author Discord**: kyler45
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/157869
 
 ## ~Orphaned script extender save deleter plugin~ [Deprecated]
 
