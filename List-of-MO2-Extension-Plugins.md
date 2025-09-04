@@ -399,6 +399,13 @@
 * **GitHub**:
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/157869
 
+## ATPD - Automatic Tool Plugin Disabler
+
+* **Author GitHub**:
+* **Author Discord**: kyler45
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/158346
+
 ## ~Orphaned script extender save deleter plugin~ [Deprecated]
 
 * **Author GitHub**: AnyOldName3
