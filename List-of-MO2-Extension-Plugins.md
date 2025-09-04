@@ -21,48 +21,6 @@
 * **GitHub**: https://github.com/deorder/mo2-plugins
 * **Nexus**: 
 
-## Conflict Deleter
-
-* **Author GitHub**: LostDragonist
-* **Author Discord**: LostDragonist#9700
-* **Github**: https://github.com/LostDragonist/MO2-Plugins
-* **Nexus**: https://www.nexusmods.com/site/mods/82
-
-## Fix Game Registry Key
-
-* **Author GitHub**: LostDragonist
-* **Author Discord**: LostDragonist#9700
-* **GitHub**: https://github.com/LostDragonist/MO2-Plugins
-* **Nexus**: https://www.nexusmods.com/site/mods/82
-
-## Game Redirector
-
-* **Author GitHub**: LostDragonist
-* **Author Discord**: LostDragonist#9700
-* **GitHub**: https://github.com/LostDragonist/MO2-Plugins
-* **Nexus**: https://www.nexusmods.com/site/mods/82
-
-## LOOT Preventifier
-
-* **Author GitHub**: LostDragonist
-* **Author Discord**: LostDragonist#9700
-* **GitHub**: https://github.com/LostDragonist/MO2-Plugins
-* **Nexus**: https://www.nexusmods.com/site/mods/82
-
-## Mappings Dumper
-
-* **Author GitHub**: LostDragonist
-* **Author Discord**: LostDragonist#9700
-* **GitHub**: https://github.com/LostDragonist/MO2-Plugins
-* **Nexus**: https://www.nexusmods.com/site/mods/82
-
-## Requiem Redirector
-
-* **Author GitHub**: LostDragonist
-* **Author Discord**: LostDragonist#9700
-* **GitHub**: https://github.com/LostDragonist/MO2-Plugins
-* **Nexus**: https://www.nexusmods.com/site/mods/82
-
 ## Root Builder
 
 * **Author GitHub**: Vaneixus
@@ -412,3 +370,45 @@
 * **Author Discord**: anyoldname3
 * **GitHub**: https://github.com/AnyOldName3/modorganizer-orphaned_script_extender_save_deleter
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/17082
+
+## ~Conflict Deleter~ [Deprecated]
+
+* **Author GitHub**: LostDragonist
+* **Author Discord**: lostdragonist
+* **Github**: https://github.com/LostDragonist/MO2-Plugins
+* **Nexus**: https://www.nexusmods.com/site/mods/82
+
+## Fix Game Registry Key
+
+* **Author GitHub**: LostDragonist
+* **Author Discord**: lostdragonist
+* **GitHub**: https://github.com/LostDragonist/MO2-Plugins
+* **Nexus**: https://www.nexusmods.com/site/mods/82
+
+## ~Game Redirector~ [Deprecated]
+
+* **Author GitHub**: LostDragonist
+* **Author Discord**: lostdragonist
+* **GitHub**: https://github.com/LostDragonist/MO2-Plugins
+* **Nexus**: https://www.nexusmods.com/site/mods/82
+
+## ~LOOT Preventifier~ [Deprecated]
+
+* **Author GitHub**: LostDragonist
+* **Author Discord**: lostdragonist
+* **GitHub**: https://github.com/LostDragonist/MO2-Plugins
+* **Nexus**: https://www.nexusmods.com/site/mods/82
+
+## ~Mappings Dumper~ [Deprecated]
+
+* **Author GitHub**: LostDragonist
+* **Author Discord**: lostdragonist
+* **GitHub**: https://github.com/LostDragonist/MO2-Plugins
+* **Nexus**: https://www.nexusmods.com/site/mods/82
+
+## ~Requiem Redirector~ [Deprecated]
+
+* **Author GitHub**: LostDragonist
+* **Author Discord**: lostdragonist
+* **GitHub**: https://github.com/LostDragonist/MO2-Plugins
+* **Nexus**: https://www.nexusmods.com/site/mods/82
