@@ -378,7 +378,7 @@
 * **Github**: https://github.com/LostDragonist/MO2-Plugins
 * **Nexus**: https://www.nexusmods.com/site/mods/82
 
-## Fix Game Registry Key
+## ~Fix Game Registry Key~ [Deprecated]
 
 * **Author GitHub**: LostDragonist
 * **Author Discord**: lostdragonist
