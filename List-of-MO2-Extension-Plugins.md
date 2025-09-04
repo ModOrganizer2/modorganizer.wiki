@@ -352,16 +352,16 @@
 
 ## Kodex - An Automated Mod List Support Reporter
 
-* **Author GitHub**:
+* **Author GitHub**: KylerNyhagen
 * **Author Discord**: kyler45
 * **GitHub**:
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/157869
 
 ## ATPD - Automatic Tool Plugin Disabler
 
-* **Author GitHub**:
+* **Author GitHub**: KylerNyhagen
 * **Author Discord**: kyler45
-* **GitHub**:
+* **GitHub**: https://github.com/KylerNyhagen/Kodex
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/158346
 
 ## ~Orphaned script extender save deleter plugin~ [Deprecated]
