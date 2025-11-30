@@ -364,6 +364,111 @@
 * **GitHub**: https://github.com/KylerNyhagen/Kodex
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/158346
 
+## JS_BOSConverter Plugin
+
+* **Author GitHub**:
+* **Author Discord**: alhimik5591
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/135676
+
+## Deactivate and Restore Plugins
+
+* **Author GitHub**:
+* **Author Discord**: alhimik5591
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/136106
+
+## BosExtender
+
+* **Author GitHub**:
+* **Author Discord**: alhimik5591
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/137424
+
+## ModsInfo
+
+* **Author GitHub**:
+* **Author Discord**: alhimik5591
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/137970
+
+## ExePreload
+
+* **Author GitHub**:
+* **Author Discord**: alhimik5591
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/141562
+
+## MO2 Mod Importer
+
+* **Author GitHub**:
+* **Author Discord**: alhimik5591
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/161900
+
+## Separator Color Manager
+
+* **Author GitHub**:
+* **Author Discord**: alhimik5591
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/162020
+
+## DDS Preview Plus (Professional Edition)
+
+* **Author GitHub**:
+* **Author Discord**: alhimik5591
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/163260
+
+## NIF-DDS Analyzer
+
+* **Author GitHub**:
+* **Author Discord**: alhimik5591
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/164209
+
+## Advanced Profile Manager
+
+* **Author GitHub**:
+* **Author Discord**: alhimik5591
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/164628
+
+## Mod Stats Tooltip
+
+* **Author GitHub**:
+* **Author Discord**: alhimik5591
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/165375
+
+## Plugin Manager Pro
+
+* **Author GitHub**:
+* **Author Discord**: alhimik5591
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/165388
+
+## Autoscroller
+
+* **Author GitHub**:
+* **Author Discord**: alhimik5591
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/165507
+
+## Advanced Mod Search
+
+* **Author GitHub**:
+* **Author Discord**: alhimik5591
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/165559
+
+## Quick Bookmarks
+
+* **Author GitHub**:
+* **Author Discord**: alhimik5591
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/165650
+
 ## ~Orphaned script extender save deleter plugin~ [Deprecated]
 
 * **Author GitHub**: AnyOldName3
