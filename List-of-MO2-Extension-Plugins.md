@@ -469,6 +469,20 @@
 * **GitHub**:
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/165650
 
+## TrueFolder system
+
+* **Author GitHub**:
+* **Author Discord**: alhimik5591
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/166023
+
+## Sub-Separator
+
+* **Author GitHub**:
+* **Author Discord**:
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/165629
+
 ## ~Orphaned script extender save deleter plugin~ [Deprecated]
 
 * **Author GitHub**: AnyOldName3
