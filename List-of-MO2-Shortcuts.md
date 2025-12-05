@@ -6,42 +6,42 @@ Format:
 
 ### Shortcuts:
 
-** ESC** (While any window is open): Close window.
+* ESC (While any window is open): Close window.
 
-** F2** (While a mod is highlighted): rename.
+* DELETE (While a mod or separator is highlighted): Delete mod/separator. (This opens the confirmation prompt)
 
-** F5** (Main Window): Refresh all the mod files from disk, potentially updating conflict information or other things that might be out of date.
+* F2 (While a mod is highlighted): rename.
 
-** CTRL + Double LMB ** (While a mod is highlighted): Open mod in explorer.
+* F5 (Main Window): Refresh all the mod files from disk, potentially updating conflict information or other things that might be out of date.
 
-** Shift + Double LMB ** (While a mod is highlighted): Visit on nexus. If meta info doesn't contain a nexus link, custom URL will be used.
+* CTRL + Double LMB (While a mod is highlighted): Open mod in explorer.
 
-** CTRL + Double LMB **(While a plugin is highlighted): Reveal plugin in Explorer.
+* Shift + Double LMB (While a mod is highlighted): Visit on nexus. If meta info doesn't contain a nexus link, custom URL will be used.
 
-** Shift + Double LMB **(While a plugin is highlighted): Open Information window of parent mod.
+* CTRL + Double LMB (While a plugin is highlighted): Reveal plugin in Explorer.
 
-** CTRL + A** (Modlist or Plugins Tab): Select all mods/plugins.
+* Shift + Double LMB (While a plugin is highlighted): Open Information window of parent mod.
 
-** CTRL + E** (Main Window): Open executables window.
+* CTRL + A (Modlist or Plugins Tab): Select all mods/plugins.
 
-*** CTRL + F** (Modlist or Plugins Tab): Bring focus and cursor to the filter box at the bottom right of the list.
+* CTRL + E (Main Window): Open executables window.
 
-** CTRL + P** (Main Window): Open profiles window.
+* CTRL + F (Modlist or Plugins Tab): Bring focus and cursor to the filter box at the bottom right of the list.
 
-** CTRL + M**: Manually install archive. (This directly opens the file explorer window)
+* CTRL + P (Main Window): Open profiles window.
 
-** CTRL + N**: Open browser with game's main page on Nexus.
+* CTRL + M: Manually install archive. (This directly opens the file explorer window)
 
-** CTRL + S** (Main Window): Open settings window.
+* CTRL + N: Open browser with game's main page on Nexus.
 
-** Shift + Enter** (While a mod or separator is highlighted): Collapse separator.
+* CTRL + S (Main Window): Open settings window.
 
-** CTRL + Enter **(While a mod or separator is highlighted): Open in Explorer.
+* Shift + Enter (While a mod or separator is highlighted): Collapse separator.
 
-** Left Alt** (While selecting a separator): Select all mods contained in separator.
+* CTRL + Enter (While a mod or separator is highlighted): Open in Explorer.
 
-** DELETE** (While a mod or separator is highlighted): Delete mod/separator. (This opens the confirmation prompt)
+* Left Alt (While selecting a separator): Select all mods contained in separator.
 
-** CTRL + Up/Dn**: Move mod up or down by one.
+* CTRL + Up/Dn: Move mod up or down by one.
 
-** PgUp/PgDn** (When inside mod info): Go to info of mod above or below.
+* PgUp/PgDn (When inside mod info): Go to info of mod above or below.
