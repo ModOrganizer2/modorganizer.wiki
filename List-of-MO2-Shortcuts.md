@@ -34,6 +34,8 @@ Format:
 
 * Shift + Enter (While a mod or separator is highlighted): Collapse separator.
 
+* CTRL + Enter (While a mod or separator is highlighted): Open in Explorer
+
 * Left Alt (While selecting a separator): Select all mods contained in separator.
 
 * DELETE (While a mod or separator is highlighted): Delete mod/separator. (This opens the confirmation prompt)
