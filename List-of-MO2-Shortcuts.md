@@ -6,35 +6,35 @@ Format:
 
 ### Shortcuts:
 
+* A-Z (Modlist or Plugins Tab): Move to first/next item visible starting with that letter.
+
+* Space (Modlist or Plugins Tab): Activate/deactivate mod or plugin.
+
 * ESC (While any window is open): Close window.
 
 * DELETE (While a mod or separator is highlighted): Delete mod/separator. (This opens the confirmation prompt)
 
-* F2 (While a mod is highlighted): rename.
+* F2 (While a mod or plugin is highlighted): change the value in the field hovered over, such as name, priority or version.
 
-* F5 (Main Window): Refresh all the mod files from disk, potentially updating conflict information or other things that might be out of date.
+* F5: Refresh all the mod files from disk, potentially updating conflict information or other things that might be out of date.
 
-* CTRL + Double LMB (While a mod is highlighted): Open mod in explorer.
+* CTRL + Double LMB (While a mod or plugin is highlighted): Open mod or plugin's mod in Explorer.
 
-* Shift + Double LMB (While a mod is highlighted): Visit on nexus. If meta info doesn't contain a nexus link, custom URL will be used.
-
-* CTRL + Double LMB (While a plugin is highlighted): Reveal plugin in Explorer.
-
-* Shift + Double LMB (While a plugin is highlighted): Open Information window of parent mod.
+* Shift + Double LMB (While a mod or plugin is highlighted): Visit on Nexus. If meta info doesn't contain a Nexus link, custom URL will be used.
 
 * CTRL + A (Modlist or Plugins Tab): Select all mods/plugins.
 
-* CTRL + E (Main Window): Open executables window.
+* CTRL + E: Open executables window.
 
-* CTRL + F (Modlist or Plugins Tab): Bring focus and cursor to the filter box at the bottom right of the list.
-
-* CTRL + P (Main Window): Open profiles window.
+* CTRL + F (Modlist or Plugins Tab): Bring focus to filter box at the bottom right of the list.
 
 * CTRL + M: Manually install archive. (This directly opens the file explorer window)
 
 * CTRL + N: Open browser with game's main page on Nexus.
 
-* CTRL + S (Main Window): Open settings window.
+* CTRL + P: Open Profiles window.
+
+* CTRL + S: Open Settings window.
 
 * Shift + Enter (While a mod or separator is highlighted): Collapse separator.
 
