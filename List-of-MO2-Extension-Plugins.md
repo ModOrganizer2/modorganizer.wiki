@@ -483,6 +483,13 @@
 * **GitHub**:
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/165629
 
+## Power User Shortcut Keys
+
+* **Author GitHub**: ferrrett33
+* **Author Discord**: ferrrett33
+* **GitHub**: https://github.com/ferrrett33/Mo2-poweruser-shortcutkeys
+* **Nexus**: https://www.nexusmods.com/site/mods/1573
+
 ## ~Orphaned script extender save deleter plugin~ [Deprecated]
 
 * **Author GitHub**: AnyOldName3
