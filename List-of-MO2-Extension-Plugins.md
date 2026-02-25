@@ -240,10 +240,18 @@
 * **Nexus**: https://www.nexusmods.com/site/mods/809
 
 ## ESLifier MO2 Integration Plugin
+
 * **Author GitHub**: MaskPlague
 * **Author Discord**: maskplague
 * **GitHub**: https://github.com/MaskPlague/ESLifier
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/126298
+
+## MO2 MWS Download Handler
+
+* **Author GitHub**: MaskPlague
+* **Author Discord**: maskplague
+* **GitHub**: https://github.com/MaskPlague/MO2_MWS_Handler
+* **ModWorkshop**: https://modworkshop.net/mod/54424
 
 ## Settings Files Mapper
 
