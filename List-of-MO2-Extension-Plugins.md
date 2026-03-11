@@ -246,6 +246,13 @@
 * **GitHub**: https://github.com/MaskPlague/ESLifier
 * **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/126298
 
+## Query All Info
+
+* **Author GitHub**: MaskPlague
+* **Author Discord**: maskplague
+* **GitHub**: 
+* **Nexus**: https://www.nexusmods.com/site/mods/1730
+
 ## MO2 MWS Download Handler
 
 * **Author GitHub**: MaskPlague
