@@ -222,21 +222,21 @@
 
 * **Author GitHub**: MaskPlague
 * **Author Discord**: maskplague
-* **GitHub**:
+* **GitHub**: https://github.com/MaskPlague/MO2-Plugins
 * **Nexus**: https://www.nexusmods.com/site/mods/798
 
 ## Mod Auto-Installer
 
 * **Author GitHub**: MaskPlague
 * **Author Discord**: maskplague
-* **GitHub**:
+* **GitHub**: https://github.com/MaskPlague/MO2-Plugins
 * **Nexus**: https://www.nexusmods.com/site/mods/799
 
 ## Undo Move
 
 * **Author GitHub**: MaskPlague
 * **Author Discord**: maskplague
-* **GitHub**:
+* **GitHub**: https://github.com/MaskPlague/MO2-Plugins
 * **Nexus**: https://www.nexusmods.com/site/mods/809
 
 ## ESLifier MO2 Integration Plugin
@@ -250,14 +250,14 @@
 
 * **Author GitHub**: MaskPlague
 * **Author Discord**: maskplague
-* **GitHub**: 
+* **GitHub**: https://github.com/MaskPlague/MO2-Plugins
 * **Nexus**: https://www.nexusmods.com/site/mods/1730
 
 ## Pause or Resume All Downloads
 
 * **Author GitHub**: MaskPlague
 * **Author Discord**: maskplague
-* **GitHub**: 
+* **GitHub**: https://github.com/MaskPlague/MO2-Plugins
 * **Nexus**: https://www.nexusmods.com/site/mods/1731
 
 ## MO2 MWS Download Handler
