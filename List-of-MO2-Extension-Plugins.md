@@ -253,6 +253,13 @@
 * **GitHub**: 
 * **Nexus**: https://www.nexusmods.com/site/mods/1730
 
+## Pause or Resume All Downloads
+
+* **Author GitHub**: MaskPlague
+* **Author Discord**: maskplague
+* **GitHub**: 
+* **Nexus**: https://www.nexusmods.com/site/mods/1731
+
 ## MO2 MWS Download Handler
 
 * **Author GitHub**: MaskPlague
