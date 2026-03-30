@@ -1,5 +1,12 @@
 ### Feel free to edit and add your plugin to the list:
 
+## Custom Mod Finder
+
+* **Author GitHub**:
+* **Author Discord**:
+* **GitHub**:
+* **Nexus**: https://www.nexusmods.com/skyrimspecialedition/mods/174240
+
 ## ModOrganizer-to-OpenMW
 
 * **Author GitHub**: AnyOldName3
