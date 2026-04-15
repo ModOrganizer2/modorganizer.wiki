@@ -78,6 +78,7 @@ Many MO2 plugins can be found under the ["Mod Organizer 2 Plugins" category on N
 | Sub-Separator | | | | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/165629) |
 | Power User Shortcut Keys | [ferrrett33](https://github.com/ferrrett33) | [📦](https://github.com/ferrrett33/Mo2-poweruser-shortcutkeys) | @ferrrett33 | [🔗](https://www.nexusmods.com/site/mods/1573) |
 | Custom Mod Finder | | | | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/174240) |
+| Plugin Browser | [Pickysaurus](https://github.com/Pickysaurus) | [📦](https://github.com/Pickysaurus/MO2-Plugin-Browser) | @pickysaurus | [🔗](https://www.nexusmods.com/site/mods/1742) |
 | ~Orphaned script extender save deleter plugin~ [Deprecated] | [AnyOldName3](https://github.com/AnyOldName3) | [📦](https://github.com/AnyOldName3/modorganizer-orphaned_script_extender_save_deleter) | @anyoldname3 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/17082) |
 | ~Conflict Deleter~ [Deprecated] | [LostDragonist](https://github.com/LostDragonist) | [📦](https://github.com/LostDragonist/MO2-Plugins) | @lostdragonist | [🔗](https://www.nexusmods.com/site/mods/82) |
 | ~Fix Game Registry Key~ [Deprecated] | [LostDragonist](https://github.com/LostDragonist) | [📦](https://github.com/LostDragonist/MO2-Plugins) | @lostdragonist | [🔗](https://www.nexusmods.com/site/mods/82) |
