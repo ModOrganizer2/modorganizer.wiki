@@ -1,6 +1,6 @@
 Many MO2 plugins can be found under the ["Mod Organizer 2 Plugins" category on Nexus Mods](https://www.nexusmods.com/games/site/mods?categoryName=Mod+Organizer+2+Plugins&sort=endorsements).
 
-### Feel free to edit and add your plugin to the list:
+Feel free to edit and add plugins to the list:
 
 | Name | Author GitHub | GitHub | Author Discord | Nexus Mods |
 |---|---|---|---|---|
