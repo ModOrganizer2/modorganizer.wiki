@@ -59,22 +59,22 @@ Feel free to edit and add plugins to the list:
 | BodySlide Batch Builder | [tkoopman](https://github.com/tkoopman) | [📦](https://github.com/tkoopman/MO2-BodySlide-Batch-Builder) | | [🔗](https://www.nexusmods.com/site/mods/1231) |
 | Kodex - An Automated Mod List Support Reporter | [KylerNyhagen](https://github.com/KylerNyhagen) | | @kyler45 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/157869) |
 | ATPD - Automatic Tool Plugin Disabler | [KylerNyhagen](https://github.com/KylerNyhagen) | [📦](https://github.com/KylerNyhagen/Kodex) | @kyler45 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/158346) |
-| JS_BOSConverter Plugin | [alhimik5591](https://github.com/alhimik5591) | | @alhimik5591 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/135676) |
-| Deactivate and Restore Plugins | [alhimik5591](https://github.com/alhimik5591) | | @alhimik5591 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/136106) |
-| BosExtender | [alhimik5591](https://github.com/alhimik5591) | | @alhimik5591 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/137424) |
-| ModsInfo | [alhimik5591](https://github.com/alhimik5591) | | @alhimik5591 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/137970) |
-| ExePreload | [alhimik5591](https://github.com/alhimik5591) | | @alhimik5591 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/141562) |
-| MO2 Mod Importer | [alhimik5591](https://github.com/alhimik5591) | | @alhimik5591 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/161900) |
-| Separator Color Manager | [alhimik5591](https://github.com/alhimik5591) | | @alhimik5591 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/162020) |
-| DDS Preview Plus (Professional Edition) | [alhimik5591](https://github.com/alhimik5591) | | @alhimik5591 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/163260) |
-| NIF-DDS Analyzer | [alhimik5591](https://github.com/alhimik5591) | | @alhimik5591 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/164209) |
-| Advanced Profile Manager | [alhimik5591](https://github.com/alhimik5591) | | @alhimik5591 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/164628) |
-| Mod Stats Tooltip | [alhimik5591](https://github.com/alhimik5591) | | @alhimik5591 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/165375) |
-| Plugin Manager Pro | [alhimik5591](https://github.com/alhimik5591) | | @alhimik5591 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/165388) |
-| Autoscroller | [alhimik5591](https://github.com/alhimik5591) | | @alhimik5591 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/165507) |
-| Advanced Mod Search | [alhimik5591](https://github.com/alhimik5591) | | @alhimik5591 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/165559) |
-| Quick Bookmarks | [alhimik5591](https://github.com/alhimik5591) | | @alhimik5591 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/165650) |
-| TrueFolder system | [alhimik5591](https://github.com/alhimik5591) | | @alhimik5591 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/166023) |
+| JS_BOSConverter Plugin | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/135676) |
+| Deactivate and Restore Plugins | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/136106) |
+| BosExtender | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/137424) |
+| ModsInfo | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/137970) |
+| ExePreload | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/141562) |
+| MO2 Mod Importer | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/161900) |
+| Separator Color Manager | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/162020) |
+| DDS Preview Plus (Professional Edition) | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/163260) |
+| NIF-DDS Analyzer | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/164209) |
+| Advanced Profile Manager | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/164628) |
+| Mod Stats Tooltip | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/165375) |
+| Plugin Manager Pro | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/165388) |
+| Autoscroller | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/165507) |
+| Advanced Mod Search | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/165559) |
+| Quick Bookmarks | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/165650) |
+| TrueFolder system | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/166023) |
 | Sub-Separator | | | | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/165629) |
 | Power User Shortcut Keys | [ferrrett33](https://github.com/ferrrett33) | [📦](https://github.com/ferrrett33/Mo2-poweruser-shortcutkeys) | @ferrrett33 | [🔗](https://www.nexusmods.com/site/mods/1573) |
 | Custom Mod Finder | | | | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/174240) |
