@@ -79,10 +79,15 @@ Feel free to edit and add plugins to the list:
 | Power User Shortcut Keys | [ferrrett33](https://github.com/ferrrett33) | [📦](https://github.com/ferrrett33/Mo2-poweruser-shortcutkeys) | @ferrrett33 | [🔗](https://www.nexusmods.com/site/mods/1573) |
 | Custom Mod Finder | | | | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/174240) |
 | Plugin Browser | [Pickysaurus](https://github.com/Pickysaurus) | [📦](https://github.com/Pickysaurus/MO2-Plugin-Browser) | @pickysaurus | [🔗](https://www.nexusmods.com/site/mods/1742) |
-| ~Orphaned script extender save deleter plugin~ [Deprecated] | [AnyOldName3](https://github.com/AnyOldName3) | [📦](https://github.com/AnyOldName3/modorganizer-orphaned_script_extender_save_deleter) | @anyoldname3 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/17082) |
-| ~Conflict Deleter~ [Deprecated] | [LostDragonist](https://github.com/LostDragonist) | [📦](https://github.com/LostDragonist/MO2-Plugins) | @lostdragonist | [🔗](https://www.nexusmods.com/site/mods/82) |
-| ~Fix Game Registry Key~ [Deprecated] | [LostDragonist](https://github.com/LostDragonist) | [📦](https://github.com/LostDragonist/MO2-Plugins) | @lostdragonist | [🔗](https://www.nexusmods.com/site/mods/82) |
-| ~Game Redirector~ [Deprecated] | [LostDragonist](https://github.com/LostDragonist) | [📦](https://github.com/LostDragonist/MO2-Plugins) | @lostdragonist | [🔗](https://www.nexusmods.com/site/mods/82) |
-| ~LOOT Preventifier~ [Deprecated] | [LostDragonist](https://github.com/LostDragonist) | [📦](https://github.com/LostDragonist/MO2-Plugins) | @lostdragonist | [🔗](https://www.nexusmods.com/site/mods/82) |
-| ~Mappings Dumper~ [Deprecated] | [LostDragonist](https://github.com/LostDragonist) | [📦](https://github.com/LostDragonist/MO2-Plugins) | @lostdragonist | [🔗](https://www.nexusmods.com/site/mods/82) |
-| ~Requiem Redirector~ [Deprecated] | [LostDragonist](https://github.com/LostDragonist) | [📦](https://github.com/LostDragonist/MO2-Plugins) | @lostdragonist | [🔗](https://www.nexusmods.com/site/mods/82) |
+
+## Deprecated MO2 Plugins
+
+| Name | Author GitHub | GitHub | Author Discord | Nexus Mods |
+|---|---|---|---|---|
+| Orphaned script extender save deleter plugin | [AnyOldName3](https://github.com/AnyOldName3) | [📦](https://github.com/AnyOldName3/modorganizer-orphaned_script_extender_save_deleter) | @anyoldname3 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/17082) |
+| Conflict Deleter | [LostDragonist](https://github.com/LostDragonist) | [📦](https://github.com/LostDragonist/MO2-Plugins) | @lostdragonist | [🔗](https://www.nexusmods.com/site/mods/82) |
+| Fix Game Registry Key | [LostDragonist](https://github.com/LostDragonist) | [📦](https://github.com/LostDragonist/MO2-Plugins) | @lostdragonist | [🔗](https://www.nexusmods.com/site/mods/82) |
+| Game Redirector | [LostDragonist](https://github.com/LostDragonist) | [📦](https://github.com/LostDragonist/MO2-Plugins) | @lostdragonist | [🔗](https://www.nexusmods.com/site/mods/82) |
+| LOOT Preventifier | [LostDragonist](https://github.com/LostDragonist) | [📦](https://github.com/LostDragonist/MO2-Plugins) | @lostdragonist | [🔗](https://www.nexusmods.com/site/mods/82) |
+| Mappings Dumper | [LostDragonist](https://github.com/LostDragonist) | [📦](https://github.com/LostDragonist/MO2-Plugins) | @lostdragonist | [🔗](https://www.nexusmods.com/site/mods/82) |
+| Requiem Redirector | [LostDragonist](https://github.com/LostDragonist) | [📦](https://github.com/LostDragonist/MO2-Plugins) | @lostdragonist | [🔗](https://www.nexusmods.com/site/mods/82) |
