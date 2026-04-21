@@ -22,7 +22,7 @@
    3. Nexus: Update the Logs tab (manage/documentation, add new changelog at the bottom).
 
 3. Create the release on Nexus.
-   1. Access the [shared nexus account](https://next.nexusmods.com/profile/ModOrganizerTeam/about-me) (credentials are shared between MO2 GitHub Org admins on Proton Pass).
+   1. Access the [shared Nexus account](https://www.nexusmods.com/profile/ModOrganizerTeam) (credentials are shared between MO2 GitHub Org admins on Proton Pass).
    2. Releases should only be performed from this account (owner of the page) for security reasons, as the release files will otherwise be automatically quarantined.
    3. Upload the files, make sure to select the ones they're replacing.
    4. Either use the "update version" checkbox when uploading a file or make sure to change the version (manage/mod details).
