@@ -81,6 +81,7 @@ Feel free to edit and add plugins to the list:
 | Plugin Browser | [Pickysaurus](https://github.com/Pickysaurus) | [📦](https://github.com/Pickysaurus/MO2-Plugin-Browser) | @pickysaurus | [🔗](https://www.nexusmods.com/site/mods/1742) | Python |
 
 ## Deprecated MO2 Plugins
+The following plugins are no longer supported:
 
 | Name | Author GitHub | GitHub | Author Discord | Nexus Mods | Language |
 |---|---|---|---|---|---|
