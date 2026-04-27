@@ -69,7 +69,7 @@ Because the shortcut points to `ModOrganizer.exe` instead of the actual program,
 When running the executable, the Mod Organizer window(s) will be hidden if this is checked. The window(s) will reappear after the executable finishes running, or when the Mod Organizer system tray icon is clicked.
 
 ### Hide in user interface
-This will hide the executable from drop-down list in the main window or the toolbar if it was pinned. It will stay visible in the Executables window. This is mostly useful to hide a [default executable](#default-executables) from the user interface, since they cannot be deleted permanently.
+This will hide the executable from drop-down list in the main window or the toolbar if it was pinned. It will stay visible in the executables window. This is mostly useful to hide a [default executable](#default-executables) from the user interface, since they cannot be deleted permanently.
 
 ### Profile specific settings
-Both _Create Files in Mod instead of Overwrite_ and _Force Load Libraries_ are profile-specific settings. When changing to a different profile, these settings may need to be changed again.
+Both _Create files in mod instead of overwrite_ and _Force load libraries_ are profile-specific settings. When changing to a different profile, these settings may need to be changed again.
