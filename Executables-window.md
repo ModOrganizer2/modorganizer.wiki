@@ -50,20 +50,23 @@ Options to pass to the program when started. Some programs require arguments to 
 ### Overwrite Steam AppID
 Steam games need to know their ID on Steam when they're launched. The game plugin will typically have it set properly (for example, Skyrim Special edition is 489830), but it can be overridden here if there's a problem.
 
-### Create Files in Mod instead of Overwrite
+### Create files in mod instead of overwrite
 Some executables will save files to the hard drive when they're run. If they were run outside of Mod Organizer (by double-clicking them in Windows Explorer, for example), they would typically save these files in the game's Data folder. When run through Mod Organizer, these files will end up in the _overwrite_ folder, a catch-all folder for all files saved by executables.
 
    If a mod is selected in this list, the files will be saved in its folder instead of the overwrite folder. A typical use of this feature would be for a program like FNIS, which needs to write a bunch of files. After creating an empty mod named something like "FNIS Output", it can be selected in the list. Any time FNIS generates files, they will be put in a folder "FNIS Output" in the mods folder. These pseudo-mods can then be re-ordered normally in the mod list and their content inspected in the [[mod info window|mod-information-window]].
 
-### Force Load Libraries
+### Force load libraries
 <a href="https://user-images.githubusercontent.com/14251494/60933667-4ac6a200-a291-11e9-96ef-dc52acf912ec.png"><img src="https://user-images.githubusercontent.com/14251494/60933667-4ac6a200-a291-11e9-96ef-dc52acf912ec.png" width="400" align="right"></a>
 
 This is mostly for OBSE. It's a way to force an executable to load specific `.dll` files on startup. Once the option is checked, clicking _Configure Libraries_ will open a new window where DLLs can be selected and injected into the given process.
 
-### Use Application's Icon for shortcuts
+### Use application's icon for shortcuts
 When a shortcut to an executable is created on the desktop or the start menu, it does not point directly to the binary. Instead, the shortcut will start `ModOrganizer.exe` and give it the name of the executable to run so the virtual file system is active when the program runs.
 
 Because the shortcut points to `ModOrganizer.exe` instead of the actual program, it will use Mod Organizer's icon. Checking this box will change the shortcut to use the program's icon instead of Mod Organizer's. This is a purely visual change.
+
+### Minimize to system tray while running
+When running the executable, the Mod Organizer window(s) will be hidden if this is checked. The window(s) will reappear after the executable finishes running, or when the Mod Organizer system tray icon is clicked.
 
 ### Hide in user interface
 This will hide the executable from drop-down list in the main window or the toolbar if it was pinned. It will stay visible in the Executables window. This is mostly useful to hide a [default executable](#default-executables) from the user interface, since they cannot be deleted permanently.
