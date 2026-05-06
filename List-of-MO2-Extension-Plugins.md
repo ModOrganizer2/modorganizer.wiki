@@ -1,3 +1,5 @@
+## Third Party MO2 Plugins
+
 Many MO2 plugins can be found under the ["Mod Organizer 2 Plugins" category on Nexus Mods](https://www.nexusmods.com/games/site/mods?categoryName=Mod+Organizer+2+Plugins&sort=endorsements).
 
 Feel free to edit and add plugins to the list:
@@ -65,7 +67,7 @@ Feel free to edit and add plugins to the list:
 | ModsInfo | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/137970) | Python |
 | ExePreload | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/141562) | Python |
 | Mod Importer | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/168588) | Python |
-| Separator Color Manager | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/162020) | Python |
+| Separator Color Manager | | | @alhimik.ph | [🔗](https://www.nexusmods.com/site/mods/1548) | Python |
 | DDS Preview Plus (Professional Edition) | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/163260) | Python |
 | NIF-DDS Analyzer | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/164209) | Python |
 | Advanced Profile Manager | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/164628) | Python |
@@ -75,10 +77,35 @@ Feel free to edit and add plugins to the list:
 | Advanced Mod Search | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/165559) | Python |
 | Quick Bookmarks | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/165650) | Python |
 | TrueFolder system | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/166023) | Python & C++ |
+| Eslifier Output Navigator | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/166036) | Python |
+| MO2 API Bridge | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/166125) | Python |
+| Texture Previewer | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/168453) | Python & C++ |
+| Standalone Build Exporter | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/168457) | Python |
+| Mod Importer | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/168588) | Python |
+| Mo2 Theme Editor | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/168949) | Python |
+| NIF Performance Analyzer | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/169590) | Python |
+| ENB Universal Editor | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/170455) | Python & C++ |
+| TrueFolder System II | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/170925) | Python & C++ |
+| Skyrim INI Configurator Pro | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/171539) | Python |
+| Mod Compressor Tool | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/171600) | Python |
+| Copy-Past | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/172336) | Python |
+| Mod Activator | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/172361) | Python |
+| Mod Batch Renamer | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/172371) | Python |
+| Dual Panel Mod Mover | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/172537) | Python |
+| Holy Mod Migration | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/172550) | Python |
+| Drag-and-Drop to Mod Organizer | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/172566) | Python |
+| F..king Filter Fix | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/172674) | Python & C++ |
+| Ultimate Mods Panel | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/173211) | Python |
+| ESP Previewer | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/173285) | Python |
+| Nexus Collector | | | @alhimik.ph | [🔗](https://www.nexusmods.com/site/mods/1719) | Python |
+| ESP Viewer | | | @alhimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/173902) | Python |
+| ESP Search Pro | | | @alimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/174936) | Python |
+| Zone Explorer | | | @alimik.ph | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/176350) | Python |
 | Sub-Separator | | | | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/165629) | C++ |
 | Power User Shortcut Keys | [ferrrett33](https://github.com/ferrrett33) | [📦](https://github.com/ferrrett33/Mo2-poweruser-shortcutkeys) | @ferrrett33 | [🔗](https://www.nexusmods.com/site/mods/1573) | Python |
 | Custom Mod Finder | | | | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/174240) | Python |
 | Plugin Browser | [Pickysaurus](https://github.com/Pickysaurus) | [📦](https://github.com/Pickysaurus/MO2-Plugin-Browser) | @pickysaurus | [🔗](https://www.nexusmods.com/site/mods/1742) | Python |
+| NMC Nexus Mod Checker | | | @kronprinszalex | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/179369) | Python |
 
 ## Deprecated MO2 Plugins
 The following plugins are no longer supported:
