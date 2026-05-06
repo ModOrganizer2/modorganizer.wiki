@@ -4,7 +4,7 @@ Many MO2 plugins can be found under the ["Mod Organizer 2 Plugins" category on N
 
 Feel free to edit and add plugins to the list:
 
-| Name | Author GitHub | GitHub | Author Discord | Nexus Mods | Language |
+| Name | Author GitHub | Git Repo | Author Discord | Nexus Mods | Language |
 |---|---|---|---|---|---|
 | ModOrganizer-to-OpenMW | [AnyOldName3](https://github.com/AnyOldName3) | [📦](https://github.com/AnyOldName3/ModOrganizer-to-OpenMW) | @anyoldname3 | [🔗](https://www.nexusmods.com/morrowind/mods/45642) | Python |
 | Merge Plugins Hide | [deorder](https://github.com/deorder) | [📦](https://github.com/deorder/mo2-plugins) | @deorder | | Python |
@@ -106,11 +106,12 @@ Feel free to edit and add plugins to the list:
 | Custom Mod Finder | | | | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/174240) | Python |
 | Plugin Browser | [Pickysaurus](https://github.com/Pickysaurus) | [📦](https://github.com/Pickysaurus/MO2-Plugin-Browser) | @pickysaurus | [🔗](https://www.nexusmods.com/site/mods/1742) | Python |
 | NMC Nexus Mod Checker | | | @kronprinszalex | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/179369) | Python |
+| PBR Conflict Audit | [z929669](https://github.com/z929669) | (https://gitlab.com/z929669/pbr-conflict-audit) | @z929669 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/179397) | Python |
 
 ## Deprecated MO2 Plugins
 The following plugins are no longer supported:
 
-| Name | Author GitHub | GitHub | Author Discord | Nexus Mods | Language |
+| Name | Author GitHub | Git Repo | Author Discord | Nexus Mods | Language |
 |---|---|---|---|---|---|
 | Orphaned script extender save deleter plugin | [AnyOldName3](https://github.com/AnyOldName3) | [📦](https://github.com/AnyOldName3/modorganizer-orphaned_script_extender_save_deleter) | @anyoldname3 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/17082) | Python |
 | Conflict Deleter | [LostDragonist](https://github.com/LostDragonist) | [📦](https://github.com/LostDragonist/MO2-Plugins) | @lostdragonist | [🔗](https://www.nexusmods.com/site/mods/82) | Python |
