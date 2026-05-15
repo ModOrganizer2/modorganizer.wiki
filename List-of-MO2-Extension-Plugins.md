@@ -105,7 +105,7 @@ Feel free to edit and add plugins to the list:
 | Power User Shortcut Keys | [ferrrett33](https://github.com/ferrrett33) | [📦](https://github.com/ferrrett33/Mo2-poweruser-shortcutkeys) | @ferrrett33 | [🔗](https://www.nexusmods.com/site/mods/1573) | Python |
 | Custom Mod Finder | | | | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/174240) | Python |
 | Plugin Browser | [Pickysaurus](https://github.com/Pickysaurus) | [📦](https://github.com/Pickysaurus/MO2-Plugin-Browser) | @pickysaurus | [🔗](https://www.nexusmods.com/site/mods/1742) | Python |
-| NMC Nexus Mod Checker | | | @kronprinszalex | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/179369) | Python |
+| NMC Nexus Mod Checker | | | @kronprinszalex | [🔗](https://www.nexusmods.com/site/mods/1899) | Python |
 | PBR Conflict Audit | [z929669](https://github.com/z929669) | [📦](https://gitlab.com/z929669/pbr-conflict-audit) | @z929669 | [🔗](https://www.nexusmods.com/skyrimspecialedition/mods/179397) | Python |
 
 ## Deprecated MO2 Plugins
