@@ -1,17 +1,17 @@
-**Important:** The Python section below is out-of-date for latest MO2 (2.3). If you intend to write a plugin, please come to the Discord server: https://discord.gg/cYwdcxj or visit the MO2 Plugin API Docs pages: https://www.modorganizer.org/python-plugins-doc/
+**Important:** The Python section below is out-of-date for latest MO2 (2.5.2). If you intend to write a plugin, please [join the Discord server](https://discord.gg/ewUVAqyrQX) or visit the [MO2 Python Plugin API Documentation](https://www.modorganizer.org/python-plugins-doc/).
 
 ## Writing Mod Organizer Plugins
 
 Plugins are a way to extend Mod Organizers functionality.
 You can write plugins in either C++ or Python, theoretically with either being as powerful as the other.
-However, there's a possibility that a bug may stop a Python plugin working, and in such cases, the bug should be reported so a fix can be implemented.
+However, there's a possibility that a bug may stop a Python plugin from working, and in such cases, the bug should be reported so a fix can be implemented.
 Creating a new plugin from scratch, especially as a user instead of a regular Mod Organizer developer, should be easier and faster in Python as there is no build system to set up.
 Python plugins should also keep working across all future Mod Organizer versions using the same API without modification, but C++ plugins may need recompiling.
 
 ### General
 
 Plugins are passive, that is: they react to events emitted by the core application or extend an existing functionality (like adding support for additional types of installers).
-Plugins should integrate with Mod Organizers concepts. While you could write an INI editor that works with the global INI files instead of the profile specific ones, what would be the point?
+Plugins should integrate with Mod Organizer's concepts. While you could write an INI editor that works with the global INI files instead of the profile specific ones, what would be the point?
 
 ### Technical Documentation
 
@@ -19,19 +19,19 @@ You will find more high-level information about the plugin interface (including 
 As you write actual plugins you will need API documentation.
 This documentation exists in the form of fairly well documented (if I may say so myself) C\+\+ header files in the [`uibase` project](https://github.com/ModOrganizer2/modorganizer-uibase).
 
-The python API is mostly identical to the C\+\+ one, except that protected methods and attributes have an underscore (`_`) prepended to their name with the same classes and functions.
+The Python API is mostly identical to the C\+\+ one, except that protected methods and attributes have an underscore (`_`) prepended to their name with the same classes and functions.
 Also (with one unfortunate exception) the interface name and the file name are always identical.
 
-#### Python specific
+#### Python-specific
 
-Do not be intimidated if you do not know C\+\+ and want to write a python plugin. Almost everything is the same except for data types:
-- All Qt data types are translated to their `PyQt5` equivalent, except `QString`, `QList` and `QVariant`:
-    - `QString` becomes regular python `str`s, `QList` (and its derivatives, such as QStringList and QVariantList) regular python `list`s, and `QVariant` are dynamically converted to the corresponding Python type (e.g., a `QVariant` holding a `bool` value is converted to a `bool` in python).
-- Custom types (including `enum`s) are exposed as python classes.
-- Standard C++ types are exposed as standard python types (all integer types become `int`, `bool` remains `bool`, ...).
+Do not be intimidated if you do not know C\+\+ and want to write a Python plugin. Almost everything is the same except for data types:
+- All Qt data types are translated to their `PyQt6` equivalent, except `QString`, `QList` and `QVariant`:
+    - `QString` becomes regular Python `str`s, `QList` (and its derivatives, such as QStringList and QVariantList) regular Python `list`s, and `QVariant` are dynamically converted to the corresponding Python type (e.g., a `QVariant` holding a `bool` value is converted to a `bool` in Python).
+- Custom types (including `enum`s) are exposed as Python classes.
+- Standard C++ types are exposed as standard Python types (all integer types become `int`, `bool` remains `bool`, ...).
 
-If in doubt about function arguments you receive, use python introspection to figure out what you get. 
-With return you may have to be a bit more careful because the error message the core application reports regarding bad python plugins aren't always great.
+If in doubt about function arguments you receive, use Python introspection to figure out what you get. 
+With return you may have to be a bit more careful because the error message the core application reports regarding bad Python plugins aren't always great.
 
 The [Python stubs](https://mypy.readthedocs.io/en/stable/stubs.html) for the `mobase` package are available at https://github.com/ModOrganizer2/pystubs-generation.
 
@@ -42,7 +42,7 @@ MO2 uses CPython 3.x as an interpreter.
 Depending on where/how the plugin integrates with MO you need to write a different type of plugin, 
 in practice this means you need to implement a different interface.
 As mentioned above, plugins are passive: the plugin type decides how/when MO makes requests to/invokes your plugin. 
-All plugins however gain access to MOs own plugin interface so all plugins get to make the same requests to MO.
+All plugins however gain access to MO2's own plugin interface so all plugins get to make the same requests to MO2.
 
 #### Installers
 
@@ -51,7 +51,7 @@ All plugins however gain access to MOs own plugin interface so all plugins get t
 
 An installer is invoked when the user tries to install a mod, either by double clicking in the download view or through the "Install Mod..." button or "Reinstall mod" from the mod lists context menu.
 There are actually two ways to write an installer, *simple* or *complex*:
-- With *simple* installers, MO does the unpacking of the file but this works only with standard archive formats. The plugin can then select the files and folders that requires extraction, and where to extract them.
+- With *simple* installers, MO2 does the unpacking of the file but this works only with standard archive formats. The plugin can then select the files and folders that requires extraction, and where to extract them.
 - *Complex* installers are more flexible but require a bit more work.
 
 #### Previewer
@@ -59,7 +59,7 @@ There are actually two ways to write an installer, *simple* or *complex*:
 **Interface:** `ipluginpreview.h`
 **Examples:** preview_base
 
-These plugins add support for previewing files in the data pane. Right now all image formats supported by Qt are implemented (including `.dds`) but no audio files and no 3d mesh formats.
+These plugins add support for previewing files in the data pane. Right now all image formats supported by Qt are implemented (including `.dds`) but no audio files and no 3D mesh formats.
 
 #### Mod Page
 
@@ -76,14 +76,14 @@ This interface is not finished and some of the bits that are don't actually get 
 *WIP*
 
 **Interface:** iplugingame.h  
-**Examples:** game_oblivion, game_fallout3, game_falloutnv, game_skyrim, game_fallout4 etc.
+**Examples:** game_oblivion, game_fallout3, game_falloutnv, game_skyrim, game_fallout4, etc.
 
 These plugins (shall eventually) implement all the game specific features and further game plugins are able to add support for further games.
 The plugin is also responsible to help MO determine if (and where) the game is installed in the first place.
-Since supporting a game properly requires extensions in many places of the UI. To allow this without creating one huge plugin interface that involves every aspect of MO, game plugins expose a *feature list*.
+Since supporting a game properly requires extensions in many places of the UI. To allow this without creating one huge plugin interface that involves every aspect of MO2, game plugins expose a *feature list*.
 The list of possible features can be found in the "game_features" project and each feature can itself be considered a plugin interface. (documentation may follow. or not)
 
-As an example for a game feature take BSA invalidation: If the game requires BSA invalidation it will implement this feature. Wherever the core can support bsa invalidation it will query whether the current game has this feature and if so query the implementation on specifics (like "How should the invalidation BSA be called" and "what's the right bsa version").
+As an example for a game feature take BSA invalidation: If the game requires BSA invalidation it will implement this feature. Wherever the core can support BSA invalidation it will query whether the current game has this feature and if so query the implementation on specifics (like "How should the invalidation BSA be called" and "what's the right BSA version").
 Of course, the goal is for feature interfaces to be as generic as possible without limiting usefulness.
 
 
@@ -93,29 +93,29 @@ Of course, the goal is for feature interfaces to be as generic as possible witho
 **Examples:** tool_configurator, tool_inieditor, fnistool
 
 This is the simplest of plugin interfaces. Such plugins simply place an icon inside the tools submenu and get invoked when the user clicks it. They are expected to have a user interface of some sort.
-These are almost like independent applications except they can access all Mod Organizer interfaces like querying and modifying the current profile, mod list, load order, use MO to install mods and so on.
-A tool plugin can (and should!) integrate its UI as a window inside MO and thus doesn't have to initialize a windows application itself.
+These are almost like independent applications except they can access all Mod Organizer interfaces like querying and modifying the current profile, mod list, load order, use MO2 to install mods and so on.
+A tool plugin can (and should!) integrate its UI as a window inside MO2 and thus doesn't have to initialize a Windows application itself.
 
 #### Proxies
 
 **Interface:** ipluginproxy.h  
 **Examples:** plugin_python
 
-Proxy Plugins expose the plugin api to foreign languages. This is what allows you to write plugins using python in the first place.
-The python proxy is easily the most complicated plugin and requires constant updating so if you're considering writing a Haskell plugin because that's your programming language of choice, I'm fairly certain learning python is easier than writing the haskell proxy. Just saying.
-And no, you can not write a proxy for a third language in Python, don't be silly.
+Proxy plugins expose the plugin API to foreign languages. This is what allows you to write plugins using python in the first place.
+The Python proxy is easily the most complicated plugin and requires constant updating so if you're considering writing a Haskell plugin because that's your programming language of choice, I'm fairly certain learning Python is easier than writing the Haskell proxy. Just saying.
+And no, you cannot write a proxy for a third language in Python, don't be silly.
 
 #### *Free Plugins*
 
 **Interface:** iplugin.h  
 **Examples:** check_fnis, bsa_extractor, diagnose_basic, tool_inibakery
 
-"Free" plugins implement none of the interfaces and thus initially don't integrate with MO at all. They are initialized by MO and get access to the MO interface.
+"Free" plugins implement none of the interfaces and thus initially don't integrate with MO2 at all. They are initialized by MO2 and get access to the MO2 interface.
 This makes sense if you only want to implement one of the extension interfaces (see below) or register handlers for events.
 
 ### Extension Interfaces
 
-Any Plugin can implement any number of the following extension interfaces.
+Any plugin can implement any number of the following extension interfaces.
 Python-based plugins can treat these the same way as any other plugin interface as multiple inheritance works differently.
 
 #### Diagnose
@@ -124,20 +124,20 @@ Python-based plugins can treat these the same way as any other plugin interface 
 **Examples:** diagnose_basic, installer_ncc, plugin_python, script_extender_plugin_checker
 
 This interface lets the plugin report issues that are then listed in the "Problems" icon in the main window.
-If possible the plugin can also provide an automatic or guided fix to the problem. The diagnose_basic plugin does nothing but analyze the MO installation and report problems it discovers (like: "there are files in your overwrite directory") but usually a plugin will want to report issues relevant for its own operation. For example installer_ncc requires a specific version of .Net and will report a problem if it's not installed.
-This should always be the prefered way to communicate problems the user has to fix but should never be used for problems he can't fix (i.e. "this plugin doesn't work with this game"). An empty problem list should always be achievable.
+If possible the plugin can also provide an automatic or guided fix to the problem. The diagnose_basic plugin does nothing but analyze the MO2 installation and report problems it discovers (like: "there are files in your overwrite directory") but usually a plugin will want to report issues relevant for its own operation. For example installer_ncc requires a specific version of .NET and will report a problem if it's not installed.
+This should always be the preferred way to communicate problems the user has to fix but should never be used for problems they can't fix (i.e. "this plugin doesn't work with this game"). An empty problem list should always be achievable.
 
 #### File Mappings (only in MO2)
 
 **Interface:** ipluginfilemapper.h  
 **Examples:** tool_inibakery, game_gamebryo
 
-This interface allows plugins to add virtual file (or directory) links to the virtual file system in addition to the mod files. Profile-local save games, ini-files and load-orders are all implemented this way in MO2.
+This interface allows plugins to add virtual file (or directory) links to the virtual file system in addition to the mod files. Profile-local save games, INI-files and load-orders are all implemented this way in MO2.
 
 ### Mod Organizer Interfaces
 
-Of course, a plugin doesn't only expose it's interface to MO, communication also goes the other way around (the plugin requesting information from and giving commands to the core).
-Therefore MO exposes its own API to plugins.
+Of course, a plugin doesn't only expose it's interface to MO2, communication also goes the other way around (the plugin requesting information from and giving commands to the core).
+Therefore, MO2 exposes its own API to plugins.
 Every plugin has to provide an "init" function and as a reward, it gets a reference to an `IOrganizer` object (header is imoinfo.h). This object is the entry point to all further interfaces.
 This way your plugin can also register to handle events.
 
@@ -145,7 +145,7 @@ This way your plugin can also register to handle events.
 
 #### IOrganizer (in imoinfo.h)
 
-The IOrganizer interface gives top-level information about the MO installation, current state (i.e. MO version, which profile is active), content of the virtual file system, ...
+The IOrganizer interface gives top-level information about the MO installation, current state (i.e. MO2 version, which profile is active), content of the virtual file system, ...
 This interface also allows a plugin to access its settings (which the user can configure in the MO settings dialog) and to store data persistently (wouldn't want each plugin to individually create a file to store data between invocations)
 
 #### IPluginGame
@@ -154,7 +154,7 @@ This is the same interface implemented by the game plugin that manages the activ
 
 #### IModInterface
 
-Interface to a mod (the items listed in the left pane of the MO interface). Right now this is mostly a write-only interface as it is mostly used to set up a mod (for example by a complex installer plugin)
+Interface to a mod (the items listed in the left pane of the MO2 interface). Right now this is mostly a write-only interface as it is mostly used to set up a mod (for example by a complex installer plugin).
 
 #### IDownloadManager
 
@@ -162,8 +162,8 @@ This interface lets a plugin download files from the internet using the integrat
 
 #### IModRepositoryBridge
 
-This interface allows the plugin to request information from a mod repository (which is basically a modding page like nexus, but it is conceivable a mod repository may be a repository without its own website, comparable to package repositories used by linux distributions).
-Please note that this interface is currently oriented solely to work with www.nexusmods.com so there is a good chance it may have to be changed to work with other repositories.
+This interface allows the plugin to request information from a mod repository (which is basically a modding page like nexus, but it is conceivable a mod repository may be a repository without its own website, comparable to package repositories used by Linux distributions).
+Please note that this interface is currently oriented solely to work with nexusmods.com, so there is a good chance it may have to be changed to work with other repositories.
 
 #### IModList
 
@@ -171,8 +171,7 @@ Gives access to the list of mods (their state depending on the active plugin).
 
 #### IPluginList
 
-Gives access to the current list of plugins (esps). Please note that since this is very specific to the gamebryo games so it will eventually have to change.
-
+Gives access to the current list of plugins (ESPs, ESMs, and ESLs). Please note that since this is very specific to the Gamebryo/Creation Engine games, it will eventually have to change.
 
 ### Examples
 
@@ -326,7 +325,7 @@ void HelloWorld::display() const
 // usually the two will be the same except for casing
 Q_EXPORT_PLUGIN2(helloWorld, HelloWorld)
 ```
-As you can see we use *tr()* around strings that need to be localized. Qt tools can then be used to extract those strings, send them to translators and automatically get the translations applied if a translation in the selected Language exists.
+As you can see, we use *tr()* around strings that need to be localized. Qt tools can then be used to extract those strings, send them to translators and automatically get the translations applied if a translation in the selected Language exists.
 
 **helloworld.json**
 ```json
@@ -336,4 +335,4 @@ As you see you don't actually need to specify any meta data for the plugin and t
 
 #### Minimal (Python)
 
-The documentation for Python plugin is available at https://www.modorganizer.org/python-plugins-doc.
+The documentation for Python plugins is available at https://www.modorganizer.org/python-plugins-doc.
