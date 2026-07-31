@@ -20,7 +20,7 @@ Compile the program using the [`/CETCOMPAT:NO` compiler flag](https://learn.micr
 <img width="513" height="329" alt="Add program to customize" src="https://github.com/user-attachments/assets/90e15913-439d-42ac-be46-51b5ac57165e" />
 
 4. Click **Choose exact file path** and select the executable in the file picker.
-5. Scroll down to **Hardware-enforced Stack Protection**, check the **Override system settings* checkbox and ensure the toggle is set to **Off**.
+5. Scroll down to **Hardware-enforced Stack Protection**, check the **Override system settings** checkbox and ensure the toggle is set to **Off**.
 
 <img width="488" height="196" alt="Override hardware-enforced Stack Protection" src="https://github.com/user-attachments/assets/529f680e-4e4e-432a-8c9b-875f62c1b50d" />
 
